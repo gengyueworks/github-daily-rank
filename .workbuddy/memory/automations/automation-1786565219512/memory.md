@@ -427,3 +427,12 @@
 - **部署后复核**：本地与 `origin/main` 均 daily 16/16、weekly 14/14、zh_cache 405、0 冲突标记，rev-list 0/0；`git ls-tree -r origin/gh-pages` 含三页。线上首页/周报首测 200、日报一度 404（CDN 对未传播新文件的 404 缓存，`x-cache: HIT`），带 query 缓存绕过 200 后约 1 分钟plain URL 亦 200；日报页含 2026-11-26 当日仓库与中文译文。
 - **结论**：当日上榜 日榜 16 + 周榜 14；数据/翻译/站点已生成并推送 `origin/main`（`70d273e`），线上链接更新成功（三页均 200）。
 - **环境要点（稳定）**：代理 127.0.0.1:21879 可用；git/gh 经本地持久化代理配置走代理。日报页首次 404 若为 CDN 缓存，用 `?cb=<ts>` 绕过验证文件是否已上 gh-pages，稍后 plain URL 会自动 200，无需重推。
+
+## 2026-11-27 (执行)
+- **抓取**：`scraper.py`（venv `envs/ghrank`，经 `HTTPS_PROXY` 代理 127.0.0.1:21879）成功。日榜 `data/daily/2026-11-27.json` = 16 个仓库；周榜 `data/weekly/2026-11-23.json`（本周一 1123，重抓覆盖）= 15 个仓库。
+- **翻译**：scraper 覆盖后日/周榜 `description_zh` 全空；首轮 `translate_missing.py` 从 MY_ZH + zh_cache 命中 日 16 + 周 14，余 1 个周榜新仓库 `obsidianmd/obsidian-skills`（原 `kepano/obsidian-skills` 组织迁移，英文简介 "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas."）人工校对中译写入 `MY_ZH`（标 2026-11-27 注释）并重跑，最终日榜 16/16、周榜 15/15 全部有 `description_zh`；zh_cache 406 条、0 冲突标记。
+- **生成**：`build.py` 重建 `site/daily/2026-11-27.html`、`site/weekly/2026-11-23.html`、`site/index.html`、`site/classics/index.html`、`site/tags/index.html`（ainews 双语风格）。
+- **部署（顺过、无并行冲突）**：部署前本地与 `origin/main` 同步（0/0），无 ...629 抢推。备份全译数据到 `/tmp/ghrank_bak_1127` → pre-commit 留恢复点（`003fdbf`）→ `bash deploy_ghpages.sh`（push main + gh-pages orphan 均成功，DONE 链接）→ 本地 `site/` 由脚本复原。
+- **部署后复核**：本地与 `origin/main` 均 daily 16/16、weekly 15/15、zh_cache 406、0 冲突标记，rev-list 0/0；`git ls-tree -r origin/gh-pages` 含三页。线上首页/周报首测 200、日报首测 404（CDN 传播延迟），等约 55 秒后三页全 200，日报页含 2026-11-27 当日仓库与中文译文。
+- **结论**：当日上榜 日榜 16 + 周榜 15；数据/翻译/站点已生成并推送 `origin/main`（`003fdbf`），线上链接更新成功（三页均 200）。
+- **环境要点（稳定）**：代理 127.0.0.1:21879 可用；git/gh 经本地持久化代理配置走代理。日报页 404 仍为 CDN 传播延迟（本次带 `?cb=` 也一度 404，属文件尚未传播完成，稍后 plain URL 自动 200），无需重推。
