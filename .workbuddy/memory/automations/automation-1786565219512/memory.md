@@ -445,3 +445,12 @@
 - **部署后复核**：本地与 `origin/main` 均 daily 16/16、weekly 15/15、zh_cache 406、0 冲突标记，rev-list 0/0；`git ls-tree -r origin/gh-pages` 含三页。线上首测首页 200、日报/周报 404（CDN 传播延迟），轮询第 3 次（约 30 秒）后三页全 200，日报/周报页含当日仓库与中文译文。工作树干净。
 - **结论**：当日上榜 日榜 16 + 周榜 15；数据/翻译/站点已生成并推送 `origin/main`（`6ac2177`），线上链接更新成功（三页均 200）。
 - **环境要点（稳定）**：代理 127.0.0.1:21879 可用；git/gh 经本地持久化代理配置走代理。新周首抓周榜文件名按本周一（1130），依赖累积 zh_cache（406 条）全量回填译文。新文件 CDN 传播延迟约 30 秒即恢复 200，无需重推。pre-commit 留恢复点 + 部署后复核译文数/冲突标记/线上状态仍是稳健流程。
+
+## 2026-12-04 (执行)
+- **抓取**：`scraper.py`（venv `envs/ghrank`，经 `HTTPS_PROXY` 代理 127.0.0.1:21879；直连亦 200）成功。日榜 `data/daily/2026-12-04.json` = 16 个仓库；周榜 `data/weekly/2026-11-30.json`（本周一 1130，重抓覆盖）= 16 个仓库。
+- **翻译**：scraper 覆盖后日/周榜 `description_zh` 全空；首轮 `translate_missing.py` 从 MY_ZH + inject_zh + zh_cache 命中 日 16 + 周 15，余 1 个周榜新仓库 `jiwoochris/artex-global`（ARTEX 全球版·LLM 多智能体自主渗透测试框架）人工校对中译写入 `MY_ZH`（标 2026-12-04 注释）并重跑，最终日榜 16/16、周榜 16/16 全部有 `description_zh`；zh_cache 407 条、0 冲突标记。
+- **生成**：`build.py` 重建 `site/daily/2026-12-04.html`、`site/weekly/2026-11-30.html`、`site/index.html`、`site/classics/index.html`、`site/tags/index.html`（ainews 双语风格）。
+- **部署（顺过、无并行冲突）**：部署前本地与 `origin/main` 同步（0/0），无 ...629 抢推、无 629 内部 memory 目录。备份全译数据到 `/tmp/ghrank_bak_1204` → pre-commit 留恢复点（`8681317`）→ `bash deploy_ghpages.sh`（`git add -A` 无新增，push main + gh-pages orphan 均成功，DONE 链接）→ 本地 `site/` 由脚本复原。
+- **部署后复核**：本地与 `origin/main` 均 daily 16/16、weekly 16/16、zh_cache 407、0 冲突标记，rev-list 0/0；`git ls-tree -r origin/gh-pages` 含三页。线上首测首页/周报 200、日报 404（CDN 传播延迟），轮询第 3 次（约 30 秒）后三页全 200，日报 blob 含 2026-12-04 与当日仓库内容。工作树干净。
+- **结论**：当日上榜 日榜 16 + 周榜 16；数据/翻译/站点已生成并推送 `origin/main`（`8681317`），线上链接更新成功（三页均 200）。
+- **环境要点（稳定）**：代理 127.0.0.1:21879 可用；git/gh 经本地持久化代理配置走代理。新文件 CDN 传播延迟约 30 秒即恢复 200，无需重推。pre-commit 留恢复点 + 部署后复核译文数/冲突标记/线上状态仍是稳健流程。
