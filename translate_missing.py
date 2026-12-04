@@ -20,6 +20,8 @@ CACHE = PROJECT / "zh_cache.json"
 
 # 本次需补译的仓库（高质量人工校对译文）
 MY_ZH = {
+    # 2026-12-04 周榜新增
+    "jiwoochris/artex-global": "ARTEX 全球版——基于大语言模型的多智能体自主渗透测试框架。默认英文，可切换韩文／中文／西班牙文／日文。仅限授权、防御与检测用途。（上游：Autumn-27/ARTEX，AGPL-3.0 协议）",
     "cordiverse/cordis": "面向时空可组合性的元框架。",
     "cursor/plugins": "Cursor 插件规范与官方插件。",
     "unslothai/unsloth": "本地图形界面，用于运行与训练大语言模型和扩散模型，涵盖 Qwen3.8、Kimi K3、MiniMax-H3、Gemma 4、DeepSeek-V4、FLUX 等。",
