@@ -2111,5 +2111,40 @@
   ],
   "XiaoYouChR/Ghost-Downloader-3": [
     "系统工具"
+  ],
+  "bitcoin/bitcoin": [
+    "系统工具"
+  ],
+  "thesysdev/openui": [
+    "AI工具",
+    "前端",
+    "设计"
+  ],
+  "andrewyng/openworker": [],
+  "Universidade-Livre/ciencia-da-computacao": [
+    "教育"
+  ],
+  "ravindu644/Droidspaces-OSS": [
+    "系统工具"
+  ],
+  "BitterSecurity/Decepticon": [
+    "Agent",
+    "安全"
+  ],
+  "Infisical/infisical": [
+    "安全",
+    "Agent",
+    "开发工具"
+  ],
+  "anthropics/formal-math": [
+    "教育"
+  ],
+  "VoltAgent/awesome-design-md": [
+    "Agent",
+    "设计",
+    "前端"
+  ],
+  "yc-software/qm": [
+    "Agent"
   ]
 }
