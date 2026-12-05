@@ -32,7 +32,7 @@
   "volcengine/OpenViking": "面向 AI Agent 的自进化上下文数据库，统一管理 Agent 记忆、知识库 RAG 与技能。",
   "NawfalMotii79/PLFM_RADAR": "开源、低成本 10.5 GHz PLFM 相控阵雷达系统",
   "bojieli/ai-agent-book": "《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：包含全书正文、PDF 编译版及各章配套代码。",
-  "mattpocock/skills": "资深工程师的技能库，源自我的 .agents 目录。",
+  "mattpocock/skills": "面向实战工程师的技能合集，直接取自我的 .agents 目录。",
   "mahlernim/google-timeline-visualizer": "使用 Google 位置记录（时间轴）数据可视化你一年的旅行足迹",
   "AprilNEA/OpenLogi": "⚡️ Logitech Options+ 的原生、本地优先替代方案，使用 Rust 编写 🦀 — 支持通过 HID++ 重新映射按键、DPI 和 SmartShift。无需账号，无遥测。",
   "PostHog/posthog": "🦔 PostHog 是领先的自驱动产品构建平台。我们提供 AI 可观测性、数据分析、会话回放、功能开关、实验、错误追踪、日志等开发者工具，为智能体提供诊断问题、发现机会及修复故障所需的全方位上下文。支持通过 Slack、Web、桌面端或 MCP 进行统一管理。",
@@ -67,7 +67,7 @@
   "AgriciDaniel/claude-obsidian": "基于 Obsidian + Claude Code 的自组织 AI 第二大脑。只需放入任何素材，Claude 即可自动阅读、关联并将其归档为你个人拥有的 Markdown 知识图谱。这是一款集 AI 笔记、个人知识管理（PKM）于一体的开源 Notion 替代方案，基于 Karpathy 的 LLM Wiki 模式构建。",
   "rohitg00/ai-engineering-from-scratch": "学习它，构建它，交付给他人。",
   "tashfeenahmed/freellmapi": "每月 74 亿 token 配额，集成 34 个免费 LLM 提供商及 635 个免费模型端点。统一封装为 /v1 接口，支持自定义 OpenAI 兼容端点。具备智能路由、自动故障转移及密钥加密功能。仅限个人实验使用。",
-  "TauricResearch/TradingAgents": "TradingAgents：基于多智能体大模型的金融交易框架",
+  "TauricResearch/TradingAgents": "TradingAgents：基于多智能体大语言模型的金融交易框架。",
   "Shubhamsaboo/awesome-llm-apps": "100+ AI 智能体、智能体技能及 RAG 应用，完全免费且开源。",
   "marin-community/marin": "用于基础模型研发的开源框架。",
   "DietrichGebert/ponytail": "让你的 AI 代理像团队里最懒的资深开发一样思考。最好的代码就是你从未写过的代码。",
@@ -92,7 +92,7 @@
   "ChromeDevTools/chrome-devtools-mcp": "把 Chrome 开发者工具开放给编程智能体使用。",
   "livekit/agents": "构建实时语音 AI 智能体的框架 🤖🎙️📹",
   "THU-MAIC/OpenMAIC": "OpenMAIC 多智能体交互课堂 —— 一键开启沉浸式多智能体学习体验",
-  "p-e-w/heretic": "大语言模型全自动去审查工具",
+  "p-e-w/heretic": "免训练的大语言模型修改：移除审查、抑制低质内容（slop）、减少谄媚，以及更多。",
   "bigskysoftware/htmx": "htmx - 为 HTML 提供强大功能的工具库",
   "every-app/open-seo": "Semrush 和 Ahrefs 的开源替代品",
   "Osmantic/ODS": "将你的电脑（PC、Mac 或 Linux）变身为 AI 服务器。支持大模型推理、聊天界面、语音交互、智能体、工作流、RAG 及图像生成。",
@@ -402,19 +402,17 @@
   "Leonxlnx/taste-skill": "为编程智能体赋予审美能力的技能集：包含艺术指导、参考图引用及浏览器检查功能，告别千篇一律的 AI 页面。",
   "YuJunZhiXue/dsh-purge": "DeepSeek Harness 破甲：支持为不同模型配置专属提示词，默认适配国产模型「小码酱」。求 Star 收藏 ⭐ 如需二次开发，请查看署名要求。",
   "AstrBotDevs/AstrBot": "集成了多种即时通讯平台、大模型、插件及 AI 功能的 AI Agent 助手与开发框架，可作为 OpenClaw 的开源替代方案。✨",
-<<<<<<< Updated upstream
   "cathrynlavery/diagram-design": "为 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid 与 Pi 准备的 44 种编辑型图表模板。自包含 HTML + SVG，无阴影、告别 Mermaid 套话。",
   "n8n-io/nod": "开源个人智能体，拥有自己的「电脑」：能追讨发票、为通话做准备、在真实网站上取消试用订阅，且行动前会先征询你的同意。由 n8n 出品，运行在你自己的机器上，模型可自选。",
   "obsidianmd/obsidian-skills": "Obsidian 的智能体技能。教你的智能体使用 Obsidian 及 Markdown、Bases、JSON Canvas 等开放格式。",
-  "jiwoochris/artex-global": "ARTEX 全球版——基于大语言模型的多智能体自主渗透测试框架。默认英文，可切换韩文／中文／西班牙文／日文。仅限授权、防御与检测用途。（上游：Autumn-27/ARTEX，AGPL-3.0 协议）"
-=======
-  "bitcoin/bitcoin": "Bitcoin Core 集成与暂存仓库",
-  "thesysdev/openui": "生成式 UI 的开放标准",
-  "Universidade-Livre/ciencia-da-computacao": "🎓 一条计算机科学自学之路！",
-  "ravindu644/Droidspaces-OSS": "一个适用于 Android 和 Linux 的轻量级 LXC 风格容器运行时。可零性能损耗地原生运行完整的 Linux 发行版。",
-  "BitterSecurity/Decepticon": "面向红队的自动化黑客智能体",
-  "Infisical/infisical": "Infisical 是一个用于保护密钥、证书、访问权限和 AI 智能体的开源平台。",
-  "VoltAgent/awesome-design-md": "汇集各大品牌设计系统的 DESIGN.md 文件分析。将其放入你的项目中，即可让编程智能体生成匹配的 UI。",
-  "yc-software/qm": "面向团队的多人智能体运行框架"
->>>>>>> Stashed changes
+  "jiwoochris/artex-global": "ARTEX 全球版——基于大语言模型的多智能体自主渗透测试框架。默认英文，可切换韩文／中文／西班牙文／日文。仅限授权、防御与检测用途。（上游：Autumn-27/ARTEX，AGPL-3.0 协议）",
+  "stablyai/orca": "Orca 是管理一整队并行智能体的 ADE（智能体开发环境）。用你自己的订阅即可运行任意编程智能体，桌面、移动端与 VPS 均可用。",
+  "bitcoin/bitcoin": "Bitcoin Core 的集成／暂存代码仓库。",
+  "thesysdev/openui": "生成式 UI（Generative UI）的开放标准。",
+  "Universidade-Livre/ciencia-da-computacao": "🎓 计算机科学自学成才之路！",
+  "ravindu644/Droidspaces-OSS": "轻量级的类 LXC 容器运行时，适用于 Android 与 Linux。可零性能损耗地原生运行完整的 Linux 发行版。",
+  "BitterSecurity/Decepticon": "面向红队的自主渗透攻击智能体。",
+  "Infisical/infisical": "Infisical 是开源平台，用于保护密钥、证书、访问权限与 AI 智能体。",
+  "VoltAgent/awesome-design-md": "知名品牌的 DESIGN.md 设计系统解析合集。把其中一份放进你的项目，编程智能体就能生成风格一致的 UI。",
+  "yc-software/qm": "面向团队的多人协作智能体运行框架。"
 }

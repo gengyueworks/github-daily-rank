@@ -395,6 +395,16 @@ MY_ZH = {
     "n8n-io/nod": "开源个人智能体，拥有自己的「电脑」：能追讨发票、为通话做准备、在真实网站上取消试用订阅，且行动前会先征询你的同意。由 n8n 出品，运行在你自己的机器上，模型可自选。",
     # 2026-11-27 周榜新增（obsidianmd 为原 kepano 组织迁移）
     "obsidianmd/obsidian-skills": "Obsidian 的智能体技能。教你的智能体使用 Obsidian 及 Markdown、Bases、JSON Canvas 等开放格式。",
+    # 2026-12-05 日榜新增
+    "bitcoin/bitcoin": "Bitcoin Core 的集成／暂存代码仓库。",
+    "thesysdev/openui": "生成式 UI（Generative UI）的开放标准。",
+    "Universidade-Livre/ciencia-da-computacao": "🎓 计算机科学自学成才之路！",
+    "ravindu644/Droidspaces-OSS": "轻量级的类 LXC 容器运行时，适用于 Android 与 Linux。可零性能损耗地原生运行完整的 Linux 发行版。",
+    "BitterSecurity/Decepticon": "面向红队的自主渗透攻击智能体。",
+    "Infisical/infisical": "Infisical 是开源平台，用于保护密钥、证书、访问权限与 AI 智能体。",
+    # 2026-12-05 周榜新增
+    "VoltAgent/awesome-design-md": "知名品牌的 DESIGN.md 设计系统解析合集。把其中一份放进你的项目，编程智能体就能生成风格一致的 UI。",
+    "yc-software/qm": "面向团队的多人协作智能体运行框架。",
 }
 
 
