@@ -454,3 +454,12 @@
 - **部署后复核**：本地与 `origin/main` 均 daily 16/16、weekly 16/16、zh_cache 407、0 冲突标记，rev-list 0/0；`git ls-tree -r origin/gh-pages` 含三页。线上首测首页/周报 200、日报 404（CDN 传播延迟），轮询第 3 次（约 30 秒）后三页全 200，日报 blob 含 2026-12-04 与当日仓库内容。工作树干净。
 - **结论**：当日上榜 日榜 16 + 周榜 16；数据/翻译/站点已生成并推送 `origin/main`（`8681317`），线上链接更新成功（三页均 200）。
 - **环境要点（稳定）**：代理 127.0.0.1:21879 可用；git/gh 经本地持久化代理配置走代理。新文件 CDN 传播延迟约 30 秒即恢复 200，无需重推。pre-commit 留恢复点 + 部署后复核译文数/冲突标记/线上状态仍是稳健流程。
+
+## 2026-12-05 (执行)
+- **抓取**：`scraper.py`（venv `envs/ghrank`，经 `HTTPS_PROXY` 代理 127.0.0.1:21879）成功。日榜 `data/daily/2026-12-05.json` = 11 个仓库；周榜 `data/weekly/2026-11-30.json`（本周一 1130，重抓覆盖）= 14 个仓库。
+- **翻译**：scraper 覆盖后日/周榜 `description_zh` 全空；首轮 `translate_missing.py` 从 MY_ZH + inject_zh + zh_cache 命中 日 4 + 周 15（累计计数，实际日 5 / 周 12 条），余 8 个新仓库（bitcoin/bitcoin、thesysdev/openui、Universidade-Livre/ciencia-da-computacao（葡语）、ravindu644/Droidspaces-OSS、BitterSecurity/Decepticon、Infisical/infisical；周榜 VoltAgent/awesome-design-md、yc-software/qm）人工校对中译写入 `MY_ZH`（标 2026-12-05 注释）并重跑，最终日榜 10/11、周榜 13/14 有译，未译的 2 个（andrewyng/openworker、anthropics/formal-math）上游简介本就为空、不臆造；zh_cache 416 条、0 冲突标记。
+- **生成**：`build.py` 重建 `site/daily/2026-12-05.html`、`site/weekly/2026-11-30.html`、`site/index.html`、`site/classics/index.html`、`site/tags/index.html`（ainews 双语风格）。
+- **部署冲突（已解决）**：并行自动化 ...629 抢推 `f749e7e`（仅 script_cache/tag_cache/zh_cache），把 `zh_cache.json` 写成带冲突标记的非法 JSON，远端周榜为旧版 16 条。本机 pre-commit（`e350400`）→ rebase 遇 zh_cache 单处冲突 → 用 `/tmp/ghrank_bak_1205` 本地干净版覆盖（416 条、0 标记，已核对远端新增 8 条译文本地全有）→ rebase 成 `d5ec225` → push main（0/0）→ `bash deploy_ghpages.sh`（main 无新提交属正常，gh-pages orphan 推送成功，DONE 链接）→ `site/` 由脚本复原。
+- **部署后复核**：本地与 `origin/main` 均日榜 11、周榜 14、zh_cache 416、0 冲突标记，rev-list 0/0，工作树干净；`git ls-tree -r origin/gh-pages` 含三页且日报 blob 含 2026-12-05 当日仓库。线上首测首页/周报 200、日报 404（CDN 传播延迟），第 2 次轮询（约 30 秒）后三页全 200。
+- **结论**：当日上榜 日榜 11 + 周榜 14；数据/翻译/站点已生成并推送 `origin/main`（`d5ec225`），线上链接更新成功（三页均 200）。
+- **环境要点（稳定）**：代理 127.0.0.1:21879 可用；git/gh 经本地持久化代理配置走代理。并行 ...629 抢推时 rebase 用本地干净备份覆盖 zh_cache 仍是最稳解（本次仅 1 处冲突，比 11-20 的 2 处温和）；deploy 脚本 `-X ours` 本次为 no-op 未覆盖译文。新文件 CDN 传播延迟约 30 秒即恢复 200，无需重推。
