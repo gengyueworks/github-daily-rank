@@ -177,7 +177,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "为你的智能体提供所需模型的一站式开源推理服务器与生产集群。",
+      "description_zh": "面向智能体所有模型需求的开源推理服务器与生产集群。",
       "script_zh": "做 Agent 最头疼的就是要同时调好几个模型。\n这个项目是一个专门给 Agent 打造的开源推理服务器。\n\n无论是 Embedding、重排序还是大模型，它都能统一托管调度。\n你不用再给每个模型单独搞一套环境了。\n直接挂上去，就能搞定高并发的生产级部署。\n\n它最厉害的地方在于资源利用率极高，而且开箱即用。\n不仅能让 Agent 响应更快，还能省下不少服务器费用。\n想把 Agent 项目推向生产环境，选它准没错。",
       "tags": [
         "Agent",
@@ -269,7 +269,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "智能体性能优化系统。为 Claude Code、Codex、Opencode、Cursor 等提供技能、本能、记忆、安全及前沿研发支持。",
+      "description_zh": "智能体性能优化系统。为 Claude Code、Codex、Opencode、Cursor 等提供技能、直觉、记忆、安全及前沿研发支持。",
       "script_zh": "写代码用 Cursor 或者 Claude Code 的朋友，一定要看看这个项目。\n\n它是一个专门给 AI 智能体做性能超强优化的系统。\n\n简单来说，它能给你的 AI 助手装上更强的记忆、直觉和安全防线。\n\n不管是写代码还是做研究，它都能让 AI 反应更快、更聪明。\n\n最厉害的是，它在 GitHub 上已经拿到了超过二十四万颗星！\n\n想让你的 AI 工具好用十倍，闭眼冲它就对了！",
       "tags": [
         "Agent",

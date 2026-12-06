@@ -2146,5 +2146,25 @@
   ],
   "yc-software/qm": [
     "Agent"
+  ],
+  "Niko1221/Strata": [
+    "大模型",
+    "AI工具",
+    "系统工具"
+  ],
+  "figma/mcp-server-guide": [
+    "Agent",
+    "设计"
+  ],
+  "ArnasDon/wacrm": [
+    "开发工具"
+  ],
+  "n8n-io/nod": [
+    "Agent",
+    "AI工具"
+  ],
+  "obsidianmd/obsidian-skills": [
+    "Agent",
+    "笔记"
   ]
 }
