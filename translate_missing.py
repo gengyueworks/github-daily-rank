@@ -20,6 +20,10 @@ CACHE = PROJECT / "zh_cache.json"
 
 # 本次需补译的仓库（高质量人工校对译文）
 MY_ZH = {
+    # 2026-12-06 日榜新增
+    "Niko1221/Strata": "让大型 AI 模型跑在任意消费级硬件上：Windows / Linux / Mac 一键安装。Strata 推理引擎支持 Intel、AMD、Nvidia 与 Apple 全平台硬件。",
+    "figma/mcp-server-guide": "Figma MCP 服务器使用指南。",
+    "ArnasDon/wacrm": "可自托管的 WhatsApp CRM 模板——共享收件箱、联系人、销售漏斗、群发消息与无代码自动化。Fork 一份，换上你的品牌，自己部署。",
     # 2026-12-04 周榜新增
     "jiwoochris/artex-global": "ARTEX 全球版——基于大语言模型的多智能体自主渗透测试框架。默认英文，可切换韩文／中文／西班牙文／日文。仅限授权、防御与检测用途。（上游：Autumn-27/ARTEX，AGPL-3.0 协议）",
     "cordiverse/cordis": "面向时空可组合性的元框架。",

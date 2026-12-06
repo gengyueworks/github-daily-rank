@@ -1,7 +1,7 @@
 {
   "anthropics/skills": "智能体技能公共仓库",
   "altic-dev/FluidVoice": "macOS 上最快且唯一的本地语音转文字应用，搭载自研 AI 增强模型。Wispr Flow 的本地替代方案。⭐ 对我们帮助很大 :) Windows 和 iOS 版本候补名单已开放，Linux 版本即将推出。",
-  "unslothai/unsloth": "本地运行与微调大模型及扩散模型的 UI 工具，支持 Qwen3.8、Kimi K3、MiniMax-H3、Gemma 4、DeepSeek-V4、FLUX 等多种模型。",
+  "unslothai/unsloth": "本地图形界面，用于运行与训练大语言模型和扩散模型，涵盖 Qwen3.8、Kimi K3、MiniMax-H3、Gemma 4、DeepSeek-V4、FLUX 等。",
   "megadose/holehe": "holehe 可以检测邮箱是否在 Twitter、Instagram 等网站注册过，并能通过“忘记密码”功能获取相关网站的账户信息。",
   "holaboss-ai/holaOS": "开源的一站式 AI Agent 工作台。支持运行 Claude Code、Codex 等各类 Agent，通过共享记忆连接你的工具（100+ 集成 + MCP）、应用、浏览器和文件。内置模型或支持自带密钥（BYOK）。",
   "kepano/obsidian-skills": "Obsidian 的智能体技能。让你的智能体学会使用 Obsidian CLI 以及 Markdown、Bases、JSON Canvas 等开放格式。",
@@ -25,7 +25,7 @@
   "mukul975/Anthropic-Cybersecurity-Skills": "面向 AI 智能体的 817 项结构化网络安全技能。映射至 MITRE ATT&CK、NIST CSF 2.0、MITRE ATLAS、D3FEND、NIST AI RMF 及 MITRE F3 六大框架，符合 agentskills.io 标准。兼容 Claude Code、GitHub Copilot、Cursor 等 20 余个平台，涵盖 29 个安全领域。采用 Apache 2.0 协议。",
   "AlexsJones/llmfit": "汇集数百种模型与供应商，一行命令即可检测你的硬件支持哪些模型。",
   "santifer/career-ops": "开源 AI 求职工具：自动扫描招聘网站，利用结构化评分标准（A-F 级及 1.0-5.0 分）评估职位，定制个人简历并追踪申请进度。支持在 AI 编程 CLI（如 Claude Code、Codex 等）中本地运行。",
-  "jundot/omlx": "专为 Apple Silicon 设计的 LLM 推理服务器，支持连续批处理与 SSD 缓存，可通过 macOS 菜单栏进行管理。",
+  "jundot/omlx": "面向 Apple Silicon 的大语言模型推理服务器，支持连续批处理与 SSD 缓存——可从 macOS 菜单栏管理。",
   "immich-app/immich": "高性能自托管照片和视频管理解决方案。",
   "agalwood/Motrix": "一款全功能的下载管理器。",
   "chaitanyagiri/munder-difflin": "本地多智能体测试框架",
@@ -56,7 +56,7 @@
   "Tencent/AI-Infra-Guard": "全栈 AI 红队评估平台，通过 Agent、技能、MCP、AI 基础设施扫描及 LLM 越狱评估，为 AI 生态系统提供安全保障。",
   "freestylefly/awesome-gpt-image-2": "Prompt as Code | GPT-Image2 工业级提示词引擎与模板库，涵盖 470+ 逆向工程案例与 20+ 工业级模板，提炼核心技能，持续更新中。",
   "block/buzz": "蜂群思维通讯平台",
-  "Alishahryar1/free-claude-code": "在终端、应用、IDE 或手机上免费使用 Claude Code、Codex、Pi 和 OpenCode（提供 13 亿以上免费 Token），支持语音交互且符合服务条款。",
+  "Alishahryar1/free-claude-code": "像 OpenClaw 一样，从你的终端、应用、IDE 或手机免费使用 Claude Code、Codex、Pi 与 OpenCode（13 亿+ 免费额度，支持语音，且符合服务条款）。",
   "tinyhumansai/openhuman": "你的个人 AI 超级智能。它能构建基于本地的生活记忆，是管理智能体集群与工作流的卓越编排者，也是深度的研究助手。",
   "VoltAgent/awesome-agent-skills": "精选 1000+ 来自官方开发团队及社区的智能体技能，兼容 Claude Code、Codex、Gemini CLI、Cursor 等多种工具。",
   "dani-garcia/vaultwarden": "用 Rust 编写的非官方 Bitwarden 兼容服务器，原名为 bitwarden_rs",
@@ -367,7 +367,7 @@
   "pookjw/HermesEnabler": "在任意 Apple Watch 设备上启用 Hermès 表盘。",
   "QwenLM/qwen-code": "一个运行在终端里的开源 AI 编程助手。",
   "ashhart/TensorFold": "支持 Metal、CUDA 和 Vulkan 的大模型推理引擎。",
-  "ggml-org/llama.cpp": "使用 C/C++ 进行大语言模型推理",
+  "ggml-org/llama.cpp": "用 C/C++ 实现的大语言模型推理。",
   "backnotprop/plannotator": "与智能体保持同步、掌控全局的工作空间——规划、决策、标注、审阅代码、与团队共享，并一键把所有反馈发送给智能体。",
   "louislam/uptime-kuma": "一款精美的自托管监控工具",
   "tradermonty/claude-trading-skills": "面向股票投资者与交易者的 Claude Code 技能——涵盖市场分析、技术图表、经济日历、选股筛选与交易策略开发。",
@@ -414,5 +414,8 @@
   "BitterSecurity/Decepticon": "面向红队的自主渗透攻击智能体。",
   "Infisical/infisical": "Infisical 是开源平台，用于保护密钥、证书、访问权限与 AI 智能体。",
   "VoltAgent/awesome-design-md": "知名品牌的 DESIGN.md 设计系统解析合集。把其中一份放进你的项目，编程智能体就能生成风格一致的 UI。",
-  "yc-software/qm": "面向团队的多人协作智能体运行框架。"
+  "yc-software/qm": "面向团队的多人协作智能体运行框架。",
+  "Niko1221/Strata": "让大型 AI 模型跑在任意消费级硬件上：Windows / Linux / Mac 一键安装。Strata 推理引擎支持 Intel、AMD、Nvidia 与 Apple 全平台硬件。",
+  "figma/mcp-server-guide": "Figma MCP 服务器使用指南。",
+  "ArnasDon/wacrm": "可自托管的 WhatsApp CRM 模板——共享收件箱、联系人、销售漏斗、群发消息与无代码自动化。Fork 一份，换上你的品牌，自己部署。"
 }
