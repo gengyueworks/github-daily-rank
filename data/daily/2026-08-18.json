@@ -110,7 +110,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "面向 AI 智能体的 817 项结构化网络安全技能。映射至 MITRE ATT&CK、NIST CSF 2.0、MITRE ATLAS、D3FEND、NIST AI RMF 及 MITRE F3 六大框架，符合 agentskills.io 标准。支持 Claude Code、GitHub Copilot、Cursor 等 20 余个平台，涵盖 29 个安全领域。采用 Apache 2.0 协议。",
+      "description_zh": "面向 AI 智能体的 817 项结构化网络安全技能。映射至 MITRE ATT&CK、NIST CSF 2.0、MITRE ATLAS、D3FEND、NIST AI RMF 及 MITRE F3 六大框架，符合 agentskills.io 标准。支持 Claude Code、GitHub Copilot、Cursor 等 20 余个平台，涵盖 29 个安全领域，采用 Apache 2.0 协议。",
       "script_zh": "这个项目是一个专门给 AI 准备的网络安全技能库。\n\n它把八百多个专业的安全技能打包整理好，能直接喂给你的 AI 助手。\n\n像 Cursor、Copilot 还有 Claude 导入它后，就能立马变身安全专家。\n\n最厉害的是，它完美对接了 MITRE 和 NIST 等六大权威安全框架。\n\n不仅好用而且完全开源，直接帮你省掉了手动训练 AI 的大把时间！",
       "tags": [
         "Agent",
@@ -201,7 +201,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "其他",
-      "description_zh": "高性能自托管照片和视频管理解决方案。",
+      "description_zh": "高性能自托管照片和视频管理方案。",
       "script_zh": "手机相册空间又不够用了吗？\n这个项目能帮你省下买云服务的钱。\n它是一个可以自己部署的极速私有云相册。\n\n你只需要把它装在旧电脑或者 NAS 上。\n手机装上配套软件，就能在后台自动备份照片和视频。\n\n最酷的是，它的使用体验简直和谷歌相册一模一样。\n不仅运行速度极快，还自带超强的人脸识别和智能搜索。\n数据全部存在自己家里，安全又不用花一分钱！",
       "tags": [
         "图片",

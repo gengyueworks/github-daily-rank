@@ -293,7 +293,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "Huashu Design 3.0 · 输入一句话，即可获取可交付的设计方案：网页/App 原型、可编辑 PPTX、动画及信息图 · 提供六选三方案 · 内置 84 种带样张的风格库 · 越用越懂你的外观账本与设计体检 · 为 Claude Code、Codex、Cursor 及各类 Agent 提供原生 HTML 设计能力",
+      "description_zh": "Huashu Design 3.0 · 输入一句话，即可获取可交付的设计方案：网页/App 原型、可编辑 PPTX、动画及信息图 · 提供六选三方案 · 内置 84 种带样张的风格库 · 具备越用越懂你的外观账本与设计体检功能 · 为 Claude Code、Codex、Cursor 及各类 Agent 提供原生 HTML 设计能力",
       "script_zh": "这个项目能让你的 AI 编程助手秒变资深设计师。\n只要在 Cursor 里给它一句话，它就能直接吐出可交付的设计稿。\n\n不管是网页、App 原型，还是能直接编辑的 PPT，它全都能做。\n它还会一口气生成多个完全不同的方向，解决你没灵感的问题。\n\n最绝的是它内置了八十多种风格库，还能记住你的视觉偏好。\n你用得越多它就越懂你的审美，绝对是开发者必备的设计外脑！",
       "tags": [
         "Agent",

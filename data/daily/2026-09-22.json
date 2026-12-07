@@ -267,7 +267,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "OpenAI Codex 桌面端/CLI 可视化管理工具，支持 Provider/API 切换、会话同步、提示词注入、Skills/MCP 管理及 TOML 配置可视化，跨平台可用。",
+      "description_zh": "OpenAI Codex 桌面端/CLI 可视化管理工具，支持 Provider/API 切换、会话同步、提示词注入、Skills/MCP 管理及 TOML 配置可视化，支持跨平台使用。",
       "script_zh": "这个项目是一个专门用来可视化管理 OpenAI Codex 的跨平台神器。\n平时用 Codex 命令行写代码，手动改配置是不是很繁琐？\n\n它直接给终端加了个超赞的图形界面。\n你不仅能一键切换 API 密钥，还能实时同步会话并注入提示词。\n\n最赞的是它支持可视化的 Skills 和 MCP 插件管理。\n复杂的 TOML 配置文件点点鼠标就能搞定。\n它彻底让 AI 编程告别折腾，效率直接拉满！",
       "tags": [
         "Agent",

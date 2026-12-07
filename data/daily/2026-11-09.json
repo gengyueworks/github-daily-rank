@@ -24,7 +24,7 @@
         "安全",
         "数据"
       ],
-      "description_zh": "通过用户名在各大社交网络上搜索账号"
+      "description_zh": "通过用户名在各大社交网络上追踪社交媒体账号"
     },
     {
       "rank": 2,
@@ -138,7 +138,7 @@
         "前端",
         "Agent"
       ],
-      "description_zh": "一个完全可定制且支持 AI Agent 的开源设计系统"
+      "description_zh": "一个完全可定制且适配 AI Agent 的开源设计系统"
     },
     {
       "rank": 7,
@@ -207,7 +207,7 @@
         "AI工具",
         "开发工具"
       ],
-      "description_zh": "面向月度长会话的上下文压缩插件，支持小窗口（100K 足矣）并节省 5 倍 Token。billion-context 是你所需的一切。"
+      "description_zh": "面向月级长会话的上下文压缩插件，支持小窗口（100K 足矣）并节省 5 倍 Token。billion-context 是你所需的一切。"
     }
   ]
 }

@@ -208,7 +208,7 @@
       "period_label": "本周",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "赋予编程智能体审美能力的技能集：包含艺术指导、参考图及浏览器检查功能，告别千篇一律的 AI 页面。",
+      "description_zh": "为编程智能体赋予审美能力的技能集：包含艺术指导、参考图引用及浏览器检查功能，告别通用的 AI 页面生成。",
       "tags": [
         "Agent",
         "AI工具",
@@ -320,7 +320,7 @@
       "period_label": "本周",
       "topics": [],
       "category": "其他",
-      "description_zh": "DeepSeek Harness 破甲：支持为不同模型配置专属提示词，默认适配国产模型「小码酱」。求 Star 收藏 ⭐ 如需二次开发，请查看署名要求。",
+      "description_zh": "DeepSeek Harness 破甲：支持为不同模型配置专属提示词，默认适配国模「小码酱」。求 Star 收藏 ⭐ 二开请遵循署名要求。",
       "tags": [
         "大模型",
         "安全",
@@ -343,7 +343,7 @@
       "period_label": "本周",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "集成了多种即时通讯平台、大模型、插件及 AI 功能的 AI Agent 助手与开发框架，可作为 OpenClaw 的开源替代方案。✨",
+      "description_zh": "集成多种即时通讯平台、大模型、插件及 AI 功能的 AI Agent 助手与开发框架，可作为 OpenClaw 的开源替代方案。✨",
       "tags": [
         "Agent",
         "AI工具",

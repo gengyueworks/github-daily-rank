@@ -19,7 +19,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "一个完全可定制且支持 AI Agent 的开源设计系统",
+      "description_zh": "一个完全可定制且适配 AI Agent 的开源设计系统",
       "script_zh": "这个项目是 Meta 开源的新一代前端设计系统。\n它最大的特色，就是天生为 AI Agent 做了深度适配。\n\n以前让 AI 写界面代码，经常样式跑偏、全靠乱猜。\n它把整套设计规范彻底结构化，AI 助手一读就懂。\n生成的页面直接符合你的要求，根本不用人工来回修补。\n\n不仅能完全定制，还真正打通了 AI 协同。\n绝对是接下来搞全自动开发不可错过的神器！",
       "tags": [
         "设计",
@@ -158,7 +158,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "移动端",
-      "description_zh": "人人皆可使用的个人理财应用（由社区共同打造）",
+      "description_zh": "人人皆可参与的个人理财应用",
       "script_zh": "这个项目是一个斩获上万星的开源个人记账神器。\n它专门用来帮你轻松打理所有的个人财务。\n\n平时记账最烦广告满天飞，或者担心隐私被偷看。\n用它就能把日常收支、预算规划和资产变动整理得清清楚楚。\n\n最打动人的是它完全由开源社区共同打造。\n界面不仅干净好看，还没有任何恶心的付费套路。\n所有财务数据都牢牢攥在你自己手里，用起来既省心又踏实！",
       "tags": []
     },
@@ -200,7 +200,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "OpenAI Codex 安全命令行工具与 TypeScript SDK，用于发现、验证并修复安全漏洞。npm: https://www.npmjs.com/package/@openai/codex-security",
+      "description_zh": "OpenAI Codex 安全命令行工具及 TypeScript SDK，用于发现、验证并修复安全漏洞。npm: https://www.npmjs.com/package/@openai/codex-security",
       "script_zh": "这是 OpenAI 官方推出的代码安全扫描工具。\n它同时提供了命令行和 SDK，能直接接入你的开发流程。\n\n你只要在项目里跑一下，它就会全盘扫描潜在漏洞。\n最绝的是它不仅能找出风险，还能直接帮你把修复代码写好。\n\n传统工具只会疯狂报错，它却靠大模型真正理解业务逻辑。\n从发现漏洞到生成补丁一气呵成，相当于给你配了个随身安全专家！",
       "tags": [
         "安全",
