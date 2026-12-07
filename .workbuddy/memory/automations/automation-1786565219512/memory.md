@@ -463,3 +463,12 @@
 - **部署后复核**：本地与 `origin/main` 均日榜 11、周榜 14、zh_cache 416、0 冲突标记，rev-list 0/0，工作树干净；`git ls-tree -r origin/gh-pages` 含三页且日报 blob 含 2026-12-05 当日仓库。线上首测首页/周报 200、日报 404（CDN 传播延迟），第 2 次轮询（约 30 秒）后三页全 200。
 - **结论**：当日上榜 日榜 11 + 周榜 14；数据/翻译/站点已生成并推送 `origin/main`（`d5ec225`），线上链接更新成功（三页均 200）。
 - **环境要点（稳定）**：代理 127.0.0.1:21879 可用；git/gh 经本地持久化代理配置走代理。并行 ...629 抢推时 rebase 用本地干净备份覆盖 zh_cache 仍是最稳解（本次仅 1 处冲突，比 11-20 的 2 处温和）；deploy 脚本 `-X ours` 本次为 no-op 未覆盖译文。新文件 CDN 传播延迟约 30 秒即恢复 200，无需重推。
+
+## 2026-12-06 (执行)
+- **抓取**：`scraper.py`（venv `envs/ghrank`，经 `HTTPS_PROXY` 代理 127.0.0.1:21879）成功。日榜 `data/daily/2026-12-06.json` = 14 个仓库；周榜 `data/weekly/2026-11-30.json`（本周一 1130，重抓覆盖）= 13 个仓库。
+- **翻译**：scraper 覆盖后日/周榜 `description_zh` 全空；首轮 `translate_missing.py` 从 MY_ZH + inject_zh + zh_cache 命中 日 11 + 周 23（累计计数）；余 3 个日榜新仓库（Niko1221/Strata、figma/mcp-server-guide、ArnasDon/wacrm）人工校对中译写入 `MY_ZH`（标 2026-12-06 注释）并重跑，最终日榜 14/14、周榜 12/13 有译，未译的 `anthropics/formal-math` 上游简介本就为空、不臆造；zh_cache 419 条、0 冲突标记。
+- **生成**：`build.py` 重建 `site/daily/2026-12-06.html`、`site/weekly/2026-11-30.html`、`site/index.html`、`site/classics/index.html`、`site/tags/index.html`（ainews 双语风格）。
+- **部署（顺过、无并行冲突）**：部署前本地与 `origin/main` 同步（0/0），无 ...629 抢推。备份全译数据到 `/tmp/ghrank_ready_1206` → pre-commit 留恢复点（`ccd6b19`）→ `bash deploy_ghpages.sh`（`-X ours` rebase 成 no-op 未覆盖译文；push main + gh-pages orphan 均成功，DONE 链接）。
+- **部署后复核**：本地与 `origin/main` 均日榜 14/14、周榜 12/13、zh_cache 419、0 冲突标记，rev-list 0/0，工作树干净；`git ls-tree -r origin/gh-pages` 含三页。线上首测首页/周报 200、日报 404（CDN 传播延迟），第 2 次轮询（约 20 秒）后三页全 200，日报页含 2026-12-06 当日仓库与中文译文，首页含当日链接。
+- **结论**：当日上榜 日榜 14 + 周榜 13；数据/翻译/站点已生成并推送 `origin/main`（`ccd6b19`），线上链接更新成功（三页均 200）。
+- **环境要点（稳定）**：代理 127.0.0.1:21879 可用；git/gh 经本地持久化代理配置走代理。上游空简介仓库（如 anthropics/formal-math）按惯例不臆造译文，属正常缺口。新文件 CDN 传播延迟约 20 秒即恢复 200，无需重推。
