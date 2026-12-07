@@ -19,7 +19,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "阿里巴巴大规模实战验证的高效代码评审工具。采用确定性流水线与 LLM Agent 混合架构，支持精准的行级代码注释，内置多语言规则集（涵盖 NPE、线程安全、XSS、SQL 注入等），并兼容 OpenAI 与 Anthropic 接口。",
+      "description_zh": "阿里巴巴大规模实战验证的高效代码评审工具。采用确定性流水线与 LLM Agent 的混合架构，支持精确到行的代码注释，内置多语言安全规则集（涵盖 NPE、线程安全、XSS、SQL 注入等），并兼容 OpenAI 与 Anthropic 接口。",
       "script_zh": "阿里开源的 open-code-review，是一个帮你自动做代码审查的 AI 工具。\n\n你在提交代码时，它能精准定位到具体的代码行，直接给出修改意见。\n像空指针、线程安全、SQL注入这种常见漏洞，它都能提前帮你拦截掉。\n\n最厉害的是它结合了传统规则和大模型的混合架构，既快又准。\n它不仅在阿里内部经过了海量业务检验，还完美兼容主流大模型。\n\n想提升团队的代码质量，这个项目绝对值得你去尝试！",
       "tags": [
         "开发工具",
@@ -107,7 +107,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "其他",
-      "description_zh": "Homebrew 的官方 macOS 图形界面",
+      "description_zh": "Homebrew 官方 macOS 图形界面",
       "script_zh": "Mac 用户用 Homebrew 搞包管理，是不是早就厌倦敲命令行了？\n这个项目就是官方专门推出的 macOS 图形界面工具。\n\n它能让你像逛应用商店一样，直接点鼠标去搜索、安装和更新软件。\n甚至清理缓存和卸载依赖，都能一键搞定。\n\n你再也不用死记各种终端指令，也不怕看不懂一堆报错提示了。\n最棒的是官方自研，Mac 原生设计，轻快又丝滑。\n这绝对是 Mac 开发者和懒人必备的神器！",
       "tags": [
         "系统工具",
@@ -129,7 +129,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "开源 AI 销售操作系统 — 自托管 CRM，集成原生 AI 智能体与 WhatsApp (WAHA)。为通过聊天进行销售的企业提供的 Kommo、Octadesk 和 Intercom 开源替代方案。支持 MCP、多租户及 LGPD 合规。",
+      "description_zh": "开源 AI 销售操作系统。一款支持私有化部署的 CRM，内置 AI 智能体及 WhatsApp (WAHA) 集成。它是 Kommo、Octadesk 和 Intercom 的开源替代方案，专为聊天销售业务打造。支持 MCP、多租户及 LGPD 合规。",
       "script_zh": "这个项目是一个专为聊单销售打造的开源 AI 销售系统。\n只要你是靠 WhatsApp 聊天卖货，它就能把客服和销售全盘接管。\n\n它内置了原生 AI 智能体，能像真实销售一样自动回复客户、跟进订单。\n相比昂贵的商业 CRM，它支持完全私有化部署，既省钱又能保障数据安全。\n\n它还提前兼容了最新的 MCP 协议，扩展能力直接拉满。\n想用 AI 自动聊天卖货，选它就对了！",
       "tags": [
         "Agent",
@@ -151,7 +151,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "其他",
-      "description_zh": "将你的编程智能体转化为研究智能体",
+      "description_zh": "使用任意模型运行并行研究智能体",
       "script_zh": "这个项目是一个能让你同时跑多个 AI 助手做科研的开源框架。\n你只要给它一个主题，它就能并行调度大模型去搜文献、读论文、做总结。\n\n以前你自己要啃几周的厚资料，交给它几分钟就能搞定。\n最赞的是它完全不挑模型，不管是 OpenAI 还是本地开源模型都能套用。\n\n想搞深度调研又怕文献海的人，这个项目绝对值得你立马收藏。",
       "tags": [
         "Agent",
@@ -196,7 +196,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "功能强大的开源 ChatGPT 克隆版，支持多模型切换、智能体、MCP、技能、代码解释器、Artifacts 及多种主流 AI 服务（DeepSeek、OpenAI、Anthropic 等），具备多用户认证与自托管能力。",
+      "description_zh": "功能强大的开源 ChatGPT 克隆版，支持多模型切换（DeepSeek, Anthropic, OpenAI, Gemini 等）、AI 智能体、MCP、代码解释器、Artifacts、多用户认证及私有化部署。",
       "script_zh": "这个项目是一个极其强大的开源大模型统一对话面板。\n\n你可以把它看作是能私有部署的超强版 ChatGPT。\n无论是 DeepSeek 还是 Claude，接上 API 就能在一个界面里随时切换。\n它还支持多用户权限管理，非常适合团队或者多人共享使用。\n\n最绝的是它把各种顶配功能全都集成了！\n代码解释器、动态渲染，甚至是最新的 MCP 协议它都支持。\n想免费搭一个安全全能的私有 AI 平台，选它就对了！",
       "tags": [
         "AI工具",
@@ -289,7 +289,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "开发工具",
-      "description_zh": "下载 Udemy、Hotmart 课程、YouTube 视频、音乐及电子书（支持 1800+ 网站），无需终端。这是一款适用于 Windows、macOS 和 Linux 的免费开源桌面应用，内置课程播放器、PDF/EPUB 阅读器和音乐库。基于 yt-dlp 开发，文件完全保存在本地。",
+      "description_zh": "下载 Udemy、Hotmart 课程、YouTube 视频、音乐及电子书，支持 1800 多个网站，无需终端操作。这是一款适用于 Windows、macOS 和 Linux 的免费开源桌面应用，内置课程播放器、PDF/EPUB 阅读器及音乐库。基于 yt-dlp 开发，所有文件均保存在本地。",
       "script_zh": "这个项目是个全能型的媒体下载和播放工具。\n\n你不用再敲命令行了，粘贴链接就能下载网课、视频、音乐甚至电子书。\n它支持超过 1800 个网站，像 YouTube 和 Udemy 都能一键抓取。\n\n最爽的是它自带了播放器和阅读器，资源下载完就能直接看。\n底层用的是命令行神仙工具，但它包装成了好看的桌面软件，各大系统都能用。\n\n所有文件都保存在你自己电脑里，完全免费还保护隐私，非常值得试试！",
       "tags": [
         "音视频",

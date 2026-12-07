@@ -307,7 +307,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "其他",
-      "description_zh": "一套切实可行的智能体技能框架与软件开发方法论。",
+      "description_zh": "一套行之有效的智能体技能框架与软件开发方法论。",
       "script_zh": "想让 AI 真正帮你写代码，一定要看看这个项目。\n\n它是一个专门为 AI 智能体打造的技能框架和软件开发方法论。\n\n简单来说，它能把复杂的开发任务拆解成 AI 听得懂、做得到的具体技能。\n\n这就解决了以前 AI 写代码总是翻车、不靠谱的痛点。\n\n最厉害的是，它是真正能在实际生产中落地的。\n\n它不玩虚的概念，而是提供了一套行之有效的实战规范，让你的 AI 助手瞬间战力爆表。",
       "tags": [
         "Agent",
@@ -330,7 +330,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "智能体性能优化系统。为 Claude Code、Codex、Opencode、Cursor 等提供技能、直觉、记忆、安全及前沿研发支持。",
+      "description_zh": "智能体性能优化系统。为 Claude Code、Codex、Opencode、Cursor 等提供技能、本能、记忆、安全及前沿研发支持。",
       "script_zh": "写代码用 Cursor 或者 Claude Code 的朋友，一定要看看这个项目。\n\n它是一个专门给 AI 智能体做性能超强优化的系统。\n\n简单来说，它能给你的 AI 助手装上更强的记忆、直觉和安全防线。\n\n不管是写代码还是做研究，它都能让 AI 反应更快、更聪明。\n\n最厉害的是，它在 GitHub 上已经拿到了超过二十四万颗星！\n\n想让你的 AI 工具好用十倍，闭眼冲它就对了！",
       "tags": [
         "Agent",
@@ -420,7 +420,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "学习资源",
-      "description_zh": "MCP 服务器资源集合。",
+      "description_zh": "MCP 服务器资源汇总。",
       "script_zh": "这个项目是目前最火的 MCP 服务资源大汇总。\n\n简单来说，它能让你的 AI 助手直接连接各种外部工具。\n比如查数据库、读本地文件，甚至是直接调用 API。\n\n最厉害的是，这里收录的工具全是现成的，开箱即用。\n狂揽九万多星就证明它有多实用，想让 AI 变身全能助手，闭眼收藏它就够了！",
       "tags": [
         "Agent",

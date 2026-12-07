@@ -111,7 +111,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "让任何 AI 智能体进化为 AI 科学家。全球超 17.5 万名科研人员使用的首选智能体技能库。内置 163 项经核验的即用型技能，涵盖生物、化学、医学及药物研发领域的 100 多个科学数据库。兼容 Cursor、Claude Code、Codex、Pi、Antigravity 及开放式智能体技能标准。",
+      "description_zh": "将任何 AI Agent 转化为 AI 科学家。全球超 17.5 万名科学家使用的首选科学技能库。提供 163 项经过验证的即用型技能及 100 多个涵盖生物、化学、医学和药物发现领域的科学数据库。兼容 Cursor、Claude Code、Codex、Pi、Antigravity 及开放式 Agent Skills 标准。",
       "script_zh": "这个项目能把任何 AI 助手直接变成顶尖的 AI 科学家。\n\n不管你是搞生物、化学还是做新药研发，它都能帮上大忙。\n它内置了上百个科学数据库和 160 多种现成的专业技能。\n\n你只需把它接入 Cursor 或者 Claude，AI 就能帮你查文献、分析分子结构。\n全球已经有十几万科学家在用它了，绝对是科研人员的超级外挂！",
       "tags": [
         "Agent",

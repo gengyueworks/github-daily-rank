@@ -110,7 +110,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "其他",
-      "description_zh": "⚡️ Logitech Options+ 的原生本地化替代方案，使用 Rust 编写 🦀 — 支持通过 HID++ 协议重映射按键、调节 DPI 和 SmartShift。无需登录账号，无遥测数据。",
+      "description_zh": "⚡️Logitech Options+ 的原生本地化替代方案，使用 Rust 编写 🦀 — 支持通过 HID++ 重新映射按键、调节 DPI 和 SmartShift。无需登录账号，无遥测数据。",
       "script_zh": "罗技官方的驱动软件是不是又臃肿又难用？\n\n这个项目就是它的开源平替。\n\n它用Rust语言重写了鼠标控制逻辑。\n\n你可以用它轻松改键、调DPI，还能设置滚轮的模式切换。\n\n最牛的是它完全运行在本地。\n\n不需要你注册账号，也没有任何烦人的后台隐私收集。\n\n内存占用极低，即开即用，简直是纯净党和老设备的救星！",
       "tags": [
         "系统工具"
@@ -131,7 +131,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "其他",
-      "description_zh": "蜂群思维通信平台",
+      "description_zh": "蜂群思维交流平台",
       "script_zh": "这个项目是一个超酷的群脑协作通讯平台。\n\n它能把团队里所有人的想法和数据实时缝合起来。\n大家沟通起来就像在共用同一个大脑，完全没有信息差。\n\n不管任务多复杂，它都能帮你们瞬间达成共识。\n最厉害的是它完全去中心化，而且响应速度极快。\n\n难怪它在 GitHub 上能拿到三万多颗星，想体验无缝协作就赶紧去看看吧！",
       "tags": [
         "系统工具"
@@ -219,7 +219,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "智能体性能优化系统。为 Claude Code、Codex、Opencode、Cursor 等提供技能、直觉、记忆、安全及前沿研发支持。",
+      "description_zh": "智能体性能优化系统。为 Claude Code、Codex、Opencode、Cursor 等提供技能、本能、记忆、安全及前沿研发支持。",
       "script_zh": "写代码用 Cursor 或者 Claude Code 的朋友，一定要看看这个项目。\n\n它是一个专门给 AI 智能体做性能超强优化的系统。\n\n简单来说，它能给你的 AI 助手装上更强的记忆、直觉和安全防线。\n\n不管是写代码还是做研究，它都能让 AI 反应更快、更聪明。\n\n最厉害的是，它在 GitHub 上已经拿到了超过二十四万颗星！\n\n想让你的 AI 工具好用十倍，闭眼冲它就对了！",
       "tags": [
         "Agent",
@@ -360,7 +360,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "运维 / 云",
-      "description_zh": "为开发者和运维人员整理的提供免费套餐的 SaaS、PaaS 及 IaaS 服务列表。",
+      "description_zh": "面向开发运维与基础设施开发人员的免费 SaaS、PaaS 及 IaaS 服务清单。",
       "script_zh": "这个项目是一个专门收集免费开发者资源的宝藏清单。\n平时想做个副业或者写个小玩具，最怕服务器和数据库要花钱。\n\n用它就能一键找到各种免费的云服务、API和托管平台。\n它在 GitHub 上已经拿了超过十三万颗星。\n\n里面的资源全是大家肉身测试过、真正好用且有免费额度的。\n赶紧去收藏一下，以后白嫖云资源就靠它了！",
       "tags": [
         "开发工具",

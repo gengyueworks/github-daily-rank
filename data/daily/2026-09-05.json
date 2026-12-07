@@ -42,7 +42,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "让你的 AI 代理像团队里最懒的资深开发一样思考。最好的代码就是你从未写过的代码。",
+      "description_zh": "让你的 AI 智能体像团队里最懒的资深开发者一样思考。最好的代码，就是你从未写过的代码。",
       "script_zh": "这个项目能让你的 AI 助手瞬间变成办公室里最懒的资深开发。\n它专门解决 AI 喜欢胡乱堆砌代码的毛病。\n只要用上它，AI 就会想方设法用最少、最聪明的代码来搞定需求。\n\n毕竟最牛的代码就是你根本不用写的代码。\n它能帮你省掉以后重构和维护的无尽痛苦，难怪在 GitHub 上直接狂斩十一万颗星！\n想让你的 AI 别再瞎写垃圾代码了，赶紧去试试它吧！",
       "tags": [
         "Agent",
@@ -86,7 +86,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "智能体性能优化系统。为 Claude Code、Codex、Opencode、Cursor 等提供技能、直觉、记忆、安全及前沿研发支持。",
+      "description_zh": "智能体性能优化系统。为 Claude Code、Codex、Opencode、Cursor 等提供技能、本能、记忆、安全及前沿研发支持。",
       "script_zh": "写代码用 Cursor 或者 Claude Code 的朋友，一定要看看这个项目。\n\n它是一个专门给 AI 智能体做性能超强优化的系统。\n\n简单来说，它能给你的 AI 助手装上更强的记忆、直觉和安全防线。\n\n不管是写代码还是做研究，它都能让 AI 反应更快、更聪明。\n\n最厉害的是，它在 GitHub 上已经拿到了超过二十四万颗星！\n\n想让你的 AI 工具好用十倍，闭眼冲它就对了！",
       "tags": [
         "Agent",
@@ -133,7 +133,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "一种消除文本中 AI 生成痕迹的智能体技能",
+      "description_zh": "一种用于去除文本中 AI 生成痕迹的智能体技能",
       "script_zh": "这个项目是一个能帮文本秒洗“AI味”的技能插件。\n平时用 AI 写的文章总有一种机械套路感对吧？\n它就是专门用来搞定这个痛点的。\n\n接入工作流后，它会自动抹掉那些刻板的套话。\n让文字瞬间变得像真人写的一样自然顺畅。\n\n这个项目在 GitHub 上已经狂揽了四万多星！\n让你既有 AI 的高效，又有真人的烟火气，非常值得尝试！",
       "tags": [
         "Agent",
@@ -202,7 +202,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "开源推理服务器，为你的硬件运行最佳本地模型，并可无缝接入你现有的智能体。支持 Pi、OpenCode、Hermes、OpenClaw、Codex、Claude Code、Oh My Pi 和 Cline。",
+      "description_zh": "开源推理服务器，为你的硬件运行最佳本地模型，并可接入你现有的智能体。支持 Pi、OpenCode、Hermes、OpenClaw、Codex、Claude Code、Oh My Pi 和 Cline。",
       "script_zh": "这是一个能把本地大模型无缝接入常用 AI 助手的开源推理服务器！\n平时想用本地模型跑代码助手，总卡在配置繁琐和显存不够上。\n\n这个项目能直接把你现有的 Claude Code 或 Cline 等工具一键连通。\n它会自动识别你的硬件，实时匹配并运行最适合你设备的本地模型。\n\n你完全不用折腾复杂参数，就能享有低延迟又安全的本地体验。\n想兼顾数据安全和高效开发的同学，它绝对值得关注！",
       "tags": [
         "Agent",
