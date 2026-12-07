@@ -2166,5 +2166,16 @@
   "obsidianmd/obsidian-skills": [
     "Agent",
     "笔记"
+  ],
+  "jesdga95/basalt": [
+    "大模型",
+    "开发工具"
+  ],
+  "RinDig/icm-architect": [
+    "Agent",
+    "开发工具"
+  ],
+  "kunkundi/crossdesk": [
+    "系统工具"
   ]
 }
