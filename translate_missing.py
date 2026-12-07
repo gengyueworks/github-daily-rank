@@ -409,6 +409,15 @@ MY_ZH = {
     # 2026-12-05 周榜新增
     "VoltAgent/awesome-design-md": "知名品牌的 DESIGN.md 设计系统解析合集。把其中一份放进你的项目，编程智能体就能生成风格一致的 UI。",
     "yc-software/qm": "面向团队的多人协作智能体运行框架。",
+    # 2026-12-08 新增
+    "RinDig/icm-architect": "智能体技能：把任意流程、想法或问题设计成 ICM 工作区（以文件夹结构作为智能体架构），或把已有文件夹重组为 ICM 工作区。",
+    "jesdga95/basalt": "针对 NVIDIA Blackwell 架构优化的本地推理引擎。",
+    "magnitudedev/magnitude": "开源推理引擎，把模型分散到你的 GPU、内存与 SSD 上运行，让普通 Mac 和 PC 也能跑得动。支持 Apple Silicon、NVIDIA、AMD、Intel，甚至只有 CPU 的机器。",
+    "lukasz-madon/awesome-remote-job": "精选的优质远程工作与资源清单，灵感来自 https://github.com/vinta/awesome-python。",
+    "flectar/mail": "从零打造，只为速度。Flectar Mail 提供原生性能、瞬时启动，空闲时仅占用约 20 MB 私有内存。",
+    "jackwener/OpenCLI": "把任意网站变成命令行工具，并让 AI 智能体复用你已登录的浏览器。",
+    "avelino/awesome-go": "精选的优质 Go 框架、库与软件清单。",
+    "kunkundi/crossdesk": "轻量级跨平台远程桌面软件，支持通过 Web 客户端访问。",
 }
 
 
