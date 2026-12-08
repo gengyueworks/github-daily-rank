@@ -2177,5 +2177,17 @@
   ],
   "kunkundi/crossdesk": [
     "系统工具"
+  ],
+  "lukasz-madon/awesome-remote-job": [],
+  "flectar/mail": [
+    "系统工具"
+  ],
+  "jackwener/OpenCLI": [
+    "Agent",
+    "AI工具",
+    "开发工具"
+  ],
+  "avelino/awesome-go": [
+    "开发工具"
   ]
 }
