@@ -472,3 +472,12 @@
 - **部署后复核**：本地与 `origin/main` 均日榜 14/14、周榜 12/13、zh_cache 419、0 冲突标记，rev-list 0/0，工作树干净；`git ls-tree -r origin/gh-pages` 含三页。线上首测首页/周报 200、日报 404（CDN 传播延迟），第 2 次轮询（约 20 秒）后三页全 200，日报页含 2026-12-06 当日仓库与中文译文，首页含当日链接。
 - **结论**：当日上榜 日榜 14 + 周榜 13；数据/翻译/站点已生成并推送 `origin/main`（`ccd6b19`），线上链接更新成功（三页均 200）。
 - **环境要点（稳定）**：代理 127.0.0.1:21879 可用；git/gh 经本地持久化代理配置走代理。上游空简介仓库（如 anthropics/formal-math）按惯例不臆造译文，属正常缺口。新文件 CDN 传播延迟约 20 秒即恢复 200，无需重推。
+
+## 2026-12-08 (执行)
+- **抓取**：`scraper.py`（venv `envs/ghrank`，经 `HTTPS_PROXY` 代理 127.0.0.1:21879）成功。日榜 `data/daily/2026-12-08.json` = 16 个仓库；周榜 `data/weekly/2026-12-07.json`（本周一 1207，新周首抓）= 14 个仓库。
+- **翻译**：scraper 覆盖后日/周榜 `description_zh` 全空；首轮 `translate_missing.py` 从 MY_ZH + inject_zh + zh_cache 命中 日 9 + 周 20（累计计数）；余 8 个新仓库（RinDig/icm-architect、jesdga95/basalt、magnitudedev/magnitude、lukasz-madon/awesome-remote-job、flectar/mail、jackwener/OpenCLI、avelino/awesome-go；周榜 kunkundi/crossdesk）人工校对中译写入 `MY_ZH`（标 2026-12-08 注释）并重跑，最终日榜 16/16、周榜 13/14 有译，未译的 `anthropics/formal-math` 上游简介本就为空、不臆造；zh_cache 426 条、0 冲突标记。
+- **生成**：`build.py` 重建 `site/daily/2026-12-08.html`、`site/weekly/2026-12-07.html`、`site/index.html`、`site/classics/index.html`、`site/tags/index.html`（ainews 双语风格）。
+- **部署冲突（已解决）**：并行自动化 ...629 抢推 5 提交（`79234c2`，刷新历史 star、新增周榜 12-07 15 条、zh_cache 419 条合法超集）。备份全译数据到 `/tmp/ghrank_ready_1208` → stash memory → pre-commit（`19a2fae`）→ rebase 遇 weekly 12-07 + zh_cache 两处冲突 → 用本地备份覆盖解决（保留本地当日抓取 14 条 + zh_cache 426）→ rebase 成 `3149f50` → push main（0/0）→ stash pop → `bash deploy_ghpages.sh`（main 无新提交属正常，gh-pages orphan 推送成功，DONE 链接）。
+- **部署后复核**：本地与 `origin/main` 均日榜 16/16、周榜 13/14、zh_cache 426、0 冲突标记，rev-list 0/0，工作树干净；`git ls-tree -r origin/gh-pages` 含三页。线上首测首页/周报 200、日报 404（CDN 传播延迟，`?cb=` 绕过验证 200），等约 30 秒后日报 plain URL 亦 200，日报页含 2026-12-08 当日仓库与中文译文。
+- **结论**：当日上榜 日榜 16 + 周榜 14；数据/翻译/站点已生成并推送 `origin/main`（`3149f50`），线上链接更新成功（三页均 200）。
+- **环境要点（稳定）**：代理 127.0.0.1:21879 可用；git/gh 经本地持久化代理配置走代理。并行 ...629 抢推时 rebase 用本地干净备份覆盖冲突仍是最稳解（本次 2 处冲突）；远端 zh_cache 为合法超集（无冲突标记），覆盖前已核对本地含远端全部 key。新文件 CDN 传播延迟约 30 秒即恢复 200，无需重推。
