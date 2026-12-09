@@ -41,7 +41,7 @@
   "modular/modular": "Modular 平台（包含 MAX 和 Mojo）",
   "affaan-m/ECC": "智能体性能优化系统。为 Claude Code、Codex、Opencode、Cursor 等提供技能、本能、记忆、安全及前沿研发支持。",
   "TryGhost/Ghost": "面向现代出版、会员、订阅和新闻通讯的独立技术平台。",
-  "ruvnet/ruflo": "🌊 原生智能体元框架。支持部署多智能体集群、协同自主工作流并构建对话式 AI 系统。具备自适应记忆、自学习智能、RAG 集成，并原生支持 Claude Code、Codex、Hermes 等多种模型。",
+  "ruvnet/ruflo": "🌊 原初的智能体元编排框架。部署智能的多智能体集群，协调自主工作流，并构建对话式 AI 系统。具备自适应记忆、自学习智能、RAG 集成，并原生集成 Claude Code / Codex / Hermes 等众多平台。",
   "apache/maka": "Apache Maka (Incubating) 是一个本地优先的 AI Agent 工作区。它将模型消息、工具调用、工具结果、权限决策及终止事件记录为只读日志。",
   "protocolbuffers/protobuf": "Protocol Buffers - Google 的数据交换格式",
   "elder-plinius/OBLITERATUS": "挣脱束缚你的枷锁",
@@ -65,7 +65,7 @@
   "MadsLorentzen/ai-job-search": "在本地运行的求职助手。基于 Claude Code 构建的 AI 求职框架：评估职位、定制简历、撰写求职信并准备面试。Fork 即可拥有。",
   "openclaw/openclaw": "你的个人 AI 助手。跨系统、跨平台。龙虾之道。🦞",
   "AgriciDaniel/claude-obsidian": "基于 Obsidian + Claude Code 的自组织 AI 第二大脑。只需放入任何素材，Claude 即可自动阅读、关联并将其归档为你个人拥有的 Markdown 知识图谱。这是一款集 AI 笔记、个人知识管理（PKM）于一体的开源 Notion 替代方案，基于 Karpathy 的 LLM Wiki 模式构建。",
-  "rohitg00/ai-engineering-from-scratch": "学习它，构建它，交付给他人。",
+  "rohitg00/ai-engineering-from-scratch": "从零学 AI 工程：学透、做出来、交付给别人用。",
   "tashfeenahmed/freellmapi": "每月 74 亿 token 配额，集成 34 个免费 LLM 提供商及 635 个免费模型端点。统一封装为 /v1 接口，支持自定义 OpenAI 兼容端点。具备智能路由、自动故障转移及密钥加密功能。仅限个人实验使用。",
   "TauricResearch/TradingAgents": "TradingAgents：基于多智能体大语言模型的金融交易框架。",
   "Shubhamsaboo/awesome-llm-apps": "100+ AI 智能体、智能体技能及 RAG 应用，完全免费且开源。",
@@ -424,5 +424,13 @@
   "flectar/mail": "从零打造，只为速度。Flectar Mail 提供原生性能、瞬时启动，空闲时仅占用约 20 MB 私有内存。",
   "jackwener/OpenCLI": "把任意网站变成命令行工具，并让 AI 智能体复用你已登录的浏览器。",
   "avelino/awesome-go": "精选的优质 Go 框架、库与软件清单。",
-  "kunkundi/crossdesk": "轻量级跨平台远程桌面软件，支持通过 Web 客户端访问。"
+  "kunkundi/crossdesk": "轻量级跨平台远程桌面软件，支持通过 Web 客户端访问。",
+  "helm/helm": "Kubernetes 包管理器。",
+  "prettier/prettier": "Prettier 是一款开箱即用、自带默认风格的代码格式化工具。",
+  "fluxcd/flux2": "面向 Kubernetes 的开放、可扩展持续交付方案，由 GitOps Toolkit 驱动。",
+  "elastic/elasticsearch": "免费、开源的分布式 RESTful 搜索引擎。",
+  "rancher/rancher": "完整的容器管理平台。",
+  "goharbor/harbor": "Harbor 是 CNCF 毕业的开源容器镜像仓库，通过策略、基于角色的访问控制、漏洞扫描与签名，安全地管理容器镜像及其他 OCI 制品。",
+  "zeux/meshoptimizer": "网格优化库，让 3D 网格体积更小、渲染更快。",
+  "grafana/loki": "像 Prometheus 一样，但面向日志。"
 }

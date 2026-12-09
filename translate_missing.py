@@ -418,6 +418,15 @@ MY_ZH = {
     "jackwener/OpenCLI": "把任意网站变成命令行工具，并让 AI 智能体复用你已登录的浏览器。",
     "avelino/awesome-go": "精选的优质 Go 框架、库与软件清单。",
     "kunkundi/crossdesk": "轻量级跨平台远程桌面软件，支持通过 Web 客户端访问。",
+    # 2026-12-09 日榜新增
+    "helm/helm": "Kubernetes 包管理器。",
+    "prettier/prettier": "Prettier 是一款开箱即用、自带默认风格的代码格式化工具。",
+    "fluxcd/flux2": "面向 Kubernetes 的开放、可扩展持续交付方案，由 GitOps Toolkit 驱动。",
+    "elastic/elasticsearch": "免费、开源的分布式 RESTful 搜索引擎。",
+    "rancher/rancher": "完整的容器管理平台。",
+    "goharbor/harbor": "Harbor 是 CNCF 毕业的开源容器镜像仓库，通过策略、基于角色的访问控制、漏洞扫描与签名，安全地管理容器镜像及其他 OCI 制品。",
+    "zeux/meshoptimizer": "网格优化库，让 3D 网格体积更小、渲染更快。",
+    "grafana/loki": "像 Prometheus 一样，但面向日志。",
 }
 
 

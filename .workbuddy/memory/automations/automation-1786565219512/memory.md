@@ -481,3 +481,14 @@
 - **部署后复核**：本地与 `origin/main` 均日榜 16/16、周榜 13/14、zh_cache 426、0 冲突标记，rev-list 0/0，工作树干净；`git ls-tree -r origin/gh-pages` 含三页。线上首测首页/周报 200、日报 404（CDN 传播延迟，`?cb=` 绕过验证 200），等约 30 秒后日报 plain URL 亦 200，日报页含 2026-12-08 当日仓库与中文译文。
 - **结论**：当日上榜 日榜 16 + 周榜 14；数据/翻译/站点已生成并推送 `origin/main`（`3149f50`），线上链接更新成功（三页均 200）。
 - **环境要点（稳定）**：代理 127.0.0.1:21879 可用；git/gh 经本地持久化代理配置走代理。并行 ...629 抢推时 rebase 用本地干净备份覆盖冲突仍是最稳解（本次 2 处冲突）；远端 zh_cache 为合法超集（无冲突标记），覆盖前已核对本地含远端全部 key。新文件 CDN 传播延迟约 30 秒即恢复 200，无需重推。
+
+## 2026-12-08 09:06 二次触发（当日重跑）
+- **背景**：同一天自动化再次触发（当日 05:54 已跑过一轮，HEAD `3149f50`）。按指令重抓取覆盖，不删旧数据。
+- **环境变化（重要）**：代理 127.0.0.1:21879 **已失效**（curl -x 返回 000），但 GitHub **直连 200**（scraper.py 内置强制 IPv4 解析）。git 全局仍配 `http.proxy=https.proxy=127.0.0.1:21879` ⇒ 本次全程用 `GIT_CONFIG_COUNT=2 GIT_CONFIG_KEY_0=http.proxy GIT_CONFIG_VALUE_0= GIT_CONFIG_KEY_1=https.proxy GIT_CONFIG_VALUE_1=` 注入空值覆盖，git fetch/rebase/push 及 deploy_ghpages.sh 均走直连成功。**以后代理再失效照此处理，不必改全局配置**。
+- **抓取**：日榜 `data/daily/2026-12-08.json` = 16；周榜 `data/weekly/2026-12-07.json` = 14（重抓覆盖，star 微增）。
+- **翻译**：`translate_missing.py` 首轮即全量命中（MY_ZH + inject_zh + zh_cache 已累积齐备），无需人工补译；日榜 16/16、周榜 13/14（`anthropics/formal-math` 上游空简介不臆造）；zh_cache 426 条、0 冲突标记。
+- **生成**：`build.py` 重建日报/周报/index/classics/tags 五页（ainews 双语风格）。
+- **部署冲突（已解决）**：并行 ...629 抢推 `8ac4ca5`，**删除了周榜 12-07 文件**并把 `zh_cache.json` 写成带 `<<<<<<< Updated upstream` 冲突标记的非法 JSON。备份全译数据到 `/tmp/ghrank_ready_1208_0906` → stash memory → pre-commit（`95dade8`）→ rebase 遇 weekly modify/delete 冲突（本地版已留在工作树，直接 `git add` 保留）→ continue 成 `fdf76ec` → 发现远端非法 zh_cache（3 标记），核对本地 426 条覆盖远端全部 key 后用备份覆盖 → commit（`b87c059`）push main → stash pop → deploy_ghpages.sh（pull 为 no-op，gh-pages orphan 推送成功，DONE 链接，最终 HEAD `38c78c0`）。
+- **部署后复核**：本地与 origin/main 均日榜 16/16、周榜 13/14、zh_cache 426、0 冲突标记，rev-list 0/0，工作树干净；`git ls-tree -r origin/gh-pages` 含三页。线上首页/日报/周报**首测即全 200**（本次无 CDN 延迟），日报页含 2026-12-08 内容。
+- **结论**：当日上榜 日榜 16 + 周榜 14；数据/翻译/站点已生成并推送 `origin/main`（`38c78c0`），线上链接更新成功（三页均 200）。
+- **环境要点**：代理失效时用 `GIT_CONFIG_COUNT` 注入空 proxy 走直连是干净解法（不动全局配置、不影响后续会话）。并行 ...629 抢推可能**删文件 + 写非法 zh_cache**，rebase 后必须复核远端数据冲突标记并用本地干净备份覆盖；覆盖前核对 key 超集（本次本地 426 覆盖远端全部 426）。
