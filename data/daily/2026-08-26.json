@@ -67,7 +67,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "在本地运行的求职助手。基于 Claude Code 构建的 AI 求职框架：评估职位、定制简历、撰写求职信并准备面试。Fork 即可拥有。",
+      "description_zh": "运行在本地的求职助手。基于 Claude Code 构建的 AI 求职框架：评估职位、定制简历、撰写求职信并准备面试。Fork 即可拥有。",
       "script_zh": "找工作投简历快被折磨疯了吧？\n这个项目是一个运行在你本地的 AI 求职全能助手。\n\n它能帮你一键分析岗位招聘需求。\n不仅能自动修改简历和写求职信，甚至连面试题都能帮你提前准备好。\n\n最牛的是它基于强大的 Claude Code 构建。\n所有数据都跑在你自己的电脑上，完全不用担心隐私泄露。\n直接把它克隆下来，你就能拥有一个专属的 AI 猎头团队了。",
       "tags": [
         "AI工具",
@@ -90,7 +90,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "Apache Maka (Incubating) 是一个本地优先的 AI Agent 工作区。它将模型消息、工具调用、工具结果、权限决策及终止事件记录为只读日志。",
+      "description_zh": "Apache Maka (Incubating) 是一个本地优先的 AI Agent 工作空间。它将模型消息、工具调用、工具结果、权限决策及终止事件记录为只读日志。",
       "script_zh": "这个项目是一个本地优先的 AI Agent 工作空间。\n简单来说，它就是你本地的 AI 助手大本营。\n\n平时用 AI 智能体最怕它瞎操作或者泄露隐私？\n它把 AI 的对话、调用工具甚至权限决定，全都记在一条只增不减的日志里。\n\n这就意味着你拥有了绝对的掌控权。\n不仅数据安全，AI 做的每一步你都能看得清清楚楚，调试起来简直太省心了。",
       "tags": [
         "Agent",
@@ -135,7 +135,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "Obsidian + Claude Code 自组织 AI 第二大脑。只需放入任何资料，Claude 即可自动阅读、关联并将其归档为你个人拥有的 Markdown 知识图谱。集 AI 笔记、个人知识管理（PKM）于一体的开源 Notion 替代方案，基于 Karpathy 的 LLM Wiki 模式构建。",
+      "description_zh": "基于 Obsidian + Claude Code 的自组织 AI 第二大脑。只需放入任何资料，Claude 即可自动阅读、关联并将其归档为你个人拥有的 Markdown 知识图谱。这是一款集 AI 笔记、个人知识管理（PKM）于一体的开源 Notion 替代方案，基于 Karpathy 的 LLM Wiki 模式构建。",
       "script_zh": "想要一个能自动整理的 AI 第二大脑吗？\n这个项目把 Obsidian 和 Claude 完美结合了。\n\n你只要把各种乱七八糟的资料往里一扔。\n它就能自动帮你阅读、分类并连上双向链接。\n\n所有笔记最后都会整理成你完全掌控的本地 Markdown 文件。\n最厉害的是它参考了前特斯拉 AI 总监卡帕西的构想。\n简直就是能自动进化的开源版 Notion 替代品！",
       "tags": [
         "笔记",
@@ -247,7 +247,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "一个旨在优化 Claude Code 表现的 CLAUDE.md 文件，基于 Andrej Karpathy 对大模型编程陷阱的观察总结。",
+      "description_zh": "一个用于优化 Claude Code 行为的 CLAUDE.md 文件，基于 Andrej Karpathy 对大模型编程陷阱的观察总结。",
       "script_zh": "这个项目是一个专门给 Claude 写的“外挂”配置文件。\n\n你只需要把它丢进项目根目录，就能直接用。\n\n它解决的是大模型写代码时经常犯傻、逻辑混乱的问题。\n\n它会规范 Claude 的每一步操作，让 AI 编码变得非常听话。\n\n最牛的是，这些规则都是大神 Karpathy 总结出来的实战经验。\n\n不用你费心思调教，直接就能白嫖大佬的编程思维，简直是提效神器！",
       "tags": [
         "Agent",
@@ -317,7 +317,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "让你的 AI 智能体像团队里最懒的资深开发者一样思考。最好的代码，就是你从未写过的代码。",
+      "description_zh": "让你的 AI 代理像团队里最懒的资深开发一样思考。最好的代码就是你从未写过的代码。",
       "script_zh": "这个项目能让你的 AI 助手瞬间变成办公室里最懒的资深开发。\n它专门解决 AI 喜欢胡乱堆砌代码的毛病。\n只要用上它，AI 就会想方设法用最少、最聪明的代码来搞定需求。\n\n毕竟最牛的代码就是你根本不用写的代码。\n它能帮你省掉以后重构和维护的无尽痛苦，难怪在 GitHub 上直接狂斩十一万颗星！\n想让你的 AI 别再瞎写垃圾代码了，赶紧去试试它吧！",
       "tags": [
         "Agent",
@@ -340,7 +340,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "由 Anthropic 官方维护的高质量 Claude Code 插件目录。",
+      "description_zh": "Anthropic 官方维护的高质量 Claude Code 插件目录。",
       "script_zh": "这个项目是 Anthropic 官方为 Claude 打造的插件大本营。\n\n它能让你的 AI 助手直接连接数据库、本地文件和各种第三方工具。\n有了它，Claude 就不再只是个聊天机器人，而是能帮你写代码、查数据、直接干活的超级助理。\n\n最棒的是官方亲自维护，质量和安全性绝对有保障。\n难怪在 GitHub 上拿到了三万多个星，想让 AI 自动干活的朋友闭眼冲就完了！",
       "tags": [
         "AI工具",

@@ -86,7 +86,7 @@
       "period_label": "本周",
       "topics": [],
       "category": "其他",
-      "description_zh": "⚡️Logitech Options+ 的原生本地化替代方案，使用 Rust 编写 🦀 — 支持通过 HID++ 重新映射按键、调节 DPI 和 SmartShift。无需登录账号，无遥测数据。",
+      "description_zh": "⚡️Logitech Options+ 的原生本地化替代方案，使用 Rust 编写 🦀 — 支持通过 HID++ 协议重映射按键、DPI 和 SmartShift。无需账号，无遥测。",
       "script_zh": "罗技官方的驱动软件是不是又臃肿又难用？\n\n这个项目就是它的开源平替。\n\n它用Rust语言重写了鼠标控制逻辑。\n\n你可以用它轻松改键、调DPI，还能设置滚轮的模式切换。\n\n最牛的是它完全运行在本地。\n\n不需要你注册账号，也没有任何烦人的后台隐私收集。\n\n内存占用极低，即开即用，简直是纯净党和老设备的救星！",
       "tags": [
         "系统工具"
@@ -152,7 +152,7 @@
       "period_label": "本周",
       "topics": [],
       "category": "其他",
-      "description_zh": "免费 API 集合列表",
+      "description_zh": "免费公共 API 集合列表",
       "script_zh": "这个项目是一个超级庞大的免费 API 宝藏库。\n\n写代码想加个天气预报、动漫头像或者翻译功能，却找不到接口？\n直接来这里搜就行，它把全球成千上万个免费接口都整理好了。\n\n分类特别详细，从音乐、动漫到金融、游戏应有尽有。\n最牛的是，它不仅免费，还标明了需不需要注册、支不支持安全加密。\n\n简直就是独立开发者和新手的白嫖神器。\n难怪在 GitHub 上拿了快五十万颗星，闭眼收藏就对了！",
       "tags": [
         "开发工具",
@@ -243,7 +243,7 @@
       "period_label": "本周",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "Apache Maka (Incubating) 是一个本地优先的 AI Agent 工作区。它将模型消息、工具调用、工具结果、权限决策及终止事件记录为只读日志。",
+      "description_zh": "Apache Maka (Incubating) 是一个本地优先的 AI Agent 工作空间。它将模型消息、工具调用、工具结果、权限决策及终止事件记录为只读日志。",
       "script_zh": "这个项目是一个本地优先的 AI Agent 工作空间。\n简单来说，它就是你本地的 AI 助手大本营。\n\n平时用 AI 智能体最怕它瞎操作或者泄露隐私？\n它把 AI 的对话、调用工具甚至权限决定，全都记在一条只增不减的日志里。\n\n这就意味着你拥有了绝对的掌控权。\n不仅数据安全，AI 做的每一步你都能看得清清楚楚，调试起来简直太省心了。",
       "tags": [
         "Agent",
