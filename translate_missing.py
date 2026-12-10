@@ -427,6 +427,17 @@ MY_ZH = {
     "goharbor/harbor": "Harbor 是 CNCF 毕业的开源容器镜像仓库，通过策略、基于角色的访问控制、漏洞扫描与签名，安全地管理容器镜像及其他 OCI 制品。",
     "zeux/meshoptimizer": "网格优化库，让 3D 网格体积更小、渲染更快。",
     "grafana/loki": "像 Prometheus 一样，但面向日志。",
+    # 2026-12-10 日榜/周榜新增
+    "langbot-app/LangBot": "生产级智能体 IM 机器人开发平台——多平台智能机器人开发、工作流／智能体／知识库编排、插件系统；支持 Discord、Slack、LINE、Telegram、微信（企业微信、企微智能机器人、公众号）、飞书、钉钉、QQ、Matrix 等，可对接 ChatGPT(GPT)、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi、openclaw／hermes agent、Multica 等。",
+    "forcedotcom/sf-skills": "Salesforce 官方精选的智能体技能集合，用于构建应用程序。专为 Agentforce Vibes 优化，兼容所有 AI 工具。",
+    "hindsightai/hindsight": "Hindsight：会自主学习的智能体记忆系统。",
+    "XiaomingX/ai-money-maker-handbook": "AI 副业赚钱大集合，教你如何利用 AI 做副业项目、赚取更多额外收益——用 AI 搞点酷炫副业、多赚点钱的终极指南。更多内容请查看英文版。",
+    "zed-industries/gpui": "面向 Rust 的 GPU 加速开源 UI 框架，融合立即模式（immediate mode）与保留模式（retained mode）。🚀",
+    "koala73/worldmonitor": "开源的实时全球情报仪表盘、REST API 与 MCP 服务器——实时追踪地缘政治、冲突、航运要道、市场行情与国家风险。",
+    "MiniMax-AI/minimax-code": "MiniMax Code：在成本与注意力约束下交付智能。",
+    "PurpleDoubleD/locally-uncensored": "桌面端的一体化本地 AI 工作室：聊天、图像与视频生成、编程智能体全部集成在一个免费开源应用里。支持 Windows 与 Linux，无需 Docker、无需终端、无需云端。",
+    "laravel/rust": "Laravel Rust 是面向雄心勃勃应用的全栈 Web 框架。",
+    "laravel/rust-framework": "Laravel 是用于构建雄心勃勃应用的 Web 应用框架；本仓库是它的 Rust 语言实现版本。",
 }
 
 

@@ -492,3 +492,11 @@
 - **部署后复核**：本地与 origin/main 均日榜 16/16、周榜 13/14、zh_cache 426、0 冲突标记，rev-list 0/0，工作树干净；`git ls-tree -r origin/gh-pages` 含三页。线上首页/日报/周报**首测即全 200**（本次无 CDN 延迟），日报页含 2026-12-08 内容。
 - **结论**：当日上榜 日榜 16 + 周榜 14；数据/翻译/站点已生成并推送 `origin/main`（`38c78c0`），线上链接更新成功（三页均 200）。
 - **环境要点**：代理失效时用 `GIT_CONFIG_COUNT` 注入空 proxy 走直连是干净解法（不动全局配置、不影响后续会话）。并行 ...629 抢推可能**删文件 + 写非法 zh_cache**，rebase 后必须复核远端数据冲突标记并用本地干净备份覆盖；覆盖前核对 key 超集（本次本地 426 覆盖远端全部 426）。
+
+## 2026-12-09 (执行)
+- **抓取**：`scraper.py`（venv `envs/ghrank`，经 `HTTPS_PROXY` 代理 127.0.0.1:21879；直连亦 200）成功。日榜 `data/daily/2026-12-09.json` = 21 个仓库；周榜 `data/weekly/2026-12-07.json`（本周一 1207，重抓覆盖）= 15 个仓库。本次代理 21879 恢复可用、git 全局无 proxy 配置，全程正常走代理。
+- **翻译**：scraper 覆盖后日/周榜 `description_zh` 全空；首轮 `translate_missing.py` 从 MY_ZH + inject_zh + zh_cache 命中 日 12 + 周 25（累计计数）；余 8 个日榜新仓库（helm/helm、prettier/prettier、fluxcd/flux2、elastic/elasticsearch、rancher/rancher、goharbor/harbor、zeux/meshoptimizer、grafana/loki，均为知名基础设施/工具项目）人工校对中译写入 `MY_ZH`（标 2026-12-09 注释）并重跑，最终日榜 20/21、周榜 13/15 有译；日榜 `andrewyng/openworker`、周榜 `anthropics/formal-math` + `andrewyng/openworker` 上游简介本就为空、不臆造；zh_cache 434 条、0 冲突标记。
+- **生成**：`build.py` 重建 `site/daily/2026-12-09.html`、`site/weekly/2026-12-07.html`、`site/index.html`、`site/classics/index.html`、`site/tags/index.html`（ainews 双语风格）。
+- **部署（顺过、无并行冲突）**：部署前本地与 `origin/main` 同步（0/0），无 ...629 抢推。备份全译数据到 `/tmp/ghrank_ready_1209` → `bash deploy_ghpages.sh`（pull 为 no-op；push main + gh-pages orphan 均成功，DONE 链接，最终 HEAD `305605a`）。
+- **部署后复核**：本地与 origin/main 均日榜 21、周榜 15、zh_cache 434、0 冲突标记，rev-list 0/0；`git ls-tree -r origin/gh-pages` 含三页。线上首测首页/周报 200、日报 404（CDN 传播延迟），第 3 次轮询（约 24 秒）后三页全 200，日报页含 2026-12-09 当日仓库与中文译文。
+- **结论**：当日上榜 日榜 21 + 周榜 15；数据/翻译/站点已生成并推送 `origin/main`（`305605a`），线上链接更新成功（三页均 200）。
