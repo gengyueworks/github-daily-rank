@@ -19,7 +19,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "OpenMAIC 多智能体互动课堂 — 一键开启沉浸式多智能体学习体验",
+      "description_zh": "OpenMAIC 多智能体互动课堂 —— 一键开启沉浸式多智能体学习体验",
       "script_zh": "这个项目是一个能让你一键拥有专属 AI 课堂的神器。\n简单来说，它能帮你配齐各种 AI 老师和助教。\n\n只要输入你想学的主题，这些 AI 就会在虚拟教室里带你沉浸式讨论。\n以前看文档看不懂，现在直接跟一堆 AI 角色互动答疑。\n\n它最牛的地方在于把枯燥的学习变成了通关游戏。\n清华团队出品，GitHub 上已经狂揽两万多星，绝对值得你闭眼冲！",
       "tags": [
         "Agent",
@@ -42,7 +42,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "将任意 AI Agent 转化为 AI 科学家。全球超 17.5 万名科学家使用的首选科学智能体技能库。提供 163 个经验证的即用型技能及 100 多个涵盖生物、化学、医学和药物发现领域的科学数据库。兼容 Cursor、Claude Code、Codex、Pi、Antigravity 及开放式 Agent Skills 标准。",
+      "description_zh": "让任何 AI 智能体进化为 AI 科学家。全球超 17.5 万名科学家使用的首选科学智能体技能库。内置 163 项经过验证的即用型技能，涵盖生物、化学、医学及药物研发领域的 100 多个科学数据库。兼容 Cursor、Claude Code、Codex、Pi、Antigravity 及开放式智能体技能标准。",
       "script_zh": "这个项目能把任何 AI 助手直接变成顶尖的 AI 科学家。\n\n不管你是搞生物、化学还是做新药研发，它都能帮上大忙。\n它内置了上百个科学数据库和 160 多种现成的专业技能。\n\n你只需把它接入 Cursor 或者 Claude，AI 就能帮你查文献、分析分子结构。\n全球已经有十几万科学家在用它了，绝对是科研人员的超级外挂！",
       "tags": [
         "Agent",
@@ -134,7 +134,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "🚀🤖 Crawl4AI：开源、对大模型友好的网页爬虫与数据抓取工具。欢迎加入交流：https://discord.gg/jP8KfhDhyN",
+      "description_zh": "🚀🤖 Crawl4AI：开源、LLM 友好的网页爬虫与数据抓取工具。欢迎加入交流：https://discord.gg/jP8KfhDhyN",
       "script_zh": "做 AI 应用最头疼的就是喂数据。\n这个项目就是专门为大模型设计的网页爬虫。\n\n它能把乱七八糟的网页直接变成干净的 Markdown。\n不管是动态网页还是防爬验证，它都能轻松搞定。\n\n最厉害的是它能自动过滤广告，直接提取出 AI 最想要的核心内容。\n在 GitHub 上拿了八万多颗星，想做 AI 智能体的闭眼入就对了！",
       "tags": [
         "AI工具",
@@ -158,7 +158,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "一个能够调研 Reddit、X、YouTube、HN、Polymarket 及全网信息，并生成深度总结的 AI Agent 技能。",
+      "description_zh": "一个能够调研 Reddit、X、YouTube、HN、Polymarket 及全网信息，并生成深度综合摘要的 AI Agent 技能。",
       "script_zh": "这个项目是一个帮你全网搜集情报的 AI 助手。\n\n想研究新话题，不用再自己去翻各种平台了。\n把它接入 AI，它就会自动去扫推特、Reddit 和 YouTube。\n最后把这三十天里全网的讨论，整理成一份靠谱的总结给你。\n\n它最厉害的是信息源非常接地气，全是活人的真实反馈。\n而且只看最近一个月的数据，保证拿到的都是最新鲜的干货。\nGitHub 上已经有六万星了，赶紧去试试吧！",
       "tags": [
         "Agent",
@@ -204,7 +204,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "学习资源",
-      "description_zh": "MCP 服务器资源汇总。",
+      "description_zh": "MCP 服务器资源集合。",
       "script_zh": "这个项目是目前最火的 MCP 服务资源大汇总。\n\n简单来说，它能让你的 AI 助手直接连接各种外部工具。\n比如查数据库、读本地文件，甚至是直接调用 API。\n\n最厉害的是，这里收录的工具全是现成的，开箱即用。\n狂揽九万多星就证明它有多实用，想让 AI 变身全能助手，闭眼收藏它就够了！",
       "tags": [
         "Agent",
@@ -227,7 +227,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "开发工具",
-      "description_zh": "Checkstyle 是一款帮助开发者编写符合编码规范的 Java 代码的工具。它默认支持 Google Java 编程规范和 Sun 编码规范，并具有高度的可配置性，可通过 ANT 任务或命令行调用。",
+      "description_zh": "Checkstyle 是一款帮助开发者编写符合代码规范的 Java 代码的开发工具。它默认支持 Google Java 编程规范和 Sun 代码规范，且具有高度的可配置性，可通过 ANT 任务或命令行调用。",
       "script_zh": "写 Java 的朋友绝对不能错过这个项目。\n它是一个帮你自动检查 Java 代码格式的超实用工具。\n\n平时写代码命名不规范、格式乱七八糟？\n用它直接一键扫描，立马就能找出所有不合规的地方。\n\n它默认就支持谷歌和 Sun 的官方代码标准，还能无缝配合命令行。\n最强的是它支持高度自定义，你想怎么定规则都行。\n\n团队协作时用它，再也不用因为代码格式和同事扯皮了！",
       "tags": [
         "开发工具"
@@ -428,7 +428,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "GitNexus：零服务器代码智能引擎。这是一个完全在浏览器中运行的客户端知识图谱创建工具。只需导入 Git 仓库（GitHub、GitLab、Azure 或本地）或 ZIP 文件，即可生成带有内置 Graph RAG Agent 的交互式知识图谱，是进行代码探索的理想选择。",
+      "description_zh": "GitNexus：零服务器代码智能引擎。一个完全在浏览器中运行的客户端知识图谱创建工具。只需导入 Git 仓库（GitHub、GitLab、Azure、本地）或 ZIP 文件，即可生成带有内置 Graph RAG Agent 的交互式知识图谱，是进行代码探索的理想选择。",
       "script_zh": "这个项目是一个直接在浏览器里运行的代码知识图谱工具。\n简单来说，它能把复杂的代码库变成一张看得见的关系网。\n\n你只需要把 GitHub 链接或者代码压缩包往里一拽。\n它就能瞬间帮你理清代码逻辑，还自带一个能随时提问的 AI 助手。\n\n最牛的是它完全不需要服务器，数据全在本地，安全又极速。\n简直是快速读懂开源项目和接手老代码的神器！",
       "tags": [
         "Agent",

@@ -19,7 +19,7 @@
       "period_label": "本周",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "一个用于多阶段安全审计的编码智能体技能，支持独立验证并提供机器可读的审计结果。",
+      "description_zh": "一个用于多阶段安全审计的编码智能体技能，支持独立验证且可机读的审计结果。",
       "script_zh": "这个项目是 Cloudflare 打造的 AI 安全审计插件。\n它能让你的 AI 助手像安全专家一样对代码做多轮排查。\n\n平时写代码最怕隐患，传统审计慢，AI 审计又怕幻觉。\n它不仅能自动扫描，还能独立二次验证，拒绝乱报误报。\n\n报告全都是机器可读的标准格式，能直接无缝接入自动化流水线。\n大厂背书加万星人气，绝对是 AI 开发必备的安全神器！",
       "tags": [
         "Agent",
@@ -66,7 +66,7 @@
       "period_label": "本周",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "Anthropic 官方维护的高质量 Claude Code 插件目录。",
+      "description_zh": "由 Anthropic 官方维护的高质量 Claude Code 插件目录。",
       "script_zh": "这个项目是 Anthropic 官方为 Claude 打造的插件大本营。\n\n它能让你的 AI 助手直接连接数据库、本地文件和各种第三方工具。\n有了它，Claude 就不再只是个聊天机器人，而是能帮你写代码、查数据、直接干活的超级助理。\n\n最棒的是官方亲自维护，质量和安全性绝对有保障。\n难怪在 GitHub 上拿到了三万多个星，想让 AI 自动干活的朋友闭眼冲就完了！",
       "tags": [
         "AI工具",
@@ -272,7 +272,7 @@
       "period_label": "本周",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "为 AI 编码 CLI 提供长期记忆解决方案，并支持不同 AI 代理平台间的任务交接。",
+      "description_zh": "为 AI 编程 CLI 提供长期记忆解决方案，并支持在不同 AI 代理平台间进行任务交接。",
       "script_zh": "写代码用不同的 AI 助手，最烦它们记不住上下文。\n这个项目就是专门给 AI 编程工具装上长期记忆的外挂。\n\n它能让你在切换不同 AI 工具时，无缝同步开发进度。\n不管你换到哪个平台的 AI，它都能秒懂你之前的代码逻辑。\n\n最棒的是，它不仅省下了重复解释的 Token 费，还让 AI 拥有了项目大局观。\n想让你的 AI 助手像老同事一样默契，闭眼冲它就对了！",
       "tags": [
         "Agent",
@@ -295,7 +295,7 @@
       "period_label": "本周",
       "topics": [],
       "category": "开发工具",
-      "description_zh": "将任意代码库（含文档、SQL 模式、配置及 PDF）转化为可查询的知识图谱。为 Claude Code、Cursor、Codex 和 Gemini CLI 提供 /graphify 技能：支持本地确定性 AST 解析，每条边均有解释，无需向量数据库。",
+      "description_zh": "将代码库、文档、SQL 模式、配置及 PDF 转化为可查询的知识图谱。为 Claude Code、Cursor、Codex 和 Gemini CLI 提供 /graphify 技能：支持本地确定性 AST 解析，每条边均可追溯，无需向量数据库。",
       "script_zh": "这个项目能把你整个代码库变成一张随时可查的知识图谱。\n不管是业务代码、SQL 结构，还是文档配置，它都能全盘理清。\n\n直接在 Cursor 或 Claude 里敲个指令，AI 就能顺着链路秒懂调用关系。\n它最狠的地方在于彻底抛弃了模糊的向量检索。\n\n全靠本地语法树硬核解析，代码里的每一处依赖都清清楚楚。\n接手复杂的巨型项目，有它开路就再也不怕迷路了！",
       "tags": [
         "Agent",

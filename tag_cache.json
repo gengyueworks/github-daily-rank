@@ -2189,5 +2189,65 @@
   ],
   "avelino/awesome-go": [
     "开发工具"
+  ],
+  "helm/helm": [
+    "开发工具",
+    "运维"
+  ],
+  "prettier/prettier": [
+    "开发工具"
+  ],
+  "fluxcd/flux2": [
+    "运维"
+  ],
+  "elastic/elasticsearch": [
+    "数据",
+    "系统工具"
+  ],
+  "rancher/rancher": [
+    "运维",
+    "系统工具"
+  ],
+  "goharbor/harbor": [
+    "运维",
+    "安全"
+  ],
+  "zeux/meshoptimizer": [
+    "开发工具"
+  ],
+  "grafana/loki": [
+    "运维"
+  ],
+  "langbot-app/LangBot": [
+    "Agent",
+    "AI工具"
+  ],
+  "forcedotcom/sf-skills": [
+    "Agent",
+    "AI工具"
+  ],
+  "hindsightai/hindsight": [
+    "Agent"
+  ],
+  "XiaomingX/ai-money-maker-handbook": [
+    "AI工具"
+  ],
+  "zed-industries/gpui": [
+    "开发工具",
+    "前端"
+  ],
+  "koala73/worldmonitor": [
+    "Agent",
+    "数据"
+  ],
+  "MiniMax-AI/minimax-code": [
+    "大模型",
+    "开发工具"
+  ],
+  "laravel/rust": [
+    "开发工具"
+  ],
+  "laravel/rust-framework": [
+    "开发工具"
   ]
 }
