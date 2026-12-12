@@ -39,7 +39,8 @@ def wrap(d, text, font, max_w):
 
 def draw_tracked(d, xy, text, font, fill, tracking=0, anchor=None):
     x, y = xy
-    for ch in text:
+    seq = reversed(text) if anchor == "ra" else text
+    for ch in seq:
         if anchor == "ra":
             w = d.textlength(ch, font=font)
             d.text((x - w, y), ch, font=font, fill=fill)
@@ -53,12 +54,14 @@ def footer(d):
     y = H - 96 - 40
     d.line([(96, y-30), (W-96, y-30)], fill=LINE, width=1)
     d.rectangle([96, y, 96+22, y+22], fill=IKB)
-    draw_tracked(d, (96+34, y+2), "YUE GENG 悦", font=mono_reg(24), fill=INK, tracking=3)
-    d.text((96+34 + d.textlength("YUE GENG 悦", font=mono_reg(24)) + 33 + 10, y+2), "· GitHub 日榜", font=mono_reg(24), fill=FAINT)
-    draw_tracked(d, (W-96, y+8), "每天更新", font=mono_reg(22), fill=FAINT, tracking=5, anchor="ra")
+    brand_font = serif_bold(24)
+    sub_font = serif_light(22)
+    draw_tracked(d, (96+34, y), "YUE GENG 悦", font=brand_font, fill=INK, tracking=2)
+    d.text((96+34 + d.textlength("YUE GENG 悦", font=brand_font) + 28, y), "· GitHub 日榜", font=sub_font, fill=FAINT)
+    draw_tracked(d, (W-96, y+2), "每天更新", font=sub_font, fill=FAINT, tracking=4, anchor="ra")
 
 def top_bar(d, kicker, date="08 · 15"):
-    draw_tracked(d, (96, 104), kicker, font=mono_bold(24), fill=IKB, tracking=7)
+    draw_tracked(d, (96, 104), kicker, font=serif_bold(24), fill=IKB, tracking=4)
     draw_tracked(d, (W-96, 104), date, font=mono_reg(24), fill=FAINT, tracking=4, anchor="ra")
 
 def cover(projects, date="08 · 15", outdir="."):
@@ -82,8 +85,11 @@ def cover(projects, date="08 · 15", outdir="."):
         d.text((96, ry + 10), str(i), font=serif_bold(52), fill=IKB)
         bx = 96 + 110
         d.text((bx, ry + 6), p["repo"], font=mono_reg(28), fill=SUB)
-        d.text((bx, ry + 44), p["use"], font=serif_bold(36), fill=INK)
-        d.text((bx, ry + 92), p["gain"], font=mono_reg(22), fill=FAINT)
+        use_lines = wrap(d, p["use"], serif_bold(36), W - 96 - bx)[:2]
+        for ui, uln in enumerate(use_lines):
+            d.text((bx, ry + 48 + ui * 46), uln, font=serif_bold(36), fill=INK)
+        gain_y = ry + 48 + len(use_lines) * 46 + 10
+        d.text((bx, gain_y), p["gain"], font=serif_light(22), fill=FAINT)
     footer(d)
     out = os.path.join(outdir, "cover.png")
     img.save(out); return out
@@ -108,15 +114,16 @@ def repo_card(idx, total, p, date="08 · 15", outdir="."):
     for ln in wrap(d, p["sub"], sf, 1000):
         d.text((96, y), ln, font=sf, fill=SUB); y += 36*1.9
     y += 60 - 30
-    sf_mono = mono_reg(27)
+    sf_mono = serif_light(27)
     parts = p["stats"].split("　")
     x = 96
     for pi, part in enumerate(parts):
         if pi == 1:
-            d.text((x, y), part, font=mono_bold(27), fill=IKB)
+            d.text((x, y), part, font=serif_bold(27), fill=IKB)
+            x += d.textlength(part, font=serif_bold(27)) + 24
         else:
             d.text((x, y), part, font=sf_mono, fill=INK)
-        x += d.textlength(part, font=sf_mono) + 24
+            x += d.textlength(part, font=sf_mono) + 24
     y += 27*1.5 + 30
     d.rectangle([96, y, 96+8, y+100], fill=IKB)
     tkf = serif_light(35)

@@ -87,7 +87,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "🌊 原生智能体元框架。支持部署多智能体集群、协同自主工作流并构建对话式 AI 系统。具备自适应记忆、自学习能力、RAG 集成，并原生支持 Claude Code、Codex、Hermes 等多种模型。",
+      "description_zh": "🌊 原始智能体元框架。支持部署多智能体集群、协调自主工作流并构建对话式 AI 系统。具备自适应记忆、自学习智能、RAG 集成，并原生支持 Claude Code、Codex、Hermes 等多种模型。",
       "script_zh": "最近 GitHub 上有个火得一塌糊涂的项目叫 ruflo。\n简单来说，它就是一个能帮你部署 AI 智能体军团的超级框架。\n\n不管你想做多智能体协同，还是搭对话系统，用它都能搞定。\n它能让不同的 AI 像真人团队一样分工合作，自己去解决复杂任务。\n\n而且它自带自适应记忆和自主学习能力，越用越聪明。\n它还原生支持 Claude Code 等顶尖模型，难怪能斩获近七万星，赶紧去试试吧！",
       "tags": [
         "Agent",
@@ -243,7 +243,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "开源推理服务器，为你的硬件运行最佳本地模型，并可无缝接入你现有的智能体。支持 Pi、OpenCode、Hermes、OpenClaw、Codex、Claude Code、Oh My Pi 和 Cline。",
+      "description_zh": "开源推理服务器，为你的硬件运行最佳本地模型，并可接入你现有的智能体。支持 Pi、OpenCode、Hermes、OpenClaw、Codex、Claude Code、Oh My Pi 和 Cline。",
       "script_zh": "这是一个能把本地大模型无缝接入常用 AI 助手的开源推理服务器！\n平时想用本地模型跑代码助手，总卡在配置繁琐和显存不够上。\n\n这个项目能直接把你现有的 Claude Code 或 Cline 等工具一键连通。\n它会自动识别你的硬件，实时匹配并运行最适合你设备的本地模型。\n\n你完全不用折腾复杂参数，就能享有低延迟又安全的本地体验。\n想兼顾数据安全和高效开发的同学，它绝对值得关注！",
       "tags": [
         "Agent",

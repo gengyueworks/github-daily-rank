@@ -99,9 +99,8 @@ if [ -f "$MAT_OUT" ]; then
 fi
 find "$PROJ/.." -maxdepth 1 -name "github-daily-rank-资料-*.zip" -mtime +30 -delete 2>/dev/null || true
 
-# 9) 生成小红书每日发布包（半自动：从素材库取下一期，存草稿料备好）
-#    素材库: ~/Downloads/图片素材/悦的 AI 书签-小红书账号/000N/
-#    产出:   _每日发布包/YYYY-MM-DD-第N期-描述/ (01-04.png + 文案.txt + 存草稿操作.txt)
-"$PY" gen_xhs_pkg.py || echo "⚠️ 发布包生成失败（不影响其他产出）"
+# 9) 动态生成小红书「悦的AI书签」+ 公众号「悦Look」贴图发布包（从当日 JSON 跨期去重渲染 4 张 1242x1660 克莱因蓝图卡）
+FACTORY="/Volumes/拓展坞 1T2022/2 Codex-Workspace/Codex-Workspace-Main/30-项目-网站/gyread-运营/多平台发布中心/pipelines/github_card_factory.py"
+"$PY" "$FACTORY" --date "$DATE_STAMP" || echo "⚠️ 动态图卡包生成失败（不影响其他产出）"
 
 echo "=== $(date '+%Y-%m-%d %H:%M:%S') 完成 ==="

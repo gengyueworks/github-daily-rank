@@ -19,7 +19,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "Prompt as Code | GPT-Image2 工业级提示词引擎与模板库，涵盖 470+ 逆向工程案例与 20+ 工业级模板，提炼核心技巧，持续更新中。",
+      "description_zh": "Prompt as Code | GPT-Image2 工业级提示词引擎与模板库，涵盖 470+ 逆向工程案例与 20+ 工业级模板，提炼核心技能，持续更新中。",
       "script_zh": "写 AI 绘图提示词总是翻车？\n试试这个项目，它是一个把提示词当代码写的工业级提示词引擎。\n\n它把复杂的画图需求变成了标准化模板，里面有四百多个逆向工程案例。\n你只需要像写代码一样套用模板，就能稳定输出高质量的工业级大片。\n\n最牛的是它提炼出了可复用的技能包，而且还在持续更新。\n斩获一万多星不是没原因的，赶紧去 GitHub 搜一下吧！",
       "tags": [
         "AI工具",
@@ -135,7 +135,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "基于 Obsidian + Claude Code 的自组织 AI 第二大脑。只需放入任何素材，Claude 即可自动阅读、关联并将其归档为你个人拥有的 Markdown 知识图谱。这是一款集 AI 笔记、个人知识管理（PKM）于一体的开源 Notion 替代方案，基于 Karpathy 的 LLM Wiki 模式构建。",
+      "description_zh": "Obsidian + Claude Code 自组织 AI 第二大脑。只需放入任何素材，Claude 即可自动阅读、关联并将其归档为你所拥有的纯 Markdown 知识图谱。集 AI 笔记、个人知识管理（PKM）于一体，是 Notion 的开源替代方案。基于 Karpathy 的 LLM Wiki 模式构建。",
       "script_zh": "想要一个能自动整理的 AI 第二大脑吗？\n这个项目把 Obsidian 和 Claude 完美结合了。\n\n你只要把各种乱七八糟的资料往里一扔。\n它就能自动帮你阅读、分类并连上双向链接。\n\n所有笔记最后都会整理成你完全掌控的本地 Markdown 文件。\n最厉害的是它参考了前特斯拉 AI 总监卡帕西的构想。\n简直就是能自动进化的开源版 Notion 替代品！",
       "tags": [
         "笔记",
@@ -181,7 +181,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "你的个人 AI 超级智能。它能构建基于本地的生活记忆，是管理智能体集群与工作流的卓越编排者，也是深度研究助手。",
+      "description_zh": "你的个人 AI 超级智能。它能构建本地优先的生活记忆，是智能体集群与工作流的卓越编排者，也是深度研究助手。",
       "script_zh": "这个项目是一个能帮你打造个人专属超脑的开源 AI 助手。\n它会在本地默默记录你生活和工作的一切，变成你的第二大脑。\n\n不仅能帮你自动跑各种复杂的 AI 智能体工作流，还能化身深度研究员帮你查资料。\n最牛的是它主打本地优先，你所有的隐私数据都非常安全。\n\n三万六千多星的超高人气，绝对是今年最值得你关注的 AI 神器！",
       "tags": [
         "Agent",
@@ -247,7 +247,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "一个用于优化 Claude Code 表现的 CLAUDE.md 文件，基于 Andrej Karpathy 对大模型编程陷阱的观察总结。",
+      "description_zh": "一个旨在优化 Claude Code 表现的 CLAUDE.md 文件，基于 Andrej Karpathy 对大模型编程陷阱的观察总结。",
       "script_zh": "这个项目是一个专门给 Claude 写的“外挂”配置文件。\n\n你只需要把它丢进项目根目录，就能直接用。\n\n它解决的是大模型写代码时经常犯傻、逻辑混乱的问题。\n\n它会规范 Claude 的每一步操作，让 AI 编码变得非常听话。\n\n最牛的是，这些规则都是大神 Karpathy 总结出来的实战经验。\n\n不用你费心思调教，直接就能白嫖大佬的编程思维，简直是提效神器！",
       "tags": [
         "Agent",
@@ -317,7 +317,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "让你的 AI 代理像团队里最懒的资深开发者一样思考。最好的代码就是你从未写过的代码。",
+      "description_zh": "让你的 AI 代理像团队里最懒的资深开发一样思考。最好的代码就是你从未写过的代码。",
       "script_zh": "这个项目能让你的 AI 助手瞬间变成办公室里最懒的资深开发。\n它专门解决 AI 喜欢胡乱堆砌代码的毛病。\n只要用上它，AI 就会想方设法用最少、最聪明的代码来搞定需求。\n\n毕竟最牛的代码就是你根本不用写的代码。\n它能帮你省掉以后重构和维护的无尽痛苦，难怪在 GitHub 上直接狂斩十一万颗星！\n想让你的 AI 别再瞎写垃圾代码了，赶紧去试试它吧！",
       "tags": [
         "Agent",
@@ -340,7 +340,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "由 Anthropic 官方维护的高质量 Claude Code 插件目录。",
+      "description_zh": "Anthropic 官方维护的高质量 Claude Code 插件目录。",
       "script_zh": "这个项目是 Anthropic 官方为 Claude 打造的插件大本营。\n\n它能让你的 AI 助手直接连接数据库、本地文件和各种第三方工具。\n有了它，Claude 就不再只是个聊天机器人，而是能帮你写代码、查数据、直接干活的超级助理。\n\n最棒的是官方亲自维护，质量和安全性绝对有保障。\n难怪在 GitHub 上拿到了三万多个星，想让 AI 自动干活的朋友闭眼冲就完了！",
       "tags": [
         "AI工具",

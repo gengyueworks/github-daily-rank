@@ -19,7 +19,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "为所有智能体提供跨会话的持久化上下文。它能捕获智能体在会话中的所有操作，利用 AI 进行压缩，并在后续会话中注入相关背景信息。支持 Claude Code、OpenClaw、Codex、Gemini、Hermes、Copilot、OpenCode 等多种工具。",
+      "description_zh": "为所有智能体提供跨会话的持久化上下文。它能捕获智能体在会话期间的所有操作，利用 AI 进行压缩，并在后续会话中注入相关背景信息。支持 Claude Code、OpenClaw、Codex、Gemini、Hermes、Copilot、OpenCode 等多种工具。",
       "script_zh": "用 Claude 写代码，是不是每次新开对话它就失忆了？\n这个项目就是给各种 AI 智能体装上长期记忆的超强外挂。\n\n它能悄悄记录你和 AI 聊过的一切，用算法压缩后，在下次聊天时自动喂给它。\n不管是 Claude Code 还是 Gemini，都能瞬间接上上次的进度。\n\n最牛的是它不仅省 Token，还能让不同的 AI 共享同一份记忆。\n赶紧去试试，你的 AI 助手这下真的有灵魂了！",
       "tags": [
         "Agent",
@@ -42,7 +42,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "AI 智能体的计算机操作命令行工具",
+      "description_zh": "AI 智能体的电脑操作命令行工具",
       "script_zh": "这个项目能让 AI 像真人一样直接操控你的电脑桌面。\n只要在终端输一句人话，它就能替你动手了。\n\n它会自己盯着屏幕，挪鼠标、点按钮、敲键盘。\n不管是自动打开网页查数据，还是批量处理本地文件，它全都能搞定。\n\n最棒的是它把复杂的电脑控制封装成了一个极简命令行。\n不仅开箱即用，还让你的电脑瞬间多了一个替你干杂活的数字员工！",
       "tags": [
         "Agent",
@@ -66,7 +66,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "Worktrunk 是一个用于管理 Git worktree 的命令行工具，专为并行 AI 智能体工作流设计。",
+      "description_zh": "Worktrunk 是一个用于管理 Git 工作树的命令行工具，专为并行 AI 智能体工作流设计。",
       "script_zh": "这个项目是一个专门管理 Git worktree 的命令行工具。\n简单来说，它能让你在同一个仓库里同时开多个目录并行干活。\n\n你是不是经常遇到 AI 正在帮你写代码，你又想开新分支改 Bug？\n用它就能给不同的 AI 任务分配独立的工作区，互不干扰地同时推进。\n\n最亮点在于它专门为并行 AI 工作流做了极致优化。\n命令行极其简洁，彻底帮你摆脱频繁切分支和 stash 代码的烦恼。\n想玩转多 AI 协同编程，它绝对是值得关注的效率神器！",
       "tags": [
         "开发工具",
@@ -200,7 +200,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "基于 Playwright 与 AI 的闲鱼多任务实时监控与智能分析系统，配备完善的后台管理 UI，助你从海量商品中精准锁定心仪好物。",
+      "description_zh": "基于 Playwright 和 AI 的闲鱼多任务实时监控与智能分析系统，配备完善的后台管理界面，助你从海量商品中精准锁定心仪好物。",
       "script_zh": "这个项目是一个用AI帮你在闲鱼全自动捡漏的神器。\n它把自动化技术和大模型深度结合在了一起。\n\n平时想淘个便宜二手，你是不是总得一天刷八百次闲鱼？\n现在只要设好关键词，它就会全天候多任务实时盯盘。\n\n最神的是它能让AI帮你看商品描述，一眼过滤掉倒爷和骗子。\n还自带了非常完善的管理后台，狂揽了一万六千多颗星。\n想不费力气捡大漏的话，它绝对值得你试试！",
       "tags": [
         "AI工具",
@@ -245,7 +245,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "前端 / Web",
-      "description_zh": "🕷️ 最强网页爬虫框架，从单次请求到全规模爬取，一站式搞定！欢迎加入 Discord 交流：https://discord.gg/EMgGbDceNQ，并关注 X 获取每日技巧：https://x.com/Scrapling_dev",
+      "description_zh": "🕷️ 最强网页抓取框架，从单次请求到全规模爬取，一站式搞定！欢迎加入 Discord 交流：https://discord.gg/EMgGbDceNQ，并关注 X 获取每日技巧：https://x.com/Scrapling_dev",
       "script_zh": "这个项目是一个专治各种反爬的 Python 爬虫框架。\n从单次抓取到大规模采集，它全都能搞定。\n\n平时爬数据最怕遇到封锁，或者页面一改版规则就失效。\n它内置了强大的反检测能力，可以轻松绕过防护。\n甚至还有自适应定位，页面改版了照样能抓到内容。\n\n而且它速度极快，兼顾了轻量请求和自动化浏览器。\n经常抓数据的朋友，直接用它能省下一大半时间！",
       "tags": [
         "开发工具",

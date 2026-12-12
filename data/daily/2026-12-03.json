@@ -42,7 +42,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "其他",
-      "description_zh": "一套行之有效的智能体技能框架与软件开发方法论。",
+      "description_zh": "一套实用的智能体技能框架与软件开发方法论。",
       "script_zh": "想让 AI 真正帮你写代码，一定要看看这个项目。\n\n它是一个专门为 AI 智能体打造的技能框架和软件开发方法论。\n\n简单来说，它能把复杂的开发任务拆解成 AI 听得懂、做得到的具体技能。\n\n这就解决了以前 AI 写代码总是翻车、不靠谱的痛点。\n\n最厉害的是，它是真正能在实际生产中落地的。\n\n它不玩虚的概念，而是提供了一套行之有效的实战规范，让你的 AI 助手瞬间战力爆表。",
       "tags": [
         "Agent",
@@ -65,7 +65,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "CLI-Anything：让所有软件都具备 Agent 原生能力 —— CLI-Hub：https://clianything.cc/",
+      "description_zh": "CLI-Anything：让所有软件原生支持 AI Agent —— CLI-Hub：https://clianything.cc/",
       "script_zh": "这个项目想让全网所有的软件，都能直接变成 AI 能够操控的工具。\n现在绝大多数软件都只有图形界面，AI 根本没办法像人一样去点鼠标。\n\n它能把原本依赖手动点击的软件，统一包装成命令行接口。\n这样一来，AI Agent 就能像调用 API 一样，直接去控制这些软件了。\n\n最绝的是，你再也不用傻傻等待官方更新 API 或者 AI 插件了。\n配合大模型使用，分分钟就能把手里的传统软件全变成自动化利器！",
       "tags": [
         "Agent",
@@ -110,7 +110,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "其他",
-      "description_zh": "Cursor 插件规范及官方插件",
+      "description_zh": "Cursor 插件规范与官方插件",
       "script_zh": "用过现在最火的 AI 编辑器 Cursor 吗？\n这个项目就是官方开源的插件规范和工具包！\n\n它能让你自己动手，给 Cursor 的 AI 加上各种专属超能力。\n比如你想让 AI 读懂公司内部的文档，或者直接调用特定的工具，用它就能轻松搞定。\n\n最牛的是，它彻底打通了本地工具和 AI 之间的屏障，让开发效率瞬间翻倍。\n想要定制一个最懂你的 AI 编程助手，认准这个项目就够了！",
       "tags": [
         "开发工具",
@@ -222,7 +222,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "一个能够调研 Reddit、X、YouTube、HN、Polymarket 及全网信息，并生成深度综合摘要的 AI Agent 技能。",
+      "description_zh": "一个 AI Agent 技能，可跨 Reddit、X、YouTube、HN、Polymarket 及全网搜索任意主题，并生成基于事实的综合摘要。",
       "script_zh": "这个项目是一个帮你全网搜集情报的 AI 助手。\n\n想研究新话题，不用再自己去翻各种平台了。\n把它接入 AI，它就会自动去扫推特、Reddit 和 YouTube。\n最后把这三十天里全网的讨论，整理成一份靠谱的总结给你。\n\n它最厉害的是信息源非常接地气，全是活人的真实反馈。\n而且只看最近一个月的数据，保证拿到的都是最新鲜的干货。\nGitHub 上已经有六万星了，赶紧去试试吧！",
       "tags": [
         "Agent",

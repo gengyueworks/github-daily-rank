@@ -63,7 +63,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "其他",
-      "description_zh": "一套行之有效的智能体技能框架与软件开发方法论。",
+      "description_zh": "一套实用的智能体技能框架与软件开发方法论。",
       "script_zh": "想让 AI 真正帮你写代码，一定要看看这个项目。\n\n它是一个专门为 AI 智能体打造的技能框架和软件开发方法论。\n\n简单来说，它能把复杂的开发任务拆解成 AI 听得懂、做得到的具体技能。\n\n这就解决了以前 AI 写代码总是翻车、不靠谱的痛点。\n\n最厉害的是，它是真正能在实际生产中落地的。\n\n它不玩虚的概念，而是提供了一套行之有效的实战规范，让你的 AI 助手瞬间战力爆表。",
       "tags": [
         "Agent",
@@ -86,7 +86,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "其他",
-      "description_zh": "DeepTutor：终身个性化辅导系统。https://deeptutor.info/ .",
+      "description_zh": "DeepTutor：终身个性化辅导系统。https://deeptutor.info/",
       "script_zh": "这个项目是一个能陪你终身学习的AI私人导师。\n平时遇到搞不懂的技术硬骨头，它不会直接甩给你一堆死板答案。\n而是像真人名师那样，根据你的基础一步步启发你搞懂底层逻辑。\n\n它最绝的地方在于拥有真正的长期记忆。\n不管学多久，它都能精准记住你的认知盲区和习惯，越聊越懂你。\nGitHub上狂揽四万多星的自学神器，真的建议你尽早用起来！",
       "tags": [
         "教育",
@@ -132,7 +132,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "专为 Claude Code、Cursor 和 Codex 设计的抗 AI 垃圾内容工具。",
+      "description_zh": "为 Claude Code、Cursor 和 Codex 设计的抗 AI 垃圾内容工具。",
       "script_zh": "这个项目是一个专门消除“AI 塑料感”的前端设计外挂。\n它能直接装进 Cursor 或者 Claude Code 里使用。\n\n你是不是经常觉得 AI 写的网页千篇一律还特别廉价？\n它就是专门来解决这个痛点的！\n它能强制 AI 遵循顶级设计规范，生成高级耐看的好界面。\n\n这个项目在 GitHub 已经狂揽了三万多星！\n它直接补齐了 AI 编程最缺的审美短板。\n平时用 AI 写前端的朋友闭眼装就对了！",
       "tags": [
         "Agent",
@@ -291,7 +291,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "运维 / 云",
-      "description_zh": "RuView 将普通 WiFi 信号转化为实时空间感知、生命体征监测和存在检测工具，全程无需任何视频监控。",
+      "description_zh": "RuView 将普通 WiFi 信号转化为实时空间感知、生命体征监测及存在检测，全程无需任何视频影像。",
       "script_zh": "这个项目能把家里的普通 WiFi 信号直接变成透视眼！\n不用安装任何摄像头，光凭无线波形变化就能感知人的存在。\n\n甚至连人在哪里、呼吸和心率多快，它都能隔着墙实时监测出来。\n它的杀手锏就是完全不需要一帧视频，彻底解决了隐私泄露的痛点。\n\n用手头现成的设备就能直接跑起来，既优雅又实用，绝对值得你关注！",
       "tags": [
         "安全",

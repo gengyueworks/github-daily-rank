@@ -111,7 +111,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "阿里巴巴大规模实战验证的高效代码评审工具。采用确定性流水线与 LLM Agent 的混合架构，支持精准的行级代码注释，内置多语言安全规则集（涵盖 NPE、线程安全、XSS、SQL 注入等），并兼容 OpenAI 与 Anthropic 接口。",
+      "description_zh": "阿里巴巴大规模实战验证的高效代码评审工具。采用确定性流水线与 LLM Agent 的混合架构，支持精确到行的代码注释，内置多语言安全规则集（涵盖 NPE、线程安全、XSS、SQL 注入等），并兼容 OpenAI 与 Anthropic 接口。",
       "script_zh": "阿里开源的 open-code-review，是一个帮你自动做代码审查的 AI 工具。\n\n你在提交代码时，它能精准定位到具体的代码行，直接给出修改意见。\n像空指针、线程安全、SQL注入这种常见漏洞，它都能提前帮你拦截掉。\n\n最厉害的是它结合了传统规则和大模型的混合架构，既快又准。\n它不仅在阿里内部经过了海量业务检验，还完美兼容主流大模型。\n\n想提升团队的代码质量，这个项目绝对值得你去尝试！",
       "tags": [
         "开发工具",
@@ -158,7 +158,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "最轻量、最快速的 AI 网关。采用 Rust 核心与 Python SDK，支持以 OpenAI（或原生）格式调用 100 多种大模型 API，并提供成本追踪、安全防护、负载均衡及日志记录功能 [支持 Bedrock, Azure, OpenAI, Anthropic, VertexAI, vLLM, Nvidia NIM 等]",
+      "description_zh": "最快、最轻量的 AI 网关。采用 Rust 核心与 Python SDK，支持以 OpenAI（或原生）格式调用 100 多种大模型 API，并提供成本追踪、安全防护、负载均衡及日志记录功能 [支持 Bedrock, Azure, OpenAI, Anthropic, VertexAI, vLLM, Nvidia NIM 等]",
       "script_zh": "这个项目是一个超级轻量的 AI 大模型统一网关！\n它能帮你用一套标准的 OpenAI 接口，直接调用上百种不同的模型 API。\n\n不管是 GPT-4、Claude 还是本地部署的 vLLM，都能用它无缝切换。\n它彻底解决了不同模型接口不兼容的痛点，连费用统计和负载均衡都帮你搞定了。\n\n最棒的是它底层基于 Rust 开发，速度极快且极省资源！\n搞大模型应用开发，用它至少能少写上千行重复代码，绝对值得关注！",
       "tags": [
         "大模型",
@@ -204,7 +204,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "游戏",
-      "description_zh": "ArtCraft 是一款专为艺术家、设计师和电影制作人打造的意向化创作引擎。",
+      "description_zh": "ArtCraft 是一款专为艺术家、设计师和电影制作人打造的意向性创作引擎。",
       "script_zh": "这个项目是一个专门给艺术家和设计师打造的意图化创作引擎。\n\n平时用 AI 生成画面最头疼的就是全靠碰运气。\n它能帮你精准控制细节和视觉情绪，让 AI 彻底听你指挥。\n无论是做视觉设计还是影视分镜，你都能完全按照自己的想法来雕琢。\n\n它的亮点就在于把创作主导权重新交还给人类。\n目前它在 GitHub 上已经拿到了将近八千星，绝对值得你关注！",
       "tags": [
         "设计",
