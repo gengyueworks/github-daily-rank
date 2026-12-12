@@ -438,6 +438,13 @@ MY_ZH = {
     "PurpleDoubleD/locally-uncensored": "桌面端的一体化本地 AI 工作室：聊天、图像与视频生成、编程智能体全部集成在一个免费开源应用里。支持 Windows 与 Linux，无需 Docker、无需终端、无需云端。",
     "laravel/rust": "Laravel Rust 是面向雄心勃勃应用的全栈 Web 框架。",
     "laravel/rust-framework": "Laravel 是用于构建雄心勃勃应用的 Web 应用框架；本仓库是它的 Rust 语言实现版本。",
+    # 2026-12-12 日榜/周榜新增
+    "KKKKhazix/khazix-skills": "数字生命卡兹克开源的 AI 技能合集——agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer，支持 Claude Code、Codex 及 40+ 智能体。",
+    "MervinPraison/PraisonAI": "面向高监管行业团队、以及希望把 AI 跑在自己电脑上的任何人：隐私优先的 AI 智能体。开源 Python 智能体框架，可完全离线运行。",
+    "weave-os/router": "面向智能体系统的模型路由器：在 50 毫秒内把每条提示词路由到最合适的模型。只需更换一个 API 端点，即可节省 40%–70% 的成本。",
+    "xtool-org/xtool": "跨平台的 Xcode 替代品。借助 SwiftPM 在 Linux、Windows、macOS 上构建并部署 iOS 应用。",
+    "ethanplusai/sellbird": "Sellbird（原 Harvey）：跑在你自己的 Claude 或 ChatGPT 套餐上的开源客户拓展平台。自动寻找目标公司与决策者、验证邮箱、撰写个性化开发信、发送并跟进回复。",
+    "dmtrKovalenko/fframes": "真正快速的程序化视频渲染框架。",
 }
 
 
