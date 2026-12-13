@@ -525,3 +525,13 @@
 - **部署后复核**：本地与 origin/main 均日榜 15、周榜 18、zh_cache 449、0 冲突标记，rev-list 0/0；`git ls-tree -r origin/gh-pages` 含三页。线上首测首页/周报 200、日报 404（CDN 传播延迟），第 2 次轮询（约 6 秒）后三页全 200，日报页含 2026-12-12 当日仓库与中文译文。
 - **结论**：当日上榜 日榜 15 + 周榜 18；数据/翻译/站点已生成并推送 `origin/main`（`66074b3`），线上链接更新成功（三页均 200）。
 - **环境要点**：远端坏版 zh_cache 非法无法直接 json.load，可用正则提取 key 与本地干净版比对超集后用本地版覆盖；此次远端 zh_cache 441 key 全被本地 449 覆盖。新文件 CDN 传播延迟约 6 秒即恢复 200。
+
+## 2026-12-13 (执行)
+- **同步前置**：本次启动本地 HEAD `66074b3` 落后 origin/main 1 提交（`ae4a054`，...629 刷新历史 star + zh_cache 写成带 78 标记的非法 JSON）。备份干净数据到 `/tmp/ghrank_ready_1213` → stash memory → `git merge --ff-origin/main` 快进到 `ae4a054` → 正则核对远端 zh_cache 449 unique key 全在本地 449 中（0 缺失）→ 用本地干净版覆盖坏版 → stash pop。此步在抓取前完成，避免 deploy 脚本 `-X ours` rebase 把坏 cache 带回来。
+- **抓取**：`scraper.py`（venv `envs/ghrank`，代理 21879 可用、直连亦 200）成功。日榜 `data/daily/2026-12-13.json` = 12 个仓库；周榜 `data/weekly/2026-12-07.json`（本周一 1207，重抓覆盖）= 17 个仓库。
+- **翻译**：scraper 覆盖后日/周榜 `description_zh` 全空；首轮 `translate_missing.py` 从 MY_ZH + inject_zh + zh_cache 命中 日 9 + 周 25（累计计数）；余 2 个日榜新仓库人工校对中译写入 `MY_ZH`（标 2026-12-13 注释）并重跑：`BaaRai/ARTEX`（Autumn-27/ARTEX 社区延续版，自托管 AI 自主渗透测试系统）、`twobirdsfly/Hentai-Park`（沿用上游描述自带中文部分）。最终日榜 11/12、周榜 16/17 有译；日榜 `PathOfBuildingCommunity/PathOfBuilding-PoE2`、周榜 `andrewyng/openworker` 上游简介本就为空、不臆造；zh_cache 451 条、0 冲突标记。
+- **生成**：`build.py` 重建 `site/daily/2026-12-13.html`、`site/weekly/2026-12-07.html`、`site/index.html`、`site/classics/index.html`、`site/tags/index.html`（ainews 双语风格）。
+- **部署（顺过、无并行冲突）**：部署前本地与 origin/main 同步（0/0）。备份最终态到 `/tmp/ghrank_final_1213` → pre-commit（`b4e0de1`）→ `bash deploy_ghpages.sh`（pull 为 no-op；push main + gh-pages orphan 均成功，DONE 链接）。
+- **部署后复核**：本地与 origin/main 均日榜 12、周榜 17、zh_cache 451、0 冲突标记，rev-list 0/0，工作树干净；`git ls-tree -r origin/gh-pages` 含三页。线上首测首页/周报 200、日报 404（CDN 传播延迟），第 2 次轮询（约 12 秒）后三页全 200，日报页含 2026-12-13 当日仓库、context-mode/ARTEX 中文译文，首页含当日链接。
+- **结论**：当日上榜 日榜 12 + 周榜 17；数据/翻译/站点已生成并推送 `origin/main`（`b4e0de1`），线上链接更新成功（三页均 200）。
+- **环境要点**：远端 zh_cache 坏版（78 标记）在抓取前就先快进 + 用本地干净版覆盖解决，比留到 deploy rebase 阶段更稳。上游描述自带中文的仓库（如 Hentai-Park）可直接沿用其中文部分作 description_zh，无需另译。新文件 CDN 传播延迟约 12 秒即恢复 200。
