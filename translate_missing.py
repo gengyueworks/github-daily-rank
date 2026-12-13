@@ -20,6 +20,9 @@ CACHE = PROJECT / "zh_cache.json"
 
 # 本次需补译的仓库（高质量人工校对译文）
 MY_ZH = {
+    # 2026-12-13 日榜新增
+    "BaaRai/ARTEX": "ARTEX：AI 自主渗透测试系统。自托管、模型无关、以证据为支撑的发现结果。Autumn-27/ARTEX 的社区延续版本，AGPL-3.0 协议。",
+    "twobirdsfly/Hentai-Park": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护。",
     # 2026-12-06 日榜新增
     "Niko1221/Strata": "让大型 AI 模型跑在任意消费级硬件上：Windows / Linux / Mac 一键安装。Strata 推理引擎支持 Intel、AMD、Nvidia 与 Apple 全平台硬件。",
     "figma/mcp-server-guide": "Figma MCP 服务器使用指南。",
