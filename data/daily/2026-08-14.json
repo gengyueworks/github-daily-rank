@@ -246,7 +246,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "开源的一站式 AI Agent 工作台。支持运行 Claude Code、Codex 等各类 Agent，通过共享记忆连接你的工具（100+ 集成 + MCP）、应用、浏览器和文件。内置模型或支持自带密钥（BYOK）。",
+      "description_zh": "开源一体化 AI Agent 工作台。支持运行 Claude Code、Codex 等各类 Agent，通过共享记忆连接你的工具（100+ 集成 + MCP）、应用、浏览器和文件。支持内置模型或自带密钥 (BYOK)。",
       "script_zh": "这个项目是一个开源的 AI Agent 全能工作台。\n\n简单来说，它能把各种 AI 智能体、你电脑里的软件还有网页，全部塞进同一个地方。\n不管你是想写代码还是查资料，它都能跨应用帮你一步搞定。\n\n最厉害的是，它支持上百种工具连接，而且所有 AI 都能共享同一个记忆。\n你既能直接用内置模型，也能自己带 Key 接入，完全免费还开源。\n想让 AI 真正帮你干活的，赶紧去 GitHub 搜搜看吧！",
       "tags": [
         "Agent",

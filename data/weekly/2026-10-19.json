@@ -19,7 +19,7 @@
       "period_label": "本周",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "一个用于多阶段安全审计的编码智能体技能，支持独立验证并生成机器可读的审计结果。",
+      "description_zh": "一个用于多阶段安全审计的编码智能体技能，支持独立验证并提供机器可读的审计结果。",
       "script_zh": "这个项目是 Cloudflare 打造的 AI 安全审计插件。\n它能让你的 AI 助手像安全专家一样对代码做多轮排查。\n\n平时写代码最怕隐患，传统审计慢，AI 审计又怕幻觉。\n它不仅能自动扫描，还能独立二次验证，拒绝乱报误报。\n\n报告全都是机器可读的标准格式，能直接无缝接入自动化流水线。\n大厂背书加万星人气，绝对是 AI 开发必备的安全神器！",
       "tags": [
         "Agent",
@@ -89,7 +89,7 @@
       "period_label": "本周",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "🌊 原始智能体元框架。支持部署多智能体集群、协调自主工作流并构建对话式 AI 系统。具备自适应记忆、自学习智能、RAG 集成，并原生支持 Claude Code、Codex、Hermes 等多种模型。",
+      "description_zh": "🌊 原生智能体元框架。支持部署多智能体集群、协同自主工作流并构建对话式 AI 系统。具备自适应记忆、自学习能力、RAG 集成，并原生支持 Claude Code、Codex、Hermes 等多种模型。",
       "script_zh": "最近 GitHub 上有个火得一塌糊涂的项目叫 ruflo。\n简单来说，它就是一个能帮你部署 AI 智能体军团的超级框架。\n\n不管你想做多智能体协同，还是搭对话系统，用它都能搞定。\n它能让不同的 AI 像真人团队一样分工合作，自己去解决复杂任务。\n\n而且它自带自适应记忆和自主学习能力，越用越聪明。\n它还原生支持 Claude Code 等顶尖模型，难怪能斩获近七万星，赶紧去试试吧！",
       "tags": [
         "Agent",
@@ -272,7 +272,7 @@
       "period_label": "本周",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "为 AI 编程 CLI 提供长期记忆解决方案，并支持不同智能体供应商之间的任务交接。",
+      "description_zh": "为 AI 编码 CLI 提供长期记忆解决方案，并支持不同智能体供应商之间的任务交接。",
       "script_zh": "写代码用不同的 AI 助手，最烦它们记不住上下文。\n这个项目就是专门给 AI 编程工具装上长期记忆的外挂。\n\n它能让你在切换不同 AI 工具时，无缝同步开发进度。\n不管你换到哪个平台的 AI，它都能秒懂你之前的代码逻辑。\n\n最棒的是，它不仅省下了重复解释的 Token 费，还让 AI 拥有了项目大局观。\n想让你的 AI 助手像老同事一样默契，闭眼冲它就对了！",
       "tags": [
         "Agent",
@@ -295,7 +295,7 @@
       "period_label": "本周",
       "topics": [],
       "category": "开发工具",
-      "description_zh": "将代码库、文档、SQL 模式、配置及 PDF 转化为可查询的知识图谱。为 Claude Code、Cursor、Codex 和 Gemini CLI 提供 /graphify 技能：支持本地确定性 AST 解析，每条边均有解释，无需向量数据库。",
+      "description_zh": "将任意代码库（含文档、SQL 模式、配置及 PDF）转化为可查询的知识图谱。为 Claude Code、Cursor、Codex 和 Gemini CLI 提供 /graphify 技能：支持本地确定性 AST 解析，每条边均有解释，无需向量数据库。",
       "script_zh": "这个项目能把你整个代码库变成一张随时可查的知识图谱。\n不管是业务代码、SQL 结构，还是文档配置，它都能全盘理清。\n\n直接在 Cursor 或 Claude 里敲个指令，AI 就能顺着链路秒懂调用关系。\n它最狠的地方在于彻底抛弃了模糊的向量检索。\n\n全靠本地语法树硬核解析，代码里的每一处依赖都清清楚楚。\n接手复杂的巨型项目，有它开路就再也不怕迷路了！",
       "tags": [
         "Agent",
@@ -319,7 +319,7 @@
       "period_label": "本周",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "CLI-Anything：让所有软件原生支持 AI Agent —— CLI-Hub：https://clianything.cc/",
+      "description_zh": "CLI-Anything：让所有软件都具备 Agent 原生能力 —— CLI-Hub：https://clianything.cc/",
       "script_zh": "这个项目想让全网所有的软件，都能直接变成 AI 能够操控的工具。\n现在绝大多数软件都只有图形界面，AI 根本没办法像人一样去点鼠标。\n\n它能把原本依赖手动点击的软件，统一包装成命令行接口。\n这样一来，AI Agent 就能像调用 API 一样，直接去控制这些软件了。\n\n最绝的是，你再也不用傻傻等待官方更新 API 或者 AI 插件了。\n配合大模型使用，分分钟就能把手里的传统软件全变成自动化利器！",
       "tags": [
         "Agent",

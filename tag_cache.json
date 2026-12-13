@@ -2249,5 +2249,36 @@
   ],
   "laravel/rust-framework": [
     "开发工具"
+  ],
+  "PurpleDoubleD/locally-uncensored": [
+    "AI工具",
+    "大模型",
+    "Agent",
+    "视频"
+  ],
+  "KKKKhazix/khazix-skills": [
+    "Agent",
+    "大模型"
+  ],
+  "MervinPraison/PraisonAI": [
+    "Agent",
+    "大模型"
+  ],
+  "weave-os/router": [
+    "Agent",
+    "大模型"
+  ],
+  "PathOfBuildingCommunity/PathOfBuilding-PoE2": [
+    "游戏"
+  ],
+  "BaaRai/ARTEX": [
+    "Agent",
+    "AI工具",
+    "安全"
+  ],
+  "twobirdsfly/Hentai-Park": [
+    "视频",
+    "阅读",
+    "游戏"
   ]
 }

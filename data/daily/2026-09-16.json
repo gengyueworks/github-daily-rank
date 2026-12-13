@@ -19,7 +19,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "阿里巴巴大规模实战验证的高效代码评审工具。采用确定性流水线与 LLM Agent 的混合架构，支持精确到行的代码注释，内置多语言安全规则集（涵盖 NPE、线程安全、XSS、SQL 注入等），并兼容 OpenAI 与 Anthropic 接口。",
+      "description_zh": "阿里巴巴大规模实战验证的高效代码评审工具。采用确定性流水线与 LLM Agent 的混合架构，支持精准的行级代码注释，内置多语言安全规则集（涵盖 NPE、线程安全、XSS、SQL 注入等），并兼容 OpenAI 与 Anthropic 接口。",
       "script_zh": "阿里开源的 open-code-review，是一个帮你自动做代码审查的 AI 工具。\n\n你在提交代码时，它能精准定位到具体的代码行，直接给出修改意见。\n像空指针、线程安全、SQL注入这种常见漏洞，它都能提前帮你拦截掉。\n\n最厉害的是它结合了传统规则和大模型的混合架构，既快又准。\n它不仅在阿里内部经过了海量业务检验，还完美兼容主流大模型。\n\n想提升团队的代码质量，这个项目绝对值得你去尝试！",
       "tags": [
         "开发工具",
@@ -84,7 +84,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "其他",
-      "description_zh": "VoiceStudio 是一个开源且完全本地化的 ElevenLabs 替代方案，支持 646 种语言的语音克隆、语音设计、视频配音、听写、转录及有声书制作。",
+      "description_zh": "VoiceStudio 是 ElevenLabs 的开源本地化替代方案，支持 646 种语言的语音克隆、语音设计、视频配音、听写、转录及有声书制作。",
       "script_zh": "这个项目是一个完全开源且支持本地运行的 AI 声音工作站，堪称免费版的 ElevenLabs。\n\n无论你是想克隆自己的声音、做多语言视频配音，还是把文字改成有声书，它都能轻松搞定。\n它甚至还支持语音转文字和听写，覆盖了整整 646 种语言！\n\n最棒的是它完全在本地运行，既保护隐私，又帮你省下了昂贵的订阅费用。\n这种全能型的声音神级工具，绝对值得你立刻去点个 Star 收藏起来！",
       "tags": [
         "音视频",
@@ -196,7 +196,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "功能强大的开源 ChatGPT 克隆版，支持多模型切换（DeepSeek, GPT-4o, Claude 3.5, Gemini 等）、AI Agent、MCP、代码解释器、DALL-E 3、Artifacts、多用户认证及私有化部署。",
+      "description_zh": "功能强大的开源 ChatGPT 克隆版，支持多模型切换（DeepSeek, Anthropic, OpenAI, Gemini 等）、AI Agent、MCP、代码解释器、DALL-E 3、Artifacts 及多用户安全认证，支持私有化部署。",
       "script_zh": "这个项目是一个极其强大的开源大模型统一对话面板。\n\n你可以把它看作是能私有部署的超强版 ChatGPT。\n无论是 DeepSeek 还是 Claude，接上 API 就能在一个界面里随时切换。\n它还支持多用户权限管理，非常适合团队或者多人共享使用。\n\n最绝的是它把各种顶配功能全都集成了！\n代码解释器、动态渲染，甚至是最新的 MCP 协议它都支持。\n想免费搭一个安全全能的私有 AI 平台，选它就对了！",
       "tags": [
         "AI工具",
@@ -219,7 +219,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "其他",
-      "description_zh": "智能体版本控制系统。支持使用多个编程智能体，统一追踪其代码变更并进行查询。",
+      "description_zh": "智能体版本控制系统。支持使用多个编程智能体，统一追踪并查询它们的变更记录。",
       "script_zh": "想让多个 AI 帮写代码又怕代码改乱？\n这个项目就是给 AI Agent 准备的版本控制工具。\n\n你可以用它统一调度不同的编程 Agent。\n它能把所有 AI 的代码修改记录得清清楚楚。\n想查某段修改历史，随时提问就能一键追溯。\n\n这相当于给 AI 开发者装了个专属 Git。\n直接解决了多 Agent 协作时的冲突痛点。\n未来 AI 编程越来越火，这种基础设施绝对值得关注！",
       "tags": [
         "Agent",
@@ -289,7 +289,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "开发工具",
-      "description_zh": "支持下载 Udemy、Hotmart 课程、YouTube 视频、音乐及电子书等 1800 多个网站资源，无需终端操作。这是一款免费开源的桌面应用，适用于 Windows、macOS 和 Linux，内置课程播放器、PDF/EPUB 阅读器及音乐库。基于 yt-dlp 开发，所有文件均保存在本地。",
+      "description_zh": "下载 Udemy、Hotmart 课程、YouTube 视频、音乐及电子书，支持 1800+ 网站，无需终端。这是一款适用于 Windows、macOS 和 Linux 的免费开源桌面应用，内置课程播放器、PDF/EPUB 阅读器和音乐库。基于 yt-dlp 开发，所有文件均保存在本地。",
       "script_zh": "这个项目是个全能型的媒体下载和播放工具。\n\n你不用再敲命令行了，粘贴链接就能下载网课、视频、音乐甚至电子书。\n它支持超过 1800 个网站，像 YouTube 和 Udemy 都能一键抓取。\n\n最爽的是它自带了播放器和阅读器，资源下载完就能直接看。\n底层用的是命令行神仙工具，但它包装成了好看的桌面软件，各大系统都能用。\n\n所有文件都保存在你自己电脑里，完全免费还保护隐私，非常值得试试！",
       "tags": [
         "音视频",
@@ -313,7 +313,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "AI Agent 工具包：统一 LLM API、Agent 循环、TUI 及代码编写 Agent CLI",
+      "description_zh": "AI Agent 工具包：统一 LLM API、Agent 循环、TUI 及代码编写 Agent 命令行工具",
       "script_zh": "这个项目是一个超火的终端 AI Agent 工具包。\n它把各大模型的 API 统一封装成了命令行工具。\n\n让你直接在终端里就能让 AI 帮你写代码、跑任务。\n不管是复杂的 Agent 推理循环，还是终端交互界面，它全都帮你搞定了。\n\n斩获十万多星的开源爆款可不是开玩笑的。\n上手极快又省心，喜欢用命令行的朋友直接闭眼冲！",
       "tags": [
         "Agent",
