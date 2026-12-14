@@ -23,7 +23,7 @@
   "nautechsystems/nautilus_trader": "生产级 Rust 原生交易引擎，采用确定性事件驱动架构",
   "akitaonrails/ai-memory": "为 AI 编码 CLI 提供长期记忆解决方案，并支持不同 AI 代理平台间的任务交接。",
   "mukul975/Anthropic-Cybersecurity-Skills": "面向 AI 智能体的 817 项结构化网络安全技能。映射至 MITRE ATT&CK、NIST CSF 2.0、MITRE ATLAS、D3FEND、NIST AI RMF 及 MITRE F3 六大框架，符合 agentskills.io 标准。兼容 Claude Code、GitHub Copilot、Cursor 等 20 余个平台，涵盖 29 个安全领域。采用 Apache 2.0 协议。",
-  "AlexsJones/llmfit": "汇集数百种模型与供应商，一行命令即可检测你的硬件支持哪些模型。",
+  "AlexsJones/llmfit": "数百种模型与供应商。一条命令找出能在你硬件上运行的模型。",
   "santifer/career-ops": "开源 AI 求职工具：自动扫描招聘网站，利用结构化评分标准（A-F 级及 1.0-5.0 分）评估职位，定制个人简历并追踪申请进度。支持在 AI 编程 CLI（如 Claude Code、Codex 等）中本地运行。",
   "jundot/omlx": "面向 Apple Silicon 的大语言模型推理服务器，支持连续批处理与 SSD 缓存——可从 macOS 菜单栏管理。",
   "immich-app/immich": "高性能自托管照片和视频管理解决方案。",
@@ -449,5 +449,9 @@
   "ethanplusai/sellbird": "Sellbird（原 Harvey）：跑在你自己的 Claude 或 ChatGPT 套餐上的开源客户拓展平台。自动寻找目标公司与决策者、验证邮箱、撰写个性化开发信、发送并跟进回复。",
   "dmtrKovalenko/fframes": "真正快速的程序化视频渲染框架。",
   "BaaRai/ARTEX": "ARTEX：AI 自主渗透测试系统。自托管、模型无关、以证据为支撑的发现结果。Autumn-27/ARTEX 的社区延续版本，AGPL-3.0 协议。",
-  "twobirdsfly/Hentai-Park": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护。"
+  "twobirdsfly/Hentai-Park": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护。",
+  "shiyu-coder/Kronos": "Kronos：读懂金融市场「语言」的基础模型。",
+  "KeygraphHQ/shannon": "Shannon 是面向 Web 应用与 API 的 AI 渗透测试工具。它分析你的源代码、识别攻击路径，并在漏洞进入生产环境之前执行真实攻击加以验证。",
+  "antoniaci/blackbird": "开源情报（OSINT）工具，可按用户名和邮箱在社交网络中搜索对应账号。",
+  "abhinavxd/libredesk": "开源、可自托管的客户支持工单系统，单一二进制文件即可运行。是 Intercom、Zendesk、Chatwoot 的轻量级替代方案。"
 }

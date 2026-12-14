@@ -20,6 +20,10 @@ CACHE = PROJECT / "zh_cache.json"
 
 # 本次需补译的仓库（高质量人工校对译文）
 MY_ZH = {
+    # 2026-12-14 日榜新增
+    "KeygraphHQ/shannon": "Shannon 是面向 Web 应用与 API 的 AI 渗透测试工具。它分析你的源代码、识别攻击路径，并在漏洞进入生产环境之前执行真实攻击加以验证。",
+    "antoniaci/blackbird": "开源情报（OSINT）工具，可按用户名和邮箱在社交网络中搜索对应账号。",
+    "abhinavxd/libredesk": "开源、可自托管的客户支持工单系统，单一二进制文件即可运行。是 Intercom、Zendesk、Chatwoot 的轻量级替代方案。",
     # 2026-12-13 日榜新增
     "BaaRai/ARTEX": "ARTEX：AI 自主渗透测试系统。自托管、模型无关、以证据为支撑的发现结果。Autumn-27/ARTEX 的社区延续版本，AGPL-3.0 协议。",
     "twobirdsfly/Hentai-Park": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护。",
