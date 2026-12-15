@@ -56,7 +56,7 @@ ZH = {
     "cathrynlavery/diagram-design": "面向 Claude Code 的 29 种编辑型图表。纯 HTML + SVG，自包含。无阴影、拒绝 Mermaid 流水账。",
     "macro-inc/macro": "Macro 是面向团队的 unified 工作空间：邮件、聊天、文档、任务、智能体、通话与 CRM，通过共享 AI 记忆以 @ 链接串在一起。",
     "semantica-agi/semantica": "面向上下文与可问责 AI 系统的图原生基础设施。",
-    "stablyai/orca": "Orca 是管理一整队并行智能体的 ADE（智能体开发环境）。用你自己的订阅即可运行任意编程智能体，桌面、移动端与 VPS 均可用。",
+    "stablyai/orca": "Orca 让你用自己的订阅（如 Claude Code、Grok、Agy、Codex）运行一整队机器人，桌面端、移动端与远程运行时均可用。",
     "msitarzewski/agency-agents": "指尖上的完整 AI 代理公司——从前端巫师到 Reddit 社群高手，从灵感注入器到现实校验员。每个智能体都是带个性、有流程、交付可验证成果的专精专家。",
     "shiyu-coder/Kronos": "Kronos：读懂金融市场「语言」的基础模型。",
     "NanmiCoder/MediaCrawler": "小红书笔记/评论、抖音视频/评论、快手视频/评论、B 站视频/评论、微博帖子/评论、百度贴吧帖子/评论回复、知乎问答文章/评论 爬虫。",

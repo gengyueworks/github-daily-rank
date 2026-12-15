@@ -20,6 +20,11 @@ CACHE = PROJECT / "zh_cache.json"
 
 # 本次需补译的仓库（高质量人工校对译文）
 MY_ZH = {
+    # 2026-12-15 日榜新增
+    "horizon-rust/horizon": "用 Rust 重写的 Minecraft 26.3。",
+    "qbittorrent/qBittorrent": "qBittorrent BitTorrent 客户端——自由、开源的 BT 下载工具。",
+    "openai/openai-cookbook": "使用 OpenAI API 的示例与指南。",
+    "Genymobile/scrcpy": "显示并操控你的安卓设备——开源的安卓屏幕镜像与控制工具。",
     # 2026-12-14 日榜新增
     "KeygraphHQ/shannon": "Shannon 是面向 Web 应用与 API 的 AI 渗透测试工具。它分析你的源代码、识别攻击路径，并在漏洞进入生产环境之前执行真实攻击加以验证。",
     "antoniaci/blackbird": "开源情报（OSINT）工具，可按用户名和邮箱在社交网络中搜索对应账号。",
@@ -35,7 +40,7 @@ MY_ZH = {
     "jiwoochris/artex-global": "ARTEX 全球版——基于大语言模型的多智能体自主渗透测试框架。默认英文，可切换韩文／中文／西班牙文／日文。仅限授权、防御与检测用途。（上游：Autumn-27/ARTEX，AGPL-3.0 协议）",
     "cordiverse/cordis": "面向时空可组合性的元框架。",
     "cursor/plugins": "Cursor 插件规范与官方插件。",
-    "unslothai/unsloth": "本地图形界面，用于运行与训练大语言模型和扩散模型，涵盖 Qwen3.8、Kimi K3、MiniMax-H3、Gemma 4、DeepSeek-V4、FLUX 等。",
+    "unslothai/unsloth": "本地图形界面，用于运行与训练大语言模型和扩散模型，支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。",
     "public-apis/public-apis": "免费 API 合集清单。",
     "MakazhanAlpamys/Soup": "用一份 YAML 微调大语言模型。分层流式训练可在一张 4GB 笔记本 GPU 上训练 8B 模型。",
     "github/spec-kit": "💫 帮助你上手规格驱动开发（Spec-Driven Development）的工具集。",
@@ -108,14 +113,14 @@ MY_ZH = {
     "jo-inc/camofox-browser": "面向 AI 智能体的隐身无头浏览器——绕过 Cloudflare、机器人检测与反爬机制，可直接替代 Puppeteer / Playwright。",
     "MoonTechLab/LunaTV": "本项目采用 CC BY-NC-SA 协议，禁止任何商业化行为，任何衍生项目必须保留本项目地址并以相同协议开源。",
     "browser-use/browser-use": "会自己使用浏览器的智能体。",
-    "mksglu/context-mode": "面向 AI 编程智能体的上下文窗口优化方案：沙箱化工具输出（体积削减 98%）、持久化会话记忆，并通过 MCP + 钩子在 17 个平台上强制统一路由。",
+    "mksglu/context-mode": "免费本地插件，把工具输出挡在编程智能体的上下文窗口之外。借助沙箱与 SQLite FTS5 检索，让上下文占用减少 99%。支持 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 等 12 个智能体，零遥测。",
     "The-Swarm-Corporation/AutoHedge": "几分钟搭起你自己的自主对冲基金。AutoHedge 借助群体智能与 AI 智能体，自动完成市场分析、风险管理与交易执行。",
     "viarotel-org/escrcpy": "📱 基于 scrcpy，用图形界面显示并操控你的安卓设备。",
     "openai/plugins": "OpenAI 官方插件仓库。",
     # 2026-09-09 周榜新增
     "fmtlib/fmt": "一个现代化的 C++ 格式化库。",
     "DietrichGebert/ponytail": "让你的 AI 智能体像团队里最懒的资深开发者那样思考：最好的代码，是你根本没写的那些代码。",
-    "tt-a1i/archify": "用于产出美观、可校验的架构图、流程图、时序图、数据流图与生命周期图的智能体技能——输出自包含 HTML，带动效并支持高清导出。",
+    "tt-a1i/archify": "把任意想法、计划或代码库变成交互式图表或一页式答案：支持 10 种图表类型、架构诊断、故事视频与 PR 讲解。面向 Claude Code、Codex、Cursor 等工具的智能体技能。",
     "blader/humanizer": "一项智能体技能，用于抹除文本里的 AI 写作痕迹。",
     "Imbad0202/academic-research-skills": "面向 Claude Code 的学术研究技能集：查研究 → 写作 → 评审 → 修改 → 定稿。",
     "ChromeDevTools/chrome-devtools-mcp": "把 Chrome 开发者工具开放给编程智能体使用。",
@@ -422,7 +427,7 @@ MY_ZH = {
     "magnitudedev/magnitude": "开源推理引擎，把模型分散到你的 GPU、内存与 SSD 上运行，让普通 Mac 和 PC 也能跑得动。支持 Apple Silicon、NVIDIA、AMD、Intel，甚至只有 CPU 的机器。",
     "lukasz-madon/awesome-remote-job": "精选的优质远程工作与资源清单，灵感来自 https://github.com/vinta/awesome-python。",
     "flectar/mail": "从零打造，只为速度。Flectar Mail 提供原生性能、瞬时启动，空闲时仅占用约 20 MB 私有内存。",
-    "jackwener/OpenCLI": "把任意网站变成命令行工具，并让 AI 智能体复用你已登录的浏览器。",
+    "jackwener/OpenCLI": "把任意网站变成命令行工具，并让 AI 智能体（Claude Code、Cursor、MCP）自动化你已登录的 Chrome。内置 170+ 站点适配器，外加通用浏览器原语。",
     "avelino/awesome-go": "精选的优质 Go 框架、库与软件清单。",
     "kunkundi/crossdesk": "轻量级跨平台远程桌面软件，支持通过 Web 客户端访问。",
     # 2026-12-09 日榜新增

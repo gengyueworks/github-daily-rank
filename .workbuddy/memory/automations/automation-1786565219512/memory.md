@@ -535,3 +535,12 @@
 - **部署后复核**：本地与 origin/main 均日榜 12、周榜 17、zh_cache 451、0 冲突标记，rev-list 0/0，工作树干净；`git ls-tree -r origin/gh-pages` 含三页。线上首测首页/周报 200、日报 404（CDN 传播延迟），第 2 次轮询（约 12 秒）后三页全 200，日报页含 2026-12-13 当日仓库、context-mode/ARTEX 中文译文，首页含当日链接。
 - **结论**：当日上榜 日榜 12 + 周榜 17；数据/翻译/站点已生成并推送 `origin/main`（`b4e0de1`），线上链接更新成功（三页均 200）。
 - **环境要点**：远端 zh_cache 坏版（78 标记）在抓取前就先快进 + 用本地干净版覆盖解决，比留到 deploy rebase 阶段更稳。上游描述自带中文的仓库（如 Hentai-Park）可直接沿用其中文部分作 description_zh，无需另译。新文件 CDN 传播延迟约 12 秒即恢复 200。
+
+## 2026-12-14 (执行)
+- **前置**：本地 HEAD `9cbaf93` 与 origin/main 同步（0/0），工作树干净、数据无冲突标记。备份干净数据到 `/tmp/ghrank_ready_1214`。代理 21879 可用、git 全局无 proxy、直连亦 200。
+- **抓取**：`scraper.py`（venv `envs/ghrank`，经代理）成功。日榜 `data/daily/2026-12-14.json` = 12 个仓库；周榜 `data/weekly/2026-12-14.json`（本周一 1214，新周首抓）= 19 个仓库。
+- **翻译**：scraper 覆盖后日/周榜 `description_zh` 全空；首轮 `translate_missing.py` 命中 日 9 + 周 27（累计计数）；余 3 个日榜新仓库人工校对中译写入 `MY_ZH`（标 2026-12-14 注释）：`KeygraphHQ/shannon`（AI 渗透测试工具）、`antoniaci/blackbird`（OSINT 账号搜索）、`abhinavxd/libredesk`（自托管客服工单）。重跑后日榜 12/12、周榜 18/19 有译；周榜 `andrewyng/openworker` 上游空简介不臆造；zh_cache 455 条、0 冲突标记。
+- **生成**：`build.py` 重建日报/周报/index/classics/tags 五页（ainews 双语风格）。
+- **部署（顺过、无并行冲突）**：部署前本地与 origin/main 同步（0/0），无 ...629 抢推。备份最终态到 `/tmp/ghrank_final_1214` → `bash deploy_ghpages.sh`（pull 为 no-op；push main + gh-pages orphan 均成功，DONE 链接，最终 HEAD `4081b7f`）。
+- **部署后复核**：本地与 origin/main 均日榜 12、周榜 19、zh_cache 455、0 冲突标记，rev-list 0/0，工作树干净；`git ls-tree -r origin/gh-pages` 含三页。线上首测首页 200、日报/周报 404（CDN 传播延迟），第 2 次轮询（约 12 秒）后三页全 200，日报页含 2026-12-14 当日仓库与中文译文。
+- **结论**：当日上榜 日榜 12 + 周榜 19；数据/翻译/站点已生成并推送 `origin/main`（`4081b7f`），线上链接更新成功（三页均 200）。
