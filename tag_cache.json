@@ -2280,5 +2280,30 @@
     "视频",
     "阅读",
     "游戏"
+  ],
+  "abhinavxd/libredesk": [
+    "系统工具"
+  ],
+  "horizon-rust/horizon": [
+    "游戏"
+  ],
+  "KeygraphHQ/shannon": [
+    "AI工具",
+    "安全"
+  ],
+  "qbittorrent/qBittorrent": [
+    "系统工具"
+  ],
+  "openai/openai-cookbook": [
+    "大模型",
+    "开发工具"
+  ],
+  "Genymobile/scrcpy": [
+    "移动",
+    "系统工具"
+  ],
+  "ethanplusai/sellbird": [
+    "Agent",
+    "AI工具"
   ]
 }

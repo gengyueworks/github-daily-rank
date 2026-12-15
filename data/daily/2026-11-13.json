@@ -19,7 +19,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "让你的编程助手紧跟最新的 Web 开发最佳实践",
+      "description_zh": "让你的编程智能体随时掌握最新的 Web 开发最佳实践",
       "script_zh": "你让 AI 写前端代码时，它是不是总用五年前的老语法？\n这个项目就是谷歌官方专门给 AI 编程助手准备的现代 Web 开发指南。\n\n它的用法特别简单，直接喂给 Cursor 或 Copilot 就行。\n它能让 AI 彻底戒掉过时写法，学会用最新的原生能力写代码。\n\n最牛的是背靠 Chrome 官方团队，规范权威而且持续更新。\n想让 AI 助手写出高质量的现代 Web 代码，直接用它准没错！",
       "tags": [
         "Agent",
@@ -42,7 +42,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "OpenAI Codex 安全命令行工具与 TypeScript SDK，用于发现、验证及修复安全漏洞。npm: https://www.npmjs.com/package/@openai/codex-security",
+      "description_zh": "OpenAI Codex 安全命令行工具与 TypeScript SDK，用于发现、验证并修复安全漏洞。npm: https://www.npmjs.com/package/@openai/codex-security",
       "script_zh": "这是 OpenAI 官方推出的代码安全扫描工具。\n它同时提供了命令行和 SDK，能直接接入你的开发流程。\n\n你只要在项目里跑一下，它就会全盘扫描潜在漏洞。\n最绝的是它不仅能找出风险，还能直接帮你把修复代码写好。\n\n传统工具只会疯狂报错，它却靠大模型真正理解业务逻辑。\n从发现漏洞到生成补丁一气呵成，相当于给你配了个随身安全专家！",
       "tags": [
         "安全",
