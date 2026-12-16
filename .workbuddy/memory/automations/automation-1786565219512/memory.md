@@ -544,3 +544,13 @@
 - **部署（顺过、无并行冲突）**：部署前本地与 origin/main 同步（0/0），无 ...629 抢推。备份最终态到 `/tmp/ghrank_final_1214` → `bash deploy_ghpages.sh`（pull 为 no-op；push main + gh-pages orphan 均成功，DONE 链接，最终 HEAD `4081b7f`）。
 - **部署后复核**：本地与 origin/main 均日榜 12、周榜 19、zh_cache 455、0 冲突标记，rev-list 0/0，工作树干净；`git ls-tree -r origin/gh-pages` 含三页。线上首测首页 200、日报/周报 404（CDN 传播延迟），第 2 次轮询（约 12 秒）后三页全 200，日报页含 2026-12-14 当日仓库与中文译文。
 - **结论**：当日上榜 日榜 12 + 周榜 19；数据/翻译/站点已生成并推送 `origin/main`（`4081b7f`），线上链接更新成功（三页均 200）。
+
+## 2026-12-15 (执行)
+- **前置**：本地 HEAD `4081b7f` 与 origin/main 同步（0/0）。工作树有未提交改动（周榜 12-14、translate_missing.py、inject_zh.py、zh_cache.json、两个自动化 memory.md）——经核为译文精修（unsloth/context-mode/archify/OpenCLI/orca 等更准中译）与内部 memory，均属好改动，备份 `/tmp/ghrank_ready_1215` 后保留。git local proxy 21879 可用（经代理 200/6.4s，直连慢 15s）。
+- **抓取**：`scraper.py`（venv `envs/ghrank`，经代理）首跑成功。日榜 `data/daily/2026-12-15.json` = 13 个仓库；周榜 `data/weekly/2026-12-14.json`（本周一 1214，重抓覆盖）= 18 个仓库。
+- **翻译**：scraper 覆盖后日/周榜 `description_zh` 全空；首轮 `translate_missing.py` 命中 MY_ZH+inject_zh+zh_cache 补 日 9 + 周 26；余 4 个日榜新仓库人工校对中译写入 `MY_ZH`（标 2026-12-15 注释）：`horizon-rust/horizon`、`qbittorrent/qBittorrent`、`openai/openai-cookbook`、`Genymobile/scrcpy`。重跑后日榜 13/13、周榜 17/18 有译；周榜 `andrewyng/openworker` 上游空简介不臆造；zh_cache 459 条、0 冲突标记。
+- **生成**：`build.py` 重建日报/周报/index/classics/tags 五页（ainews 双语风格）。
+- **部署（顺过、无并行冲突）**：备份最终全译数据到 `/tmp/ghrank_final_1215` → pre-commit（`38a063e`，含全部译文精修+memory）留恢复点 → `bash deploy_ghpages.sh`（pull 为 no-op，main 无新提交；push main + gh-pages orphan 均成功，DONE 链接）。
+- **部署后复核**：本地与 origin/main 均日榜 13/13、周榜 17/18、zh_cache 459、0 冲突标记，rev-list 0/0，工作树干净；`git ls-tree -r origin/gh-pages` 含三页。线上首测首页/周报 200、日报 404（CDN 传播延迟，带 `?cb=` 仍 404 属文件未传播完），第 2 次轮询（约 15 秒）后日报亦 200，日报页含 2026-12-15 当日仓库与中文译文。
+- **结论**：当日上榜 日榜 13 + 周榜 18；数据/翻译/站点已生成并推送 `origin/main`（`38a063e`），线上链接更新成功（三页均 200）。
+- **环境要点（稳定）**：代理 21879 可用、git local proxy 已配，直连慢故全程走代理。工作树未提交改动（尤其译文精修）在 pre-commit 时一并纳入，避免 rebase 丢失。上游空简介仓库按惯例不臆造。新文件 CDN 传播延迟约 15 秒即恢复 200。

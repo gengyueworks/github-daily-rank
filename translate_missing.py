@@ -20,6 +20,8 @@ CACHE = PROJECT / "zh_cache.json"
 
 # 本次需补译的仓库（高质量人工校对译文）
 MY_ZH = {
+    # 2026-12-16 日榜新增
+    "danieldaeschle/rusty-teams": "快速、原生的 Microsoft Teams 聊天客户端（Rust 编写）。",
     # 2026-12-15 日榜新增
     "horizon-rust/horizon": "用 Rust 重写的 Minecraft 26.3。",
     "qbittorrent/qBittorrent": "qBittorrent BitTorrent 客户端——自由、开源的 BT 下载工具。",
