@@ -2305,5 +2305,12 @@
   "ethanplusai/sellbird": [
     "Agent",
     "AI工具"
+  ],
+  "antoniaci/blackbird": [
+    "安全",
+    "系统工具"
+  ],
+  "danieldaeschle/rusty-teams": [
+    "系统工具"
   ]
 }
