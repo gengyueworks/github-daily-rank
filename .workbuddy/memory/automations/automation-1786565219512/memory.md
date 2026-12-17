@@ -565,3 +565,13 @@
 - **部署后复核**：本地与 origin/main 同步（0/0），日榜 11/11、周榜 17/17、zh_cache 460、0 冲突标记；`git ls-tree -r origin/gh-pages` 含三页。线上首页/日报/周报**首测即全 200**，日报页含 2026-12-16 与 rusty-teams 中文译文。工作树仅余未跟踪内部日志（已还原，属 ...629/本仓内部，不入库）。
 - **结论**：当日上榜 日榜 11 + 周榜 17；数据/翻译/站点已生成并推送 `origin/main`（最终 `94d67e2`），线上链接更新成功（三页均 200）。
 - **环境要点**：并行 ...629 抢推坏 zh_cache 仍是最高频坑；**部署后必查 zh_cache 冲突标记**，坏版用本地干净备份覆盖后直接 push main、勿重跑 deploy。备份 key 超集核对（本次本地 460 ⊇ 远端 456）是安全覆盖前提。
+
+## 2026-12-17 (执行)
+- **前置/同步（重要）**：本地 HEAD `94d67e2` 落后 `origin/main` 1 提交（`55e7213`，并行 ...629 刷新历史 star + **删除**周榜 `data/weekly/2026-12-14.json` + 把 `zh_cache.json` 写成带 29 冲突标记的非法 JSON）。按经验在抓取前先处理：备份本地干净数据到 `/tmp/ghrank_ready_1217` → `git stash -u` → `git merge --ff-only origin/main` 快进到 `55e7213` → 正则核对远端 460 key 全在本地 460 中（0 缺失）→ 用本地干净版覆盖坏版 zh_cache → stash pop。代理 21879 与直连均 200（约 2s），git local proxy 21879 已配。
+- **抓取**：`scraper.py`（venv `envs/ghrank`，经代理）首跑成功。日榜 `data/daily/2026-12-17.json` = 12 个仓库；周榜 `data/weekly/2026-12-14.json`（本周一 1214，远端刚删、本次重抓重建）= 18 个仓库。
+- **翻译**：scraper 覆盖后全空；首轮 `translate_missing.py` 补 日 6 + 周 24；余 5 个日榜新仓库（shanraisshan 系列：`shanraisshan/claude-code-best-practice`、`Zaneris/passenger`、`vllm-project/vllm-ascend`、`aquasecurity/trivy`、`gofiber/fiber`，均有英文简介、脚本 API 漏译）人工校对中译写入 `MY_ZH`（标 2026-12-17 注释）并重跑。最终日榜 11/12、周榜 18/18 有译；`jamwithai/production-agentic-rag-course` 上游简介为空字符串、按惯例不臆造（与 10-03 同因）；zh_cache 465 条、0 标记。
+- **生成**：`build.py` 重建日报/周报/index/classics/tags 五页（ainews 双语风格）。
+- **部署（顺过、无二次抢推）**：暂移未跟踪内部日志 `.workbuddy/memory/2026-12-15.md` 到 `/tmp/ghrank_internal_1217` → pre-commit 恢复点（`505c956`，含全译数据+脚本+缓存）→ `bash deploy_ghpages.sh`（pull no-op，push main + gh-pages orphan 成功，DONE 链接，最终 HEAD `4523c21`）→ 还原内部日志 → 本地 `site/` 由脚本复原。
+- **部署后复核**：本地与 origin/main 均日榜 11/12、周榜 18/18、zh_cache 465、0 冲突标记，rev-list 0/0；`git ls-tree -r origin/gh-pages` 含三页。线上首测首页/周报 200、日报 404（CDN 传播延迟，新文件首现，`?cb=` 也 404 属未传播完），第 3 次轮询（约 16 秒）后日报 plain URL 亦 200；日报页含 2026-12-17 当日仓库与中文译文（华为昇腾、Express 启发、熟能生巧、软件物料清单），首页含当日链接。
+- **结论**：当日上榜 日榜 12 + 周榜 18；数据/翻译/站点已生成并推送 `origin/main`（`4523c21`），线上链接更新成功（三页均 200）。
+- **环境要点**：并行 ...629 抢推坏 zh_cache 在抓取前先快进 + 用本地干净版覆盖解决，比留到 deploy rebase 阶段更稳；本次 deploy 脚本 `-X ours` 为 no-op 未复发坏缓存坑，但部署后复核流程仍必做。代理 21879 可用、git local proxy 已配。
