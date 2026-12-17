@@ -554,3 +554,14 @@
 - **部署后复核**：本地与 origin/main 均日榜 13/13、周榜 17/18、zh_cache 459、0 冲突标记，rev-list 0/0，工作树干净；`git ls-tree -r origin/gh-pages` 含三页。线上首测首页/周报 200、日报 404（CDN 传播延迟，带 `?cb=` 仍 404 属文件未传播完），第 2 次轮询（约 15 秒）后日报亦 200，日报页含 2026-12-15 当日仓库与中文译文。
 - **结论**：当日上榜 日榜 13 + 周榜 18；数据/翻译/站点已生成并推送 `origin/main`（`38a063e`），线上链接更新成功（三页均 200）。
 - **环境要点（稳定）**：代理 21879 可用、git local proxy 已配，直连慢故全程走代理。工作树未提交改动（尤其译文精修）在 pre-commit 时一并纳入，避免 rebase 丢失。上游空简介仓库按惯例不臆造。新文件 CDN 传播延迟约 15 秒即恢复 200。
+
+## 2026-12-16 (执行)
+- **前置**：本地 HEAD `4081b7f` 与 origin/main 同步（0/0）；代理 21879 与直连均 200（代理 3.5s、直连 2.1s），git local proxy 21879 已配。备份干净数据到 `/tmp/ghrank_ready_1216`；zh_cache 459 条、0 标记。629 内部 memory.md 已 tracked 但无改动，未跟踪的 `.workbuddy/memory/2026-12-15.md` 部署前暂移 /tmp（事后还原）。
+- **抓取**：`scraper.py`（venv `envs/ghrank`，经代理）首跑成功。日榜 `data/daily/2026-12-16.json` = 11 个仓库；周榜 `data/weekly/2026-12-14.json`（本周一 1214，重抓覆盖）= 17 个仓库。
+- **翻译**：scraper 覆盖后日/周榜全空；首轮 `translate_missing.py` 命中 日 10 + 周 27；余 1 个日榜新仓库 `danieldaeschle/rusty-teams`（"A fast, native Microsoft Teams chat client."）人工校对中译写入 MY_ZH（标 2026-12-16 注释）并重跑，最终日榜 11/11、周榜 17/17 全译；zh_cache 460 条、0 标记。
+- **生成**：`build.py` 重建日报/周报/index/classics/tags 五页（ainews 双语风格）。
+- **部署**：备份最终态到 `/tmp/ghrank_final_1216` → pre-commit（`7ea499e`）→ `bash deploy_ghpages.sh` 输出 DONE（pull no-op、main 无新提交、gh-pages orphan 推送成功，HEAD `0636a12`）。
+- **缓存修复（复发，已解决）**：部署后复核发现本地与 origin/main 的 `zh_cache.json` 被写成带 18 个冲突标记的非法 JSON——并行 ...629 抢推坏版 + 部署脚本 `-X ours` rebase 带回（复现 11-12/11-15/11-16 坑，本次标记较少）。日报/周报数据完好、gh-pages 三页正常。解法：正则提取坏版 456 key，核对本地干净备份 460 条全覆盖（0 缺失）→ 用备份覆盖 → `git commit`（`94d67e2`）→ 直接 `git push origin main`（不重跑 deploy，gh-pages 已正确）。
+- **部署后复核**：本地与 origin/main 同步（0/0），日榜 11/11、周榜 17/17、zh_cache 460、0 冲突标记；`git ls-tree -r origin/gh-pages` 含三页。线上首页/日报/周报**首测即全 200**，日报页含 2026-12-16 与 rusty-teams 中文译文。工作树仅余未跟踪内部日志（已还原，属 ...629/本仓内部，不入库）。
+- **结论**：当日上榜 日榜 11 + 周榜 17；数据/翻译/站点已生成并推送 `origin/main`（最终 `94d67e2`），线上链接更新成功（三页均 200）。
+- **环境要点**：并行 ...629 抢推坏 zh_cache 仍是最高频坑；**部署后必查 zh_cache 冲突标记**，坏版用本地干净备份覆盖后直接 push main、勿重跑 deploy。备份 key 超集核对（本次本地 460 ⊇ 远端 456）是安全覆盖前提。
