@@ -20,6 +20,12 @@ CACHE = PROJECT / "zh_cache.json"
 
 # 本次需补译的仓库（高质量人工校对译文）
 MY_ZH = {
+    # 2026-12-17 日榜新增
+    "shanraisshan/claude-code-best-practice": "从氛围编程（vibe coding）到智能体工程——熟能生巧，让 Claude 更出色。",
+    "Zaneris/passenger": "一款基于 Avalonia 构建的 C# 与 .NET 开源 IDE，支持 Windows、macOS 和 Linux：内置 Roslyn 驱动的编辑器、自带热重载的调试器、CPU 与内存分析器、面向 Avalonia 和 WPF 的 XAML 工具，以及为编码智能体提供的 MCP 服务器。",
+    "vllm-project/vllm-ascend": "社区维护的 vLLM 硬件插件，支持华为昇腾（Ascend）加速器。",
+    "aquasecurity/trivy": "在容器、Kubernetes、代码仓库、云环境等场景中发现漏洞、错误配置、密钥泄露，并生成 SBOM 软件物料清单。",
+    "gofiber/fiber": "⚡️ 受 Express 启发的 Go 语言 Web 框架。",
     # 2026-12-16 日榜新增
     "danieldaeschle/rusty-teams": "快速、原生的 Microsoft Teams 聊天客户端（Rust 编写）。",
     # 2026-12-15 日榜新增
