@@ -20,6 +20,9 @@ CACHE = PROJECT / "zh_cache.json"
 
 # 本次需补译的仓库（高质量人工校对译文）
 MY_ZH = {
+    # 2026-12-18 日榜新增
+    "google-gemini/gemini-skills": "面向 Gemini API、SDK 以及模型／智能体交互的 Skills（技能集）。",
+    "commaai/openpilot": "openpilot 是一个机器人操作系统，目前为 300 多款受支持的车型提供驾驶辅助系统升级。",
     # 2026-12-17 日榜新增
     "shanraisshan/claude-code-best-practice": "从氛围编程（vibe coding）到智能体工程——熟能生巧，让 Claude 更出色。",
     "Zaneris/passenger": "一款基于 Avalonia 构建的 C# 与 .NET 开源 IDE，支持 Windows、macOS 和 Linux：内置 Roslyn 驱动的编辑器、自带热重载的调试器、CPU 与内存分析器、面向 Avalonia 和 WPF 的 XAML 工具，以及为编码智能体提供的 MCP 服务器。",
