@@ -1,7 +1,7 @@
 {
   "since": "daily",
   "date": "2026-12-18",
-  "fetched_at": "2026-12-18T09:00:04",
+  "fetched_at": "2026-12-18T09:21:25",
   "count": 11,
   "repos": [
     {
@@ -13,19 +13,13 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 11243,
+      "stars": 11265,
       "forks": 1341,
       "period_stars": 1248,
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "OpenAI 插件",
-      "script_zh": "想让 ChatGPT 帮你在真实世界干活吗？\n这个项目就是 OpenAI 官方开源的插件开发指南和模板库。\n\n它能帮你把大模型连接到各种外部 API 和数据库。\n无论是查实时天气、检索私有文档，还是自动订机票，它都能轻松搞定。\n\n为什么这个项目值得你看？\n因为它是最权威的官方规范，还附带现成的示例代码，拿来就能用。\n有了它，你的 AI 就不再只是陪聊天，而是直接进化成能办实事的超级助手！",
-      "tags": [
-        "Agent",
-        "AI工具",
-        "大模型"
-      ]
+      "description_zh": "OpenAI 官方插件仓库。"
     },
     {
       "rank": 2,
@@ -36,19 +30,13 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 350854,
-      "forks": 29744,
+      "stars": 350870,
+      "forks": 29746,
       "period_stars": 1347,
       "period_label": "今日",
       "topics": [],
       "category": "其他",
-      "description_zh": "资深工程师的技能库，源自我的 .agents 目录。",
-      "script_zh": "这个项目是一个装满了硬核编程实战技巧的开源宝库。\n它把复杂的开发痛点拆解成了可以直接复制的技能卡片。\n\n不管你是自己查阅，还是直接喂给 AI 编程助手，都能让效率翻倍。\n最牛的是，这些内容全是作者在实际开发中提炼出来的干货。\n\n它能让你的 AI 助手瞬间变聪明，写出更规范的代码。\n想提升开发效率的兄弟，直接去 GitHub 搜它就完了！",
-      "tags": [
-        "Agent",
-        "AI工具",
-        "开发工具"
-      ]
+      "description_zh": "面向实战工程师的技能合集，直接取自我的 .agents 目录。"
     },
     {
       "rank": 3,
@@ -59,18 +47,13 @@
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
       "language_color": "#e34c26",
-      "stars": 72512,
-      "forks": 7100,
+      "stars": 72535,
+      "forks": 7103,
       "period_stars": 1265,
       "period_label": "今日",
       "topics": [],
       "category": "其他",
-      "description_zh": "从灵感编程到智能体工程：实践让 Claude 更完美",
-      "script_zh": "这个项目是 Claude 代码开发的最佳实践指南。\n\n它教你如何从简单的 AI 辅助编码，进阶到完全由智能体驱动的工程化开发。\n\n无论你是想提高写代码的效率，还是想探索 AI 编程的极限，它都能给你提供具体的落地路径。\n\n它最厉害的地方在于，把那些虚无缥缈的 AI 编程概念，拆解成了可以直接照搬的实操流程。\n\n哪怕你只是个 AI 编程新手，跟着它练几次，也能明显感觉到编程思维的升级。\n\n现在的 AI 编程工具这么多，但怎么用好才是关键，这个项目绝对值得你现在就收藏起来。",
-      "tags": [
-        "Agent",
-        "大模型"
-      ]
+      "description_zh": "从氛围编程（vibe coding）到智能体工程——熟能生巧，让 Claude 更出色。"
     },
     {
       "rank": 4,
@@ -81,18 +64,13 @@
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 5955,
-      "forks": 641,
+      "stars": 5970,
+      "forks": 643,
       "period_stars": 265,
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "Gemini API、SDK 及模型/智能体交互的实用技能库",
-      "script_zh": "想玩转 Google Gemini 的开发者看过来。\n\n这个项目是 Gemini 官方推出的技能库。\n\n它把复杂的 API 调用和 Agent 开发变成了各种现成的模块。\n\n你不用再从零写代码去对接模型了。\n\n直接把这些技能拿来用，就能快速给你的应用加上搜索、数据处理或者复杂任务规划的能力。\n\n它最大的亮点就是官方背书且极其规范。\n\n所有的代码逻辑都经过了最佳实践的验证，能帮你省下大把调试时间。\n\n想让你的 AI 应用更聪明，直接去 GitHub 把这些技能打包带走吧。",
-      "tags": [
-        "Agent",
-        "大模型"
-      ]
+      "description_zh": "面向 Gemini API、SDK 以及模型／智能体交互的 Skills（技能集）。"
     },
     {
       "rank": 5,
@@ -103,17 +81,13 @@
       "description": "A fast, native Microsoft Teams chat client.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 3061,
+      "stars": 3069,
       "forks": 326,
       "period_stars": 670,
       "period_label": "今日",
       "topics": [],
       "category": "其他",
-      "description_zh": "一款快速、原生的 Microsoft Teams 聊天客户端。",
-      "script_zh": "这个项目是一个轻量又极速的微软 Teams 桌面客户端。\n\n你是不是也觉得官方版 Teams 启动慢、占内存还总是卡顿？\n它用 Rust 语言重写了核心逻辑，就是为了解决这些让人抓狂的性能问题。\n\n它彻底抛弃了臃肿的 Electron 框架，让你的聊天窗口像原生软件一样丝滑。\n即便是在配置较低的电脑上，它也能保持极低的资源占用，让你可以专注工作而不被卡顿打断。\n\n如果你受够了官方版那吞噬内存的性能表现，一定要试试这个开源替代品。\n它不仅轻巧稳定，还完美保留了核心聊天体验，绝对是提升办公效率的神器。",
-      "tags": [
-        "系统工具"
-      ]
+      "description_zh": "快速、原生的 Microsoft Teams 聊天客户端（Rust 编写）。"
     },
     {
       "rank": 6,
@@ -124,17 +98,13 @@
       "description": "⚡️ Express inspired web framework written in Go",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 40973,
-      "forks": 2250,
+      "stars": 40978,
+      "forks": 2251,
       "period_stars": 385,
       "period_label": "今日",
       "topics": [],
       "category": "前端 / Web",
-      "description_zh": "⚡️ 基于 Go 语言、灵感源自 Express 的 Web 框架",
-      "script_zh": "这个项目是 Go 语言生态里最火的 Web 框架 Fiber。\n\n它完全借鉴了 Node.js 的 Express 设计风格，让写 Go 后端变得像写 JavaScript 一样丝滑。\n\n如果你想用 Go 开发高性能接口，但又不想被繁琐的配置折磨，选它准没错。\n\n它最厉害的地方就是快，基于底层的 Fasthttp 引擎，吞吐量直接拉满。\n\n而且它的 API 非常直观，写起来不仅代码量少，维护成本也极低。\n\n不管是新手入门还是大厂生产环境，它都是目前 Go 领域最值得关注的开发利器。",
-      "tags": [
-        "开发工具"
-      ]
+      "description_zh": "⚡️ 受 Express 启发的 Go 语言 Web 框架。"
     },
     {
       "rank": 7,
@@ -145,16 +115,13 @@
       "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 65330,
-      "forks": 11575,
+      "stars": 65345,
+      "forks": 11578,
       "period_stars": 218,
       "period_label": "今日",
       "topics": [],
       "category": "其他",
-      "script_zh": "这个项目是一个开源的机器人操作系统，专门用来给你的汽车换个“大脑”。\n\n只要把它装进车里，它就能接管你的辅助驾驶系统，让普通燃油车也能拥有媲美特斯拉的高阶自动驾驶能力。\n\n目前它已经适配了三百多款车型，安装过程非常简单。\n\n它最厉害的地方在于，这套代码完全开源且不断进化，通过社区的力量让驾驶变得更安全、更轻松。\n\n如果你想花小钱体验顶级的自动驾驶技术，这个项目绝对是你的不二之选。",
-      "tags": [
-        "系统工具"
-      ]
+      "description_zh": "openpilot 是一个机器人操作系统，目前为 300 多款受支持的车型提供驾驶辅助系统升级。"
     },
     {
       "rank": 8,
@@ -165,19 +132,13 @@
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 40810,
-      "forks": 1081,
+      "stars": 40815,
+      "forks": 1082,
       "period_stars": 369,
       "period_label": "今日",
       "topics": [],
       "category": "运维 / 云",
-      "description_zh": "针对容器、Kubernetes、代码仓库、云环境等场景，提供漏洞、错误配置、密钥及 SBOM 检测功能。",
-      "script_zh": "这个项目叫 Trivy，它是目前全球最火的开源安全扫描工具。\n\n你只需要一行简单的命令，它就能把你的容器镜像、代码仓库甚至是云环境翻个底朝天。\n\n不管是隐藏的漏洞、配置错误、还是不小心泄露的密码，它统统都能给你抓出来。\n\n它最厉害的地方在于全能，几乎涵盖了软件开发生命周期的每一个环节。\n\n而且它的扫描速度极快，误报率还特别低，直接集成到 CI/CD 流水线里简直是运维神器。\n\n如果你不想让自己的系统在裸奔，用它就对了！",
-      "tags": [
-        "安全",
-        "开发工具",
-        "运维"
-      ]
+      "description_zh": "在容器、Kubernetes、代码仓库、云环境等场景中发现漏洞、错误配置、密钥泄露，并生成 SBOM 软件物料清单。"
     },
     {
       "rank": 9,
@@ -188,18 +149,13 @@
       "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
       "language": "C#",
       "language_color": "#178600",
-      "stars": 2155,
+      "stars": 2157,
       "forks": 150,
       "period_stars": 386,
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "一款适用于 Windows、macOS 和 Linux 的免费开源 C# 与 .NET 集成开发环境，支持断点回溯调试、热重载、CPU 与内存分析、数据库工具、XAML 实时预览、Godot 游戏开发、Aspire 与容器支持，并提供可供 AI 编程助手调用的工具。",
-      "script_zh": "这个项目是一个全能型的 C# 和 .NET 开发神器。\n\n它能让你在 Windows、Mac 和 Linux 上，像用 VS 一样流畅地写代码。\n\n它内置了强大的反向调试、热重载以及 CPU 和内存分析工具。\n\n哪怕你想做 Godot 游戏、搞 Aspire 微服务或者处理容器，它都能轻松搞定。\n\n最亮眼的是它还自带了 AI 辅助编程接口，能直接让 AI 帮你写代码。\n\n如果你觉得原生环境太重，或者想换个轻量又硬核的 IDE，选它准没错。",
-      "tags": [
-        "开发工具",
-        "Agent"
-      ]
+      "description_zh": "一款基于 Avalonia 构建的 C# 与 .NET 开源 IDE，支持 Windows、macOS 和 Linux：内置 Roslyn 驱动的编辑器、自带热重载的调试器、CPU 与内存分析器、面向 Avalonia 和 WPF 的 XAML 工具，以及为编码智能体提供的 MCP 服务器。"
     },
     {
       "rank": 10,
@@ -210,18 +166,13 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 19191,
-      "forks": 3252,
+      "stars": 19198,
+      "forks": 3253,
       "period_stars": 1419,
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "红队自动化黑客智能体",
-      "script_zh": "这是一个能自动进行红队渗透测试的黑客智能体。\n\n它通过模拟真实攻击者的行为，帮你自动扫描系统漏洞并生成攻击路径。\n\n当你需要评估网络安全时，它就像个 24 小时在线的渗透测试员，能极大减轻繁琐的手动测试压力。\n\n最厉害的是它具备自主决策能力，能根据目标反馈实时调整攻击策略，不再是死板的脚本运行。\n\n这种自动化程度极高的红队工具，绝对是安全从业者提升效率的必备神器，快去 GitHub 上试试吧！",
-      "tags": [
-        "Agent",
-        "安全"
-      ]
+      "description_zh": "面向红队的自主渗透攻击智能体。"
     },
     {
       "rank": 11,
@@ -232,19 +183,13 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 339791,
-      "forks": 30257,
+      "stars": 339799,
+      "forks": 30258,
       "period_stars": 571,
       "period_label": "今日",
       "topics": [],
       "category": "其他",
-      "description_zh": "一套实用的智能体技能框架与软件开发方法论。",
-      "script_zh": "想让 AI 真正帮你写代码，一定要看看这个项目。\n\n它是一个专门为 AI 智能体打造的技能框架和软件开发方法论。\n\n简单来说，它能把复杂的开发任务拆解成 AI 听得懂、做得到的具体技能。\n\n这就解决了以前 AI 写代码总是翻车、不靠谱的痛点。\n\n最厉害的是，它是真正能在实际生产中落地的。\n\n它不玩虚的概念，而是提供了一套行之有效的实战规范，让你的 AI 助手瞬间战力爆表。",
-      "tags": [
-        "Agent",
-        "AI工具",
-        "开发工具"
-      ]
+      "description_zh": "一套切实可用的智能体技能框架与软件开发方法论。"
     }
   ]
 }
