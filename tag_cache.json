@@ -2312,5 +2312,28 @@
   ],
   "danieldaeschle/rusty-teams": [
     "系统工具"
+  ],
+  "shanraisshan/claude-code-best-practice": [
+    "Agent",
+    "大模型"
+  ],
+  "google-gemini/gemini-skills": [
+    "Agent",
+    "大模型"
+  ],
+  "gofiber/fiber": [
+    "开发工具"
+  ],
+  "commaai/openpilot": [
+    "系统工具"
+  ],
+  "aquasecurity/trivy": [
+    "安全",
+    "开发工具",
+    "运维"
+  ],
+  "Zaneris/passenger": [
+    "开发工具",
+    "Agent"
   ]
 }

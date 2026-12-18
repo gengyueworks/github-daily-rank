@@ -157,7 +157,7 @@
       "period_label": "本周",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "将任意 AI Agent 转化为 AI 科学家。全球超 17.5 万名科学家使用的首选科学智能体技能库。提供 163 个经验证的即用型技能及 100 多个涵盖生物、化学、医学和药物发现的科学数据库。兼容 Cursor、Claude Code、Codex、Pi、Antigravity 及开放式 Agent Skills 标准。",
+      "description_zh": "将任何 AI Agent 转化为 AI 科学家。全球超 17.5 万名科学家使用的首选科学技能库。提供 163 个经验证的即用型技能及 100 多个涵盖生物、化学、医学和药物研发的科学数据库。兼容 Cursor、Claude Code、Codex、Pi、Antigravity 及开放式 Agent Skills 标准。",
       "script_zh": "这个项目能把任何 AI 助手直接变成顶尖的 AI 科学家。\n\n不管你是搞生物、化学还是做新药研发，它都能帮上大忙。\n它内置了上百个科学数据库和 160 多种现成的专业技能。\n\n你只需把它接入 Cursor 或者 Claude，AI 就能帮你查文献、分析分子结构。\n全球已经有十几万科学家在用它了，绝对是科研人员的超级外挂！",
       "tags": [
         "Agent",
@@ -314,7 +314,7 @@
       "period_label": "本周",
       "topics": [],
       "category": "其他",
-      "description_zh": "VoiceStudio 是 ElevenLabs 的开源本地化替代方案，支持 646 种语言的语音克隆、语音设计、视频配音、听写、转录及有声书制作。",
+      "description_zh": "VoiceStudio 是 ElevenLabs 的开源本地替代方案，支持 646 种语言的语音克隆、语音设计、视频配音、听写、转录及有声书制作。",
       "script_zh": "这个项目是一个完全开源且支持本地运行的 AI 声音工作站，堪称免费版的 ElevenLabs。\n\n无论你是想克隆自己的声音、做多语言视频配音，还是把文字改成有声书，它都能轻松搞定。\n它甚至还支持语音转文字和听写，覆盖了整整 646 种语言！\n\n最棒的是它完全在本地运行，既保护隐私，又帮你省下了昂贵的订阅费用。\n这种全能型的声音神级工具，绝对值得你立刻去点个 Star 收藏起来！",
       "tags": [
         "音视频",
@@ -337,7 +337,7 @@
       "period_label": "本周",
       "topics": [],
       "category": "学习资源",
-      "description_zh": "MCP 服务器资源集合。",
+      "description_zh": "MCP 服务器资源汇总。",
       "script_zh": "这个项目是目前最火的 MCP 服务资源大汇总。\n\n简单来说，它能让你的 AI 助手直接连接各种外部工具。\n比如查数据库、读本地文件，甚至是直接调用 API。\n\n最厉害的是，这里收录的工具全是现成的，开箱即用。\n狂揽九万多星就证明它有多实用，想让 AI 变身全能助手，闭眼收藏它就够了！",
       "tags": [
         "Agent",
@@ -360,7 +360,7 @@
       "period_label": "本周",
       "topics": [],
       "category": "前端 / Web",
-      "description_zh": "截图即可生成整洁的代码（HTML/Tailwind/React/Vue）",
+      "description_zh": "上传截图，一键转换为整洁的代码（HTML/Tailwind/React/Vue）",
       "script_zh": "这个项目能直接把网页截图变成前端代码。\n你只需要把设计图往里一拖，它就能自动生成一整套干净的代码。\n\n它不仅支持普通的 HTML，还能直接生成 React、Vue 和 Tailwind 代码。\n最牛的是还原度极高，连样式细节都帮你调好了。\n\n难怪它在 GitHub 上斩获了七万多个星。\n这绝对是独立开发者和前端工程师的摸鱼神器，赶紧去试试吧！",
       "tags": [
         "AI工具",
