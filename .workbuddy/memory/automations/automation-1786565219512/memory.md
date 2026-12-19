@@ -575,3 +575,13 @@
 - **部署后复核**：本地与 origin/main 均日榜 11/12、周榜 18/18、zh_cache 465、0 冲突标记，rev-list 0/0；`git ls-tree -r origin/gh-pages` 含三页。线上首测首页/周报 200、日报 404（CDN 传播延迟，新文件首现，`?cb=` 也 404 属未传播完），第 3 次轮询（约 16 秒）后日报 plain URL 亦 200；日报页含 2026-12-17 当日仓库与中文译文（华为昇腾、Express 启发、熟能生巧、软件物料清单），首页含当日链接。
 - **结论**：当日上榜 日榜 12 + 周榜 18；数据/翻译/站点已生成并推送 `origin/main`（`4523c21`），线上链接更新成功（三页均 200）。
 - **环境要点**：并行 ...629 抢推坏 zh_cache 在抓取前先快进 + 用本地干净版覆盖解决，比留到 deploy rebase 阶段更稳；本次 deploy 脚本 `-X ours` 为 no-op 未复发坏缓存坑，但部署后复核流程仍必做。代理 21879 可用、git local proxy 已配。
+
+## 2026-12-18 (执行)
+- **前置**：本地 HEAD `acf19a9` 与 origin/main 同步（0/0）、工作树仅未跟踪内部日志 `.workbuddy/memory/2026-12-15.md`、zh_cache 465 条无标记。代理 21879 可用、git local proxy 已配。
+- **抓取**：`scraper.py` 首跑经代理在 weekly 页 `SSLEOFError` 中断（daily 文件已落盘、weekly 仍为旧版）；改用直连（`env -u` 清代理）复跑成功。日榜 `data/daily/2026-12-18.json` = 11 个仓库；周榜 `data/weekly/2026-12-14.json`（本周一 1214，重抓覆盖）= 15 个仓库。
+- **翻译**：scraper 覆盖后全空；首轮 `translate_missing.py` 补 日 9 + 周 24；余 2 个日榜新仓库（`google-gemini/gemini-skills`、`commaai/openpilot`，均有英文简介、脚本 API 漏译）人工校对中译写入 `MY_ZH`（标 2026-12-18 注释）并重跑。最终日榜 11/11、周榜 15/15 全译；zh_cache 467 条、0 标记。
+- **生成**：`build.py` 重建日报/周报/index/classics/tags 五页（ainews 双语风格）。
+- **部署（坏缓存坑复发，已修复）**：暂移内部日志 → pre-commit 恢复点（`dd5406a`）→ `bash deploy_ghpages.sh` 输出 DONE（gh-pages orphan 推送成功，HTML 为全译版）。部署后复核发现本地与 origin/main 的 `zh_cache.json` 被并行 ...629 坏版经脚本 `-X ours` 带回——带 56 冲突标记的非法 JSON，日榜被覆盖成 10/11（丢 `commaai/openpilot`）。解法：正则提取坏版 465 key 核对本地干净版 467 全覆盖（0 缺失）→ 用备份覆盖 `zh_cache.json`+日/周榜 → commit（`53dd31f`）→ 直接 `git push origin main`（不重跑 deploy，gh-pages HTML 本就正确）→ 还原内部日志。
+- **部署后复核**：本地与 origin/main 均日榜 11/11、周榜 15/15、zh_cache 467、0 标记，rev-list 0/0；`git ls-tree -r origin/gh-pages` 含三页且日报 blob 含 2026-12-18/openpilot/gemini-skills。线上首测首页/日报/周报三页均 **200**（无 CDN 延迟）。
+- **结论**：当日上榜 日榜 11 + 周榜 15；数据/翻译/站点已生成并推送 `origin/main`（最终 `53dd31f`），线上链接更新成功（三页均 200）。
+- **环境要点**：代理在 scraper 抓 weekly 时 SSL 中断而直连正常，遇代理 SSL 错误改用 `env -u HTTPS_PROXY -u HTTP_PROXY ...` 直连即可（scraper 内置 IPv4 强制）。并行坏 zh_cache 坑再次在部署阶段复发——**部署后必查冲突标记**，坏版用本地干净备份覆盖后直接 push main、勿重跑 deploy；覆盖前正则核对 key 超集（本次本地 467 ⊇ 远端 465）。

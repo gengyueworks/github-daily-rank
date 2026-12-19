@@ -292,7 +292,7 @@
   "twentyhq/twenty": "面向 AI 设计的 Salesforce 开源替代方案。",
   "strelov1/freehire": "freehire — 面向求职者的开源搜索引擎",
   "Graphify-Labs/graphify": "将任意代码库（含文档、SQL 模式、配置及 PDF）转化为可查询的知识图谱。为 Claude Code、Cursor、Codex 和 Gemini CLI 提供 /graphify 技能：支持本地确定性 AST 解析，每条边均有解释，无需向量数据库。",
-  "php/php-src": "PHP 解释器",
+  "php/php-src": "PHP 语言解释器。",
   "fastapi/fastapi": "FastAPI 框架：高性能，易于学习，高效编码，生产就绪。",
   "luongnv89/claude-howto": "Claude Code 视觉化实战指南：从基础概念到高级智能体，提供可直接复制的实用模板。",
   "Meloong-Git/PCL": "Minecraft 启动器 Plain Craft Launcher (PCL)。",
@@ -465,5 +465,10 @@
   "aquasecurity/trivy": "在容器、Kubernetes、代码仓库、云环境等场景中发现漏洞、错误配置、密钥泄露，并生成 SBOM 软件物料清单。",
   "gofiber/fiber": "⚡️ 受 Express 启发的 Go 语言 Web 框架。",
   "google-gemini/gemini-skills": "面向 Gemini API、SDK 以及模型／智能体交互的 Skills（技能集）。",
-  "commaai/openpilot": "openpilot 是一个机器人操作系统，目前为 300 多款受支持的车型提供驾驶辅助系统升级。"
+  "commaai/openpilot": "openpilot 是一个机器人操作系统，目前为 300 多款受支持的车型提供驾驶辅助系统升级。",
+  "Leonxlnx/cinetic": "用代码创作电影感的产品发布短片与动态设计，由你的编程智能体执导。",
+  "unitycatalog/unitycatalog": "面向数据与 AI 的开放、多模态目录。",
+  "fastrepl/anarlog": "开源、本地优先的私密会议 AI 记事本。无机器人参会、本地 SQLite 存储、自带密钥（BYOK），是用 Rust/GPUI 原生打造的 Granola 替代品。",
+  "NVIDIA/physicsnemo": "PhysicsNeMo 是一个开源框架，用于研究、实现、训练和部署最先进的物理 AI 模型。",
+  "Ray-lea/Argus": "现代 Windows 任务管理器，使用 Rust 与 GPUI Kit 构建。"
 }

@@ -20,6 +20,12 @@ CACHE = PROJECT / "zh_cache.json"
 
 # 本次需补译的仓库（高质量人工校对译文）
 MY_ZH = {
+    # 2026-12-19 日榜/周榜新增
+    "Leonxlnx/cinetic": "用代码创作电影感的产品发布短片与动态设计，由你的编程智能体执导。",
+    "unitycatalog/unitycatalog": "面向数据与 AI 的开放、多模态目录。",
+    "fastrepl/anarlog": "开源、本地优先的私密会议 AI 记事本。无机器人参会、本地 SQLite 存储、自带密钥（BYOK），是用 Rust/GPUI 原生打造的 Granola 替代品。",
+    "NVIDIA/physicsnemo": "PhysicsNeMo 是一个开源框架，用于研究、实现、训练和部署最先进的物理 AI 模型。",
+    "Ray-lea/Argus": "现代 Windows 任务管理器，使用 Rust 与 GPUI Kit 构建。",
     # 2026-12-18 日榜新增
     "google-gemini/gemini-skills": "面向 Gemini API、SDK 以及模型／智能体交互的 Skills（技能集）。",
     "commaai/openpilot": "openpilot 是一个机器人操作系统，目前为 300 多款受支持的车型提供驾驶辅助系统升级。",
