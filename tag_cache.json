@@ -2335,5 +2335,29 @@
   "Zaneris/passenger": [
     "开发工具",
     "Agent"
+  ],
+  "vllm-project/vllm-ascend": [
+    "大模型",
+    "开发工具"
+  ],
+  "Leonxlnx/cinetic": [
+    "Agent",
+    "视频",
+    "设计"
+  ],
+  "unitycatalog/unitycatalog": [
+    "数据",
+    "大模型"
+  ],
+  "fastrepl/anarlog": [
+    "AI工具",
+    "笔记"
+  ],
+  "NVIDIA/physicsnemo": [
+    "大模型",
+    "科学实验"
+  ],
+  "Ray-lea/Argus": [
+    "系统工具"
   ]
 }

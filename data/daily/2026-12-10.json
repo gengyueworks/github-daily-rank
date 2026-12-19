@@ -19,7 +19,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "生产级智能 IM 机器人开发平台，支持工作流、Agent、知识库编排及插件系统。兼容 Discord、Slack、LINE、Telegram、微信（企业微信/公众号）、飞书、钉钉、QQ 及 Matrix 等多平台，并深度集成 ChatGPT、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi 等主流模型与工具。",
+      "description_zh": "生产级智能 IM 机器人开发平台。支持工作流、智能体、知识库编排及插件系统，无缝集成 Discord、Slack、微信、飞书、钉钉等主流平台，兼容 ChatGPT、DeepSeek、Dify、Ollama 等多种模型与工具。",
       "script_zh": "这个项目是一个能把 AI 直接请进你聊天软件里的超级机器人框架。\n\n它支持微信、飞书、钉钉、Telegram 等几乎所有主流社交工具。\n只要把它部署起来，你就能在这些聊天框里直接调用 ChatGPT、DeepSeek 或者 Claude，让 AI 帮你处理工作任务。\n\n它最厉害的地方在于，不仅能聊天，还能通过工作流和插件系统，把你的知识库和各种自动化工具串联起来。\n不管是查资料、写文档还是自动化办公，它都能搞定。\n\n不管是个人用还是团队协作，它都能让你的聊天窗口瞬间变成生产力中心。\n不管是想玩转 AI 代理还是想提升效率，这个项目绝对值得你现在就去 Star 一下。",
       "tags": [
         "Agent",
@@ -41,7 +41,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "开源推理服务器，为你的硬件运行最佳本地模型，并可接入你现有的智能体。支持 Pi、OpenCode、Hermes、OpenClaw、Codex、Claude Code、Oh My Pi 和 Cline。",
+      "description_zh": "开源推理服务器，为你的硬件运行最佳本地模型，并可无缝接入你现有的智能体。支持 Pi、OpenCode、Hermes、OpenClaw、Codex、Claude Code、Oh My Pi 和 Cline。",
       "script_zh": "这是一个能把本地大模型无缝接入常用 AI 助手的开源推理服务器！\n平时想用本地模型跑代码助手，总卡在配置繁琐和显存不够上。\n\n这个项目能直接把你现有的 Claude Code 或 Cline 等工具一键连通。\n它会自动识别你的硬件，实时匹配并运行最适合你设备的本地模型。\n\n你完全不用折腾复杂参数，就能享有低延迟又安全的本地体验。\n想兼顾数据安全和高效开发的同学，它绝对值得关注！",
       "tags": [
         "Agent",
@@ -65,7 +65,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "AI 编程代理的上下文窗口优化工具。通过沙盒化工具输出（减少 98% 占用）、持久化会话记忆，并利用 MCP 和钩子实现跨 17 个平台的路由控制。",
+      "description_zh": "AI 编程代理的上下文窗口优化工具。通过沙箱化工具输出（减少 98% 占用）、持久化会话记忆，并利用 MCP 和钩子实现跨 17 个平台的路由控制。",
       "script_zh": "用 AI 写代码最怕上下文被垃圾日志塞爆。\n这个项目就是专门给 AI 编程助手做上下文瘦身的利器。\n\n它把工具运行的中间输出隔离在沙盒里，直接帮上下文省下 98% 的空间！\n还能帮你记住会话记忆，自动跨 17 个平台调度能力。\n\n这意味着 Token 不会再白白浪费，AI 也不会动不动就失忆。\n斩获两万多星绝对有硬实力，用 AI 写的同学赶紧试试！",
       "tags": [
         "Agent",
@@ -89,7 +89,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "Salesforce 精选的智能体技能合集，专为构建应用打造。针对 Agentforce 深度优化，并兼容所有 AI 工具。",
+      "description_zh": "Salesforce 精选的智能体技能合集，专为构建应用打造。针对 Agentforce 深度优化，并兼容各类 AI 工具。",
       "script_zh": "这是一个为 Salesforce 生态打造的 AI 智能体技能库。\n\n你是不是在写智能体时，总觉得调教出来的 AI 不够聪明？\n这个项目直接给出了官方背书的技能模版，让你不用从零开始写提示词。\n\n它把复杂的业务流程拆解成了标准化的模块，直接拿来就能用。\n最厉害的是它不仅支持 Agentforce，还能兼容市面上几乎所有的 AI 工具。\n\n无论你是开发者还是架构师，只要想提升 AI 的执行效率，一定要去 GitHub 上看看这个宝库。\n把这些现成的逻辑直接嵌入你的系统，真的能省下大把的调试时间。",
       "tags": [
         "Agent",
@@ -197,7 +197,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "其他",
-      "description_zh": "开源实时全球情报仪表盘、REST API 及 MCP 服务器，涵盖地缘政治、冲突、航运要道、市场动态及国家风险。",
+      "description_zh": "开源实时全球情报仪表板、REST API 及 MCP 服务器，涵盖地缘政治、冲突、航运要道、市场动态及国家风险。",
       "script_zh": "这个项目是一个开源的全球实时情报仪表盘。\n\n它能让你在地图上直接看到世界各地的地缘政治冲突、航运要道状态和金融市场波动。\n\n以前想查这些宏观动态，得在好几个新闻网和数据库之间反复横跳。\n\n现在它把这些数据全部聚合在一起，不管是做投资分析还是关注国际局势，打开网页就能一目了然。\n\n最厉害的是它还自带 REST API 和 MCP 服务，你可以直接把这些实时情报接入到自己的 AI 代理或系统里。\n\n不管是想看局势走向还是做量化分析，这东西简直就是上帝视角神器。\n\n如果你对全球动态感兴趣，一定要去 GitHub 上给它点个星。",
       "tags": [
         "Agent",
@@ -219,7 +219,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "其他",
-      "description_zh": "MiniMax Code：在成本与注意力约束下提供智能服务",
+      "description_zh": "MiniMax Code：在成本与注意力限制下提供智能服务",
       "script_zh": "这是一款专门为编程场景打造的轻量级大模型工具。\n\n它能直接集成在你的开发环境里，帮你快速生成代码、解释复杂逻辑或者修复那些头疼的 Bug。\n\n最厉害的地方在于它在保证高智商的同时，把成本和算力消耗压到了极致。\n\n在这个大模型动不动就吃光内存的时代，它实现了性能与效率的完美平衡。\n\n不论是日常写脚本还是处理大规模重构，它都能给你带来极速且精准的辅助体验。\n\n如果你也在寻找一款既省钱又好用的编程助手，这个项目绝对值得你现在就去 Star。",
       "tags": [
         "大模型",

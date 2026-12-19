@@ -152,7 +152,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "支持 Metal、CUDA 和 Vulkan 的大语言模型推理引擎。",
+      "description_zh": "支持 Metal、CUDA 和 Vulkan 的大模型推理引擎。",
       "script_zh": "这个项目是一个通吃主流显卡的轻量大模型推理引擎。\n你想在本地跑模型，再也不用为驱动和配置抓狂了！\n\n不管是苹果的Metal、英伟达的CUDA，还是兼容性最广的Vulkan，它全都原生支持。\n只要给它模型，它就能直接榨干你的硬件算力。\n\n它最大的亮点就是跨平台做得极度纯粹，而且非常轻量。\n没有任何臃肿的依赖，推理速度还快得飞起。\n想搞本地大模型部署，它绝对值得你放进收藏夹！",
       "tags": [
         "大模型",

@@ -88,7 +88,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "用于生成美观、可验证的架构、工作流、时序、数据流及生命周期图表的智能体工具，支持生成带动画的独立 HTML 文件及高清导出。",
+      "description_zh": "用于生成美观、可验证的架构、工作流、序列、数据流及生命周期图表的智能体工具，支持生成带动画的独立 HTML 文件及高清导出。",
       "script_zh": "写架构图写到头秃？\n\n试试这个项目，它是一个能帮你画出超美架构图的 AI 助手工具。\n\n不管是系统架构、业务工作流还是数据流向，你只要给它一句话，它就能自动生成。\n直接帮你省去了在画图软件里拖拽对齐的痛苦。\n\n最绝的是，它生成的不是死板的图片，而是自带动效、可以交互的网页文件。\n不仅颜值极高，放大看也绝对清晰，还能随时导出来。\n难怪在 GitHub 上拿了超过两万个星，绝对是程序员的摸鱼神器！",
       "tags": [
         "Agent",
@@ -136,7 +136,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "Anthropic 官方维护的高质量 Claude Code 插件目录。",
+      "description_zh": "由 Anthropic 官方维护的高质量 Claude Code 插件目录。",
       "script_zh": "这个项目是 Anthropic 官方为 Claude 打造的插件大本营。\n\n它能让你的 AI 助手直接连接数据库、本地文件和各种第三方工具。\n有了它，Claude 就不再只是个聊天机器人，而是能帮你写代码、查数据、直接干活的超级助理。\n\n最棒的是官方亲自维护，质量和安全性绝对有保障。\n难怪在 GitHub 上拿到了三万多个星，想让 AI 自动干活的朋友闭眼冲就完了！",
       "tags": [
         "AI工具",
@@ -159,7 +159,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "将任何 AI Agent 转化为 AI 科学家。全球超 17.5 万名科学家使用的首选科学技能库。提供 163 个经验证的即用型技能及 100 多个涵盖生物、化学、医学和药物研发的科学数据库。兼容 Cursor、Claude Code、Codex、Pi、Antigravity 及开放式 Agent Skills 标准。",
+      "description_zh": "将任意 AI Agent 转化为 AI 科学家。全球超 17.5 万名科学家使用的首选科学智能体技能库。内置 163 个经验证的即用型技能及 100 多个涵盖生物、化学、医学和药物研发的科学数据库。兼容 Cursor、Claude Code、Codex、Pi、Antigravity 及开放式 Agent Skills 标准。",
       "script_zh": "这个项目能把任何 AI 助手直接变成顶尖的 AI 科学家。\n\n不管你是搞生物、化学还是做新药研发，它都能帮上大忙。\n它内置了上百个科学数据库和 160 多种现成的专业技能。\n\n你只需把它接入 Cursor 或者 Claude，AI 就能帮你查文献、分析分子结构。\n全球已经有十几万科学家在用它了，绝对是科研人员的超级外挂！",
       "tags": [
         "Agent",
@@ -273,7 +273,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "为所有 Agent 提供跨会话的持久化上下文。它能捕获 Agent 在会话期间的所有操作，利用 AI 进行压缩，并在未来的会话中注入相关上下文。支持 Claude Code、OpenClaw、Codex、Gemini、Hermes、Copilot、OpenCode 等多种工具。",
+      "description_zh": "为所有智能体提供跨会话的持久化上下文。它能捕获智能体在会话中的所有操作，利用 AI 进行压缩，并在后续会话中注入相关背景信息。支持 Claude Code、OpenClaw、Codex、Gemini、Hermes、Copilot、OpenCode 等多种工具。",
       "script_zh": "用 Claude 写代码，是不是每次新开对话它就失忆了？\n这个项目就是给各种 AI 智能体装上长期记忆的超强外挂。\n\n它能悄悄记录你和 AI 聊过的一切，用算法压缩后，在下次聊天时自动喂给它。\n不管是 Claude Code 还是 Gemini，都能瞬间接上上次的进度。\n\n最牛的是它不仅省 Token，还能让不同的 AI 共享同一份记忆。\n赶紧去试试，你的 AI 助手这下真的有灵魂了！",
       "tags": [
         "Agent",
@@ -317,7 +317,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "Obsidian + Claude Code 自组织 AI 第二大脑。只需放入任何素材，Claude 即可自动阅读、关联并将其归档为你所拥有的纯 Markdown 知识图谱。集 AI 笔记、个人知识管理（PKM）及开源 Notion 替代方案于一体，基于 Karpathy 的 LLM Wiki 模式构建。",
+      "description_zh": "面向 Obsidian + Claude Code 的自组织 AI 第二大脑。只需放入任何资料，Claude 即可自动阅读、关联并将其归档为你个人拥有的 Markdown 知识图谱。这是一款集 AI 笔记、个人知识管理 (PKM) 于一体的开源 Notion 替代方案，基于 Karpathy 的 LLM Wiki 模式构建。",
       "script_zh": "想要一个能自动整理的 AI 第二大脑吗？\n这个项目把 Obsidian 和 Claude 完美结合了。\n\n你只要把各种乱七八糟的资料往里一扔。\n它就能自动帮你阅读、分类并连上双向链接。\n\n所有笔记最后都会整理成你完全掌控的本地 Markdown 文件。\n最厉害的是它参考了前特斯拉 AI 总监卡帕西的构想。\n简直就是能自动进化的开源版 Notion 替代品！",
       "tags": [
         "笔记",
@@ -408,7 +408,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "其他",
-      "description_zh": "开源剪映替代品",
+      "description_zh": "开源的剪映替代品",
       "script_zh": "这个项目就是一个完全开源免费的剪映替代品。\n\n它不仅能帮你轻松剪辑视频，还能搞定特效和自动字幕。\n\n最重要的是它完全在本地运行，你再也不用担心隐私泄露。\n\n你也不用再被各种会员付费卡脖子了。\n\n它在 GitHub 上已经拿了八万多颗星，火爆程度不用多说！\n\n界面干净还没有任何广告，绝对是视频创作者的终极福利！",
       "tags": [
         "视频",

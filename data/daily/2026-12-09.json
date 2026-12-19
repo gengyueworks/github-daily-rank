@@ -243,7 +243,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "开源推理服务器，为你的硬件运行最佳本地模型，并可接入你现有的智能体。支持 Pi、OpenCode、Hermes、OpenClaw、Codex、Claude Code、Oh My Pi 和 Cline。",
+      "description_zh": "开源推理服务器，为你的硬件运行最佳本地模型，并可无缝接入你现有的智能体。支持 Pi、OpenCode、Hermes、OpenClaw、Codex、Claude Code、Oh My Pi 和 Cline。",
       "script_zh": "这是一个能把本地大模型无缝接入常用 AI 助手的开源推理服务器！\n平时想用本地模型跑代码助手，总卡在配置繁琐和显存不够上。\n\n这个项目能直接把你现有的 Claude Code 或 Cline 等工具一键连通。\n它会自动识别你的硬件，实时匹配并运行最适合你设备的本地模型。\n\n你完全不用折腾复杂参数，就能享有低延迟又安全的本地体验。\n想兼顾数据安全和高效开发的同学，它绝对值得关注！",
       "tags": [
         "Agent",
@@ -267,7 +267,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "红队自动化黑客智能体",
+      "description_zh": "面向红队的自动化黑客智能体",
       "script_zh": "这是一个能自动进行红队渗透测试的黑客智能体。\n\n它通过模拟真实攻击者的行为，帮你自动扫描系统漏洞并生成攻击路径。\n\n当你需要评估网络安全时，它就像个 24 小时在线的渗透测试员，能极大减轻繁琐的手动测试压力。\n\n最厉害的是它具备自主决策能力，能根据目标反馈实时调整攻击策略，不再是死板的脚本运行。\n\n这种自动化程度极高的红队工具，绝对是安全从业者提升效率的必备神器，快去 GitHub 上试试吧！",
       "tags": [
         "Agent",
@@ -289,7 +289,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "本地运行与微调大模型及扩散模型的 UI 工具，支持 Qwen3.8、Kimi K3、MiniMax-H3、Gemma 4、DeepSeek-V4、FLUX 等多种模型。",
+      "description_zh": "本地运行和微调大模型与扩散模型的 UI 工具，支持 Qwen3.8、Kimi K3、MiniMax-H3、Gemma 4、DeepSeek-V4、FLUX 等多种模型。",
       "script_zh": "这个项目是一个在本地就能直接运行和微调各种主流大模型的图形界面工具。\n\n不管你想玩最新的 Qwen、DeepSeek 还是画图的 FLUX，用它都能一键搞定。\n它把复杂的代码和命令行变成了可视化的操作，让你在自家电脑上就能轻松训练专属的 AI。\n\n最让人惊喜的是它对显存的极致优化，不仅速度飞快，还帮你省下了昂贵的算力成本。\n支持的模型超级全，想在本地折腾大模型选它就对了！",
       "tags": [
         "大模型",
@@ -312,7 +312,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "其他",
-      "description_zh": "完整的容器管理平台",
+      "description_zh": "一站式容器管理平台",
       "script_zh": "这是一款在 GitHub 上拥有两万多颗星的重量级开源项目，名字叫 Rancher。\n\n它是一个功能极其强大的容器管理平台，专门用来搞定复杂的 Kubernetes 集群。\n\n不管你是想在本地跑几个容器，还是要在云端管理成百上千个集群，它都能帮你一键搞定。\n\n你只需要通过它提供的可视化界面，就能轻松完成集群的部署和运维，再也不用对着满屏的命令行发愁了。\n\n它最厉害的地方在于不仅能统一管理不同云厂商的资源，还内置了完善的安全加固和监控功能。\n\n如果你正因为管理多个 K8s 集群而感到头疼，这个项目绝对是你的救星，赶紧去试试吧！",
       "tags": [
         "运维",

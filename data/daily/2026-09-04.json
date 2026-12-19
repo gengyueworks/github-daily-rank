@@ -131,7 +131,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "智能体性能优化系统。为 Claude Code、Codex、Opencode、Cursor 等提供技能、本能、记忆、安全及前沿研发支持。",
+      "description_zh": "智能体性能优化系统。为 Claude Code、Codex、Opencode、Cursor 等提供技能、本能、记忆、安全及研究导向的开发支持。",
       "script_zh": "写代码用 Cursor 或者 Claude Code 的朋友，一定要看看这个项目。\n\n它是一个专门给 AI 智能体做性能超强优化的系统。\n\n简单来说，它能给你的 AI 助手装上更强的记忆、直觉和安全防线。\n\n不管是写代码还是做研究，它都能让 AI 反应更快、更聪明。\n\n最厉害的是，它在 GitHub 上已经拿到了超过二十四万颗星！\n\n想让你的 AI 工具好用十倍，闭眼冲它就对了！",
       "tags": [
         "Agent",
@@ -155,7 +155,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "其他",
-      "description_zh": "🪨 能少用词就别多说 —— 通过像原始人一样说话来减少 65% Token 消耗的 Claude Code 技能",
+      "description_zh": "🪨 能少用词就别多说 —— 通过“原始人语”将 Claude Code 的 Token 消耗降低 65% 的技能。",
       "script_zh": "用 Claude 编程觉得 Token 消耗太快？\n\n这个项目能帮你省下大钱！\n\n它其实是一个给 Claude Code 准备的“原始人说话”提示词。\n\n只要让 AI 像原始人一样只说关键词，就能直接砍掉六成以上的 Token。\n\n你不用担心它变笨，它写出来的代码依然非常靠谱。\n\n花最少的钱办最硬核的事，这绝对是省钱流的终极外挂！\n\n赶紧去给你的 AI 安排上吧！",
       "tags": [
         "Agent",
@@ -315,7 +315,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "开源推理服务器，为你的硬件运行最佳本地模型，并可接入你现有的智能体。支持 Pi、OpenCode、Hermes、OpenClaw、Codex、Claude Code、Oh My Pi 和 Cline。",
+      "description_zh": "开源推理服务器，为你的硬件运行最佳本地模型，并可无缝接入你现有的智能体。支持 Pi、OpenCode、Hermes、OpenClaw、Codex、Claude Code、Oh My Pi 和 Cline。",
       "script_zh": "这是一个能把本地大模型无缝接入常用 AI 助手的开源推理服务器！\n平时想用本地模型跑代码助手，总卡在配置繁琐和显存不够上。\n\n这个项目能直接把你现有的 Claude Code 或 Cline 等工具一键连通。\n它会自动识别你的硬件，实时匹配并运行最适合你设备的本地模型。\n\n你完全不用折腾复杂参数，就能享有低延迟又安全的本地体验。\n想兼顾数据安全和高效开发的同学，它绝对值得关注！",
       "tags": [
         "Agent",
@@ -362,7 +362,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "其他",
-      "description_zh": "随处运行，兼容一切。",
+      "description_zh": "随处运行，兼容万物。",
       "script_zh": "这个项目能让你在任何地方自由运行 Claude 级别的大模型。\n彻底告别复杂的账号限制和高昂的费用。\n\n觉得 AI 落地门槛高、接口还总是限流？\n它能帮你在本地或者私有云秒级部署工作流。\n无论是切换底层模型，还是对接现有工具它都能完美搞定。\n\n最牛的地方就是极强的兼容性和零门槛。\n根本不挑硬件，更不绑死任何厂商。\n难怪冲上了三万多星，想实现 AI 自由的朋友赶紧关注它！",
       "tags": [
         "大模型",
@@ -385,7 +385,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "其他",
-      "description_zh": "VoiceStudio 是 ElevenLabs 的开源本地替代方案，支持 646 种语言的语音克隆、语音设计、视频配音、听写、转录及有声书制作。",
+      "description_zh": "VoiceStudio 是 ElevenLabs 的开源本地化替代方案，支持 646 种语言的语音克隆、语音设计、视频配音、听写、转录及有声书制作。",
       "script_zh": "这个项目是一个完全开源且支持本地运行的 AI 声音工作站，堪称免费版的 ElevenLabs。\n\n无论你是想克隆自己的声音、做多语言视频配音，还是把文字改成有声书，它都能轻松搞定。\n它甚至还支持语音转文字和听写，覆盖了整整 646 种语言！\n\n最棒的是它完全在本地运行，既保护隐私，又帮你省下了昂贵的订阅费用。\n这种全能型的声音神级工具，绝对值得你立刻去点个 Star 收藏起来！",
       "tags": [
         "音视频",
@@ -430,7 +430,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "其他",
-      "description_zh": "一套实用的智能体技能框架与软件开发方法论。",
+      "description_zh": "一套行之有效的智能体技能框架与软件开发方法论。",
       "script_zh": "想让 AI 真正帮你写代码，一定要看看这个项目。\n\n它是一个专门为 AI 智能体打造的技能框架和软件开发方法论。\n\n简单来说，它能把复杂的开发任务拆解成 AI 听得懂、做得到的具体技能。\n\n这就解决了以前 AI 写代码总是翻车、不靠谱的痛点。\n\n最厉害的是，它是真正能在实际生产中落地的。\n\n它不玩虚的概念，而是提供了一套行之有效的实战规范，让你的 AI 助手瞬间战力爆表。",
       "tags": [
         "Agent",
