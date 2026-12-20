@@ -2359,5 +2359,27 @@
   ],
   "Ray-lea/Argus": [
     "系统工具"
+  ],
+  "google/GNM": [
+    "AI工具"
+  ],
+  "sickn33/agentic-awesome-skills": [
+    "Agent",
+    "开发工具"
+  ],
+  "HiveForensics-AI/knolo-core": [
+    "Agent",
+    "开发工具"
+  ],
+  "0x4m4/hexstrike-ai": [
+    "Agent",
+    "安全"
+  ],
+  "seemoo-lab/openhaystack": [
+    "安全",
+    "系统工具"
+  ],
+  "HKUDS/Vibe-Trading": [
+    "Agent"
   ]
 }
