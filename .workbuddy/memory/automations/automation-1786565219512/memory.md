@@ -585,3 +585,13 @@
 - **部署后复核**：本地与 origin/main 均日榜 11/11、周榜 15/15、zh_cache 467、0 标记，rev-list 0/0；`git ls-tree -r origin/gh-pages` 含三页且日报 blob 含 2026-12-18/openpilot/gemini-skills。线上首测首页/日报/周报三页均 **200**（无 CDN 延迟）。
 - **结论**：当日上榜 日榜 11 + 周榜 15；数据/翻译/站点已生成并推送 `origin/main`（最终 `53dd31f`），线上链接更新成功（三页均 200）。
 - **环境要点**：代理在 scraper 抓 weekly 时 SSL 中断而直连正常，遇代理 SSL 错误改用 `env -u HTTPS_PROXY -u HTTP_PROXY ...` 直连即可（scraper 内置 IPv4 强制）。并行坏 zh_cache 坑再次在部署阶段复发——**部署后必查冲突标记**，坏版用本地干净备份覆盖后直接 push main、勿重跑 deploy；覆盖前正则核对 key 超集（本次本地 467 ⊇ 远端 465）。
+
+## 2026-12-19 (执行)
+- **前置**：本地 HEAD `53dd31f` 与 origin/main 同步（0/0）、工作树仅未跟踪内部日志 `.workbuddy/memory/2026-12-15.md` + 本自动化 memory.md 10 行未提交改动；zh_cache 467 条无标记。代理 21879 响应 200 但耗时 12s（不稳），直连 0.96s 更快 ⇒ 本次全程走直连（`env -u HTTPS_PROXY ...`）。
+- **抓取**：`scraper.py`（venv，直连）首跑成功。日榜 `data/daily/2026-12-19.json` = 13 个仓库；周榜 `data/weekly/2026-12-14.json`（本周一 1214，重抓覆盖）= 16 个仓库。
+- **翻译**：scraper 覆盖后全空；首轮 `translate_missing.py` 补 日 9 + 周 22；余 5 个新仓库（日榜 `Leonxlnx/cinetic`、`unitycatalog/unitycatalog`、`fastrepl/anarlog`、`NVIDIA/physicsnemo`；周榜 `Ray-lea/Argus` 描述自带中文，均英文简介）人工校对中译写入 `MY_ZH`（标 2026-12-19 注释）并重跑。最终日榜 13/13、周榜 15/16 有译；唯一缺口 `PathOfBuildingCommunity/PathOfBuilding-PoE2` 上游 description 为空字符串、按惯例不臆造；zh_cache 472 条、0 标记。
+- **生成**：`build.py` 重建日报/周报/index/classics/tags 五页（ainews 双语风格）。
+- **部署（顺过、无并行冲突）**：暂移内部日志 → pre-commit 恢复点（`407ba4b`，含全译数据+脚本+缓存+memory）→ `bash deploy_ghpages.sh`（pull no-op、main 无新提交；push main + gh-pages orphan 成功，DONE 链接）。
+- **部署后复核**：本地与 origin/main 同步（0/0）、工作树干净、zh_cache 472 条 0 标记、日榜 13/13、周榜 15/16；`git ls-tree -r origin/gh-pages` 含三页。线上首测首页/周报 200、日报 404（新文件 CDN 传播延迟），第 3 次轮询（约 20 秒）后日报 plain URL 亦 200，日报页含 2026-12-19/cinetic/physicsnemo/unitycatalog。还原内部日志。
+- **结论**：当日上榜 日榜 13 + 周榜 16；数据/翻译/站点已生成并推送 `origin/main`（`407ba4b`），线上链接更新成功（三页均 200）。
+- **环境要点**：代理 21879 本日 200 但耗时 12s 不稳、直连 0.96s 更稳 ⇒ 抓取与部署全程走直连（`env -u` 清代理；git local proxy 21879 仍在但 push 走直连亦成功）。本次无并行 ...629 抢推、deploy 脚本 `-X ours` 为 no-op 未复发坏缓存坑，但部署后复核流程仍必做。上游空简介仓库（PathOfBuilding-PoE2）按惯例不臆造。新文件 CDN 传播延迟约 20 秒即恢复 200。

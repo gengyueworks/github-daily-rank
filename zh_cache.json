@@ -260,7 +260,7 @@
   "caddyserver/caddy": "快速、可扩展且支持自动 HTTPS 的多平台 HTTP/1-2-3 Web 服务器",
   "michael-denyer/pstack-claude": "Poteto 的 pstack 的 Claude Code、Codex、Pi、OpenCode、Gemini 和 Prime Agent 版本。将 Cursor 原语转换为其他框架的严谨智能体工作流。",
   "garrytan/gstack": "复刻 Garry Tan 的 Claude Code 配置：包含 23 款精选工具，涵盖 CEO、设计师、工程经理、发布经理、文档工程师及 QA 等多种角色。",
-  "antirez/ds4": "支持 Metal、CUDA 和 ROCm 的 DeepSeek 4 Flash 及 PRO 本地推理引擎",
+  "antirez/ds4": "面向 Metal、CUDA 与 ROCm 的 DeepSeek 4 Flash / PRO 本地推理引擎。",
   "boykopovar/AnyPS5": "用于将 PS5 可执行文件自动移植到 Linux 和 Windows 的工具",
   "DuarteSantos8/openGym": "自托管健身与自重训练追踪器——支持制定计划、记录训练（超级组、热身、有氧）、可视化肌肉训练状态（锻炼、疲劳或恢复情况）、导入 FitNotes/Strong/Hevy 数据及通行密钥登录。你的数据，由你掌控。",
   "Stremio/stremio-web": "Stremio - 自由流媒体播放器",

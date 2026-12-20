@@ -20,6 +20,12 @@ CACHE = PROJECT / "zh_cache.json"
 
 # 本次需补译的仓库（高质量人工校对译文）
 MY_ZH = {
+    # 2026-12-20 日榜新增
+    "google/GNM": "开放的参数化人体模型与感知技术栈生态，从 GNM Head 起步。",
+    "HiveForensics-AI/knolo-core": "供 AI 智能体彼此共享知识的开放框架。把知识打包成可移植、可验证的「知识镜像」，按摘要（digest）固定版本，通过 MCP 在本地挂载，并可证明实际用到了哪些知识。本地优先、确定性，无需向量数据库。",
+    "0x4m4/hexstrike-ai": "HexStrike AI MCP Agents 是一个高级 MCP 服务器，让 AI 智能体（Claude、GPT、Copilot 等）自主调用 150 多种网络安全工具，实现自动化渗透测试、漏洞发现、漏洞赏金自动化与安全研究，将大语言模型与真实的攻击性安全能力无缝衔接。",
+    "seemoo-lab/openhaystack": "现在就打造你自己的「AirTag」！借助苹果庞大的「查找」（Find My）网络追踪个人蓝牙设备的开源框架。",
+    "HKUDS/Vibe-Trading": "Vibe-Trading：你的私人交易智能体。",
     # 2026-12-19 日榜/周榜新增
     "Leonxlnx/cinetic": "用代码创作电影感的产品发布短片与动态设计，由你的编程智能体执导。",
     "unitycatalog/unitycatalog": "面向数据与 AI 的开放、多模态目录。",
