@@ -89,7 +89,7 @@
       "period_label": "本周",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "🌊 原生智能体元框架。支持部署多智能体集群、协同自主工作流并构建对话式 AI 系统。具备自适应记忆、自学习能力、RAG 集成，并原生支持 Claude Code、Codex、Hermes 等多种模型。",
+      "description_zh": "🌊 原始智能体元框架。部署多智能体集群，协同自主工作流，构建对话式 AI 系统。具备自适应记忆、自学习智能、RAG 集成，并原生支持 Claude Code、Codex、Hermes 等多种模型。",
       "script_zh": "最近 GitHub 上有个火得一塌糊涂的项目叫 ruflo。\n简单来说，它就是一个能帮你部署 AI 智能体军团的超级框架。\n\n不管你想做多智能体协同，还是搭对话系统，用它都能搞定。\n它能让不同的 AI 像真人团队一样分工合作，自己去解决复杂任务。\n\n而且它自带自适应记忆和自主学习能力，越用越聪明。\n它还原生支持 Claude Code 等顶尖模型，难怪能斩获近七万星，赶紧去试试吧！",
       "tags": [
         "Agent",
@@ -202,7 +202,7 @@
       "period_label": "本周",
       "topics": [],
       "category": "其他",
-      "description_zh": "面向 Claude Cowork 知识工作者的开源插件仓库",
+      "description_zh": "用于 Claude Cowork 的开源插件库，旨在提升知识工作者的效率。",
       "script_zh": "Anthropic 官方给打工人开源的 Claude 插件库来了！\n\n它能帮你写报告、搜资料、搞数据分析。\n那些烦琐的知识型工作，现在都能交给 AI 自动化处理。\n\n作为 Anthropic 官方出品的项目，适配度直接拉满！\n最绝的是代码全开源，开箱即用还能按需定制。\n\n只要你是知识型工作者，这个项目绝对能帮你效率翻倍！",
       "tags": [
         "Agent",
@@ -272,7 +272,7 @@
       "period_label": "本周",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "为 AI 编码 CLI 提供长期记忆解决方案，并支持在不同智能体供应商之间进行任务交接。",
+      "description_zh": "为 AI 编程命令行工具提供长期记忆解决方案，并支持不同 AI 代理平台间的任务交接。",
       "script_zh": "写代码用不同的 AI 助手，最烦它们记不住上下文。\n这个项目就是专门给 AI 编程工具装上长期记忆的外挂。\n\n它能让你在切换不同 AI 工具时，无缝同步开发进度。\n不管你换到哪个平台的 AI，它都能秒懂你之前的代码逻辑。\n\n最棒的是，它不仅省下了重复解释的 Token 费，还让 AI 拥有了项目大局观。\n想让你的 AI 助手像老同事一样默契，闭眼冲它就对了！",
       "tags": [
         "Agent",
@@ -295,7 +295,7 @@
       "period_label": "本周",
       "topics": [],
       "category": "开发工具",
-      "description_zh": "将任意代码库（含文档、SQL 模式、配置及 PDF）转化为可查询的知识图谱。为 Claude Code、Cursor、Codex 和 Gemini CLI 提供 /graphify 技能：支持本地确定性 AST 解析，每条边均有解释，无需向量数据库。",
+      "description_zh": "将代码库、文档、SQL 模式、配置及 PDF 转化为可查询的知识图谱。为 Claude Code、Cursor、Codex 和 Gemini CLI 提供 /graphify 技能：支持本地确定性 AST 解析，每条边均可追溯，无需向量数据库。",
       "script_zh": "这个项目能把你整个代码库变成一张随时可查的知识图谱。\n不管是业务代码、SQL 结构，还是文档配置，它都能全盘理清。\n\n直接在 Cursor 或 Claude 里敲个指令，AI 就能顺着链路秒懂调用关系。\n它最狠的地方在于彻底抛弃了模糊的向量检索。\n\n全靠本地语法树硬核解析，代码里的每一处依赖都清清楚楚。\n接手复杂的巨型项目，有它开路就再也不怕迷路了！",
       "tags": [
         "Agent",
@@ -319,7 +319,7 @@
       "period_label": "本周",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "CLI-Anything：让所有软件原生支持 AI Agent —— CLI-Hub：https://clianything.cc/",
+      "description_zh": "CLI-Anything：让所有软件都具备 Agent 原生能力 —— CLI-Hub：https://clianything.cc/",
       "script_zh": "这个项目想让全网所有的软件，都能直接变成 AI 能够操控的工具。\n现在绝大多数软件都只有图形界面，AI 根本没办法像人一样去点鼠标。\n\n它能把原本依赖手动点击的软件，统一包装成命令行接口。\n这样一来，AI Agent 就能像调用 API 一样，直接去控制这些软件了。\n\n最绝的是，你再也不用傻傻等待官方更新 API 或者 AI 插件了。\n配合大模型使用，分分钟就能把手里的传统软件全变成自动化利器！",
       "tags": [
         "Agent",
@@ -342,7 +342,7 @@
       "period_label": "本周",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "大语言模型的高吞吐、内存高效推理与服务引擎",
+      "description_zh": "大语言模型的高吞吐、显存高效推理与服务引擎",
       "script_zh": "这个项目是大模型部署领域的神级加速引擎。\n如果你想把开源大模型跑起来当接口用，直接用它就对了。\n\n平时跑大模型最头疼显存不够用，稍微多来几个请求就直接卡死甚至爆显存。\n它自创了一套类似虚拟内存的管理技术，把显存浪费压缩到了接近零。\n\n同样的显卡配置，用它推理速度能直接飙升好几倍，并发能力瞬间拉满。\n现在各家大厂和开发者搭模型服务，基本都拿它当标配工具。",
       "tags": [
         "大模型",

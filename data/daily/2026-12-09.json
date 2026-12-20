@@ -87,7 +87,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "🌊 原生智能体元框架。支持部署多智能体集群、协同自主工作流并构建对话式 AI 系统。具备自适应记忆、自学习能力、RAG 集成，并原生支持 Claude Code、Codex、Hermes 等多种模型。",
+      "description_zh": "🌊 原始智能体元框架。部署多智能体集群，协同自主工作流，构建对话式 AI 系统。具备自适应记忆、自学习智能、RAG 集成，并原生支持 Claude Code、Codex、Hermes 等多种模型。",
       "script_zh": "最近 GitHub 上有个火得一塌糊涂的项目叫 ruflo。\n简单来说，它就是一个能帮你部署 AI 智能体军团的超级框架。\n\n不管你想做多智能体协同，还是搭对话系统，用它都能搞定。\n它能让不同的 AI 像真人团队一样分工合作，自己去解决复杂任务。\n\n而且它自带自适应记忆和自主学习能力，越用越聪明。\n它还原生支持 Claude Code 等顶尖模型，难怪能斩获近七万星，赶紧去试试吧！",
       "tags": [
         "Agent",
@@ -132,7 +132,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "运维 / 云",
-      "description_zh": "面向 Kubernetes 的开放且可扩展的持续交付解决方案，由 GitOps Toolkit 驱动。",
+      "description_zh": "面向 Kubernetes 的开放式可扩展持续交付解决方案，基于 GitOps Toolkit 构建。",
       "script_zh": "这个项目是 Kubernetes 领域最火的 GitOps 持续交付工具。\n\n它能把你的 Git 仓库变成集群的“遥控器”，只要代码一提交，集群就会自动同步更新，彻底告别手动部署的麻烦。\n\n它最大的亮点是完全基于声明式配置，不仅支持多集群管理，还能自动修复环境漂移。\n\n无论你是想实现自动化的流水线，还是追求更稳健的运维流程，这个项目都是目前工业界的标配。\n\n既然有这么高效的自动化神器，为什么还要辛苦手动敲命令呢？赶紧去 GitHub 把它星标收藏吧。",
       "tags": [
         "运维"
@@ -199,7 +199,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "游戏",
-      "description_zh": "免费开源的分布式 RESTful 搜索引擎",
+      "description_zh": "免费开源、分布式、RESTful 风格的搜索引擎",
       "script_zh": "这个项目简单来说，就是一个超强力的分布式开源搜索引擎！\n\n当你的海量数据多到数据库查不动时，就需要它来救场了。\n无论是百万级日志分析，还是电商的秒级搜索，它都能轻松搞定。\n\n它最厉害的地方在于速度极快，面对几百亿条数据也能做到毫秒级响应！\n而且它支持标准的 RESTful API，用起来就像调普通接口一样简单。\n现在只要做海量数据搜索，它基本上就是避不开的行业标准！",
       "tags": [
         "数据",
@@ -289,7 +289,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "本地运行和微调大模型与扩散模型的 UI 工具，支持 Qwen3.8、Kimi K3、MiniMax-H3、Gemma 4、DeepSeek-V4、FLUX 等多种模型。",
+      "description_zh": "本地运行与微调大模型及扩散模型的 UI 工具，支持 Qwen3.8、Kimi K3、MiniMax-H3、Gemma 4、DeepSeek-V4、FLUX 等多种模型。",
       "script_zh": "这个项目是一个在本地就能直接运行和微调各种主流大模型的图形界面工具。\n\n不管你想玩最新的 Qwen、DeepSeek 还是画图的 FLUX，用它都能一键搞定。\n它把复杂的代码和命令行变成了可视化的操作，让你在自家电脑上就能轻松训练专属的 AI。\n\n最让人惊喜的是它对显存的极致优化，不仅速度飞快，还帮你省下了昂贵的算力成本。\n支持的模型超级全，想在本地折腾大模型选它就对了！",
       "tags": [
         "大模型",

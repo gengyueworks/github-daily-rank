@@ -108,7 +108,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "本地运行和微调大模型与扩散模型的 UI 工具，支持 Qwen3.8、Kimi K3、MiniMax-H3、Gemma 4、DeepSeek-V4、FLUX 等多种模型。",
+      "description_zh": "本地运行与微调大模型及扩散模型的 UI 工具，支持 Qwen3.8、Kimi K3、MiniMax-H3、Gemma 4、DeepSeek-V4、FLUX 等多种模型。",
       "script_zh": "这个项目是一个能让你在本地轻松运行和微调各种大模型的超强工具。\n\n不管是最新的 DeepSeek、千问还是画图的 FLUX，它全都能一键搞定。\n你只需要在本地可视化界面里点点鼠标，就能训练出专属自己的 AI 助手。\n\n它最厉害的地方在于把显存和速度优化到了极致。\n不仅训练速度能比平时提升好几倍，还能帮你省下高达百分之八十的显存。\n想在普通电脑上低成本玩转顶级大模型，闭眼冲它就对了！",
       "tags": [
         "大模型",
@@ -218,7 +218,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "macOS 上最快的语音听写应用，支持本地语音转文字及 AI 模型增强。Wispr Flow 的本地替代方案。⭐ 对我们帮助很大 :) Windows 和 iOS 版本候补名单已开放，Linux 版本即将推出。",
+      "description_zh": "macOS 上最快的本地语音转文字应用，内置 AI 增强模型。Wispr Flow 的本地替代方案。⭐ 对我们帮助很大 :) Windows 和 iOS 版本候补名单已开放，Linux 版本即将推出。",
       "script_zh": "这个项目是目前 macOS 上最快的本地语音输入神器。\n你只要对着电脑说话，它就能瞬间把语音变成精准的文字。\n再也不用担心打字手酸，或者网络不好导致识别卡顿了。\n\n它最牛的地方在于完全在本地运行，隐私安全直接拉满。\n而且它有专门训练的 AI 增强模型，连口癖和语气词都能自动过滤。\n现在它在 GitHub 上已经破万星了，绝对值得你赶紧去试试！",
       "tags": [
         "AI工具",
@@ -265,7 +265,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "CLI-Anything：让所有软件原生支持 AI Agent —— CLI-Hub：https://clianything.cc/",
+      "description_zh": "CLI-Anything：让所有软件都具备 Agent 原生能力 —— CLI-Hub：https://clianything.cc/",
       "script_zh": "这个项目能让 AI 智能体直接操控你电脑上的所有软件。\n\n以前 AI 只能在聊天框里说话，现在用它就能把各种命令行工具直接对接给 AI。\n你只需要用嘴下达指令，它就能自动帮你调动各种软件去干活。\n\n最牛的是你完全不用重写任何代码，就能让老软件秒变 AI 原生应用。\n它在 GitHub 上已经拿下了四万多颗星，绝对是今年最火爆的 AI 落地黑科技。",
       "tags": [
         "Agent",

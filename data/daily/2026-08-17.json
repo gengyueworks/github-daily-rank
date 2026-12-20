@@ -61,7 +61,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "本地运行和微调大模型与扩散模型的 UI 工具，支持 Qwen3.8、Kimi K3、MiniMax-H3、Gemma 4、DeepSeek-V4、FLUX 等多种模型。",
+      "description_zh": "本地运行与微调大模型及扩散模型的 UI 工具，支持 Qwen3.8、Kimi K3、MiniMax-H3、Gemma 4、DeepSeek-V4、FLUX 等多种模型。",
       "script_zh": "这个项目是一个能让你在本地轻松运行和微调各种大模型的超强工具。\n\n不管是最新的 DeepSeek、千问还是画图的 FLUX，它全都能一键搞定。\n你只需要在本地可视化界面里点点鼠标，就能训练出专属自己的 AI 助手。\n\n它最厉害的地方在于把显存和速度优化到了极致。\n不仅训练速度能比平时提升好几倍，还能帮你省下高达百分之八十的显存。\n想在普通电脑上低成本玩转顶级大模型，闭眼冲它就对了！",
       "tags": [
         "大模型",

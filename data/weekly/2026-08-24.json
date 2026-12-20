@@ -86,7 +86,7 @@
       "period_label": "本周",
       "topics": [],
       "category": "其他",
-      "description_zh": "⚡️Logitech Options+ 的原生本地化替代方案，使用 Rust 编写 🦀 — 支持通过 HID++ 协议重映射按键、调节 DPI 和 SmartShift。无需登录账号，无遥测数据。",
+      "description_zh": "⚡️ Logitech Options+ 的原生、本地优先替代方案，使用 Rust 编写 🦀 — 支持通过 HID++ 重新映射按键、DPI 和 SmartShift。无需账号，无遥测。",
       "script_zh": "罗技官方的驱动软件是不是又臃肿又难用？\n\n这个项目就是它的开源平替。\n\n它用Rust语言重写了鼠标控制逻辑。\n\n你可以用它轻松改键、调DPI，还能设置滚轮的模式切换。\n\n最牛的是它完全运行在本地。\n\n不需要你注册账号，也没有任何烦人的后台隐私收集。\n\n内存占用极低，即开即用，简直是纯净党和老设备的救星！",
       "tags": [
         "系统工具"
@@ -128,7 +128,7 @@
       "period_label": "本周",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "面向 AI Agent 的自演进上下文数据库，统一管理 Agent 记忆、知识库 RAG 与技能。",
+      "description_zh": "面向 AI Agent 的自进化上下文数据库，统一管理 Agent 记忆、知识库 RAG 与技能。",
       "script_zh": "这个项目是一个能帮 AI Agent 实现自我进化的上下文数据库。\n\n它把 Agent 的记忆、知识库检索还有技能调用，全部装进了一个盒子里。\n有了它，你的 AI 助手就不会聊着聊着就断片，更不会找不到需要的工具。\n\n最厉害的是它不仅能统一管理，还能像人类一样在交互中自我进化，越用越聪明。\n三万多星的超高人气，绝对是今年开发智能体必须要关注的神器！",
       "tags": [
         "Agent",

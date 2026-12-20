@@ -19,7 +19,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "为所有智能体提供跨会话的持久化上下文。它能捕获智能体在会话中的所有操作，利用 AI 进行压缩，并在后续会话中注入相关背景信息。支持 Claude Code、OpenClaw、Codex、Gemini、Hermes、Copilot、OpenCode 等多种工具。",
+      "description_zh": "为所有 Agent 提供跨会话的持久化上下文。它能捕获 Agent 在会话期间的所有操作，利用 AI 进行压缩，并在未来的会话中注入相关上下文。支持 Claude Code、OpenClaw、Codex、Gemini、Hermes、Copilot、OpenCode 等多种工具。",
       "script_zh": "用 Claude 写代码，是不是每次新开对话它就失忆了？\n这个项目就是给各种 AI 智能体装上长期记忆的超强外挂。\n\n它能悄悄记录你和 AI 聊过的一切，用算法压缩后，在下次聊天时自动喂给它。\n不管是 Claude Code 还是 Gemini，都能瞬间接上上次的进度。\n\n最牛的是它不仅省 Token，还能让不同的 AI 共享同一份记忆。\n赶紧去试试，你的 AI 助手这下真的有灵魂了！",
       "tags": [
         "Agent",
@@ -42,7 +42,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "其他",
-      "description_zh": "开源 Grok 机器人替代方案，内置可供机器人使用的虚拟机",
+      "description_zh": "开源 Grok 机器人替代方案，内置可供机器人使用的虚拟机。",
       "script_zh": "这个项目是一个开源版的 Grok 智能体。\n\n它最厉害的地方，是直接给 AI 配备了一台独立的虚拟电脑。\n不管是跑代码还是装软件，机器人都能在里面自主折腾。\n\n这相当于给模型递了把真锤子，彻底解决它只能动嘴不能动手的问题。\n所有危险操作全在沙箱里搞定，完全不伤你的本地系统。\n\n想低成本搭建属于自己的自主智能体，它绝对是目前最香的开源平替！",
       "tags": [
         "Agent",
@@ -221,7 +221,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "其他",
-      "description_zh": "DeepTutor：终身个性化辅导系统。https://deeptutor.info/ .",
+      "description_zh": "DeepTutor：终身个性化辅导系统。https://deeptutor.info/",
       "script_zh": "这个项目是一个能陪你终身学习的AI私人导师。\n平时遇到搞不懂的技术硬骨头，它不会直接甩给你一堆死板答案。\n而是像真人名师那样，根据你的基础一步步启发你搞懂底层逻辑。\n\n它最绝的地方在于拥有真正的长期记忆。\n不管学多久，它都能精准记住你的认知盲区和习惯，越聊越懂你。\nGitHub上狂揽四万多星的自学神器，真的建议你尽早用起来！",
       "tags": [
         "教育",

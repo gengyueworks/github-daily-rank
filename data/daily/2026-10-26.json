@@ -65,7 +65,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "其他",
-      "description_zh": "VoiceStudio 是 ElevenLabs 的开源本地化替代方案，支持 646 种语言的语音克隆、语音设计、视频配音、听写、转录及有声书制作。",
+      "description_zh": "VoiceStudio 是 ElevenLabs 的开源本地替代方案，支持 646 种语言的语音克隆、语音设计、视频配音、听写、转录及有声书制作。",
       "script_zh": "这个项目是一个完全开源且支持本地运行的 AI 声音工作站，堪称免费版的 ElevenLabs。\n\n无论你是想克隆自己的声音、做多语言视频配音，还是把文字改成有声书，它都能轻松搞定。\n它甚至还支持语音转文字和听写，覆盖了整整 646 种语言！\n\n最棒的是它完全在本地运行，既保护隐私，又帮你省下了昂贵的订阅费用。\n这种全能型的声音神级工具，绝对值得你立刻去点个 Star 收藏起来！",
       "tags": [
         "音视频",
@@ -244,7 +244,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "Claude Code 的通用 SEO 技能包。包含 26 项子技能与 19 个子智能体，涵盖技术 SEO、E-E-A-T、Schema、GEO/AEO、智能体就绪性（Lighthouse 浏览、WebMCP、llms.txt）、外链、本地 SEO、电商、国际化 SEO、Google API 及 PDF/Excel 报告。另含 9 个可选扩展，支持实时 SEO 数据获取。",
+      "description_zh": "Claude Code 的通用 SEO 技能包。包含 26 项子技能与 19 个子智能体，涵盖技术 SEO、E-E-A-T、Schema、GEO/AEO、智能体就绪性（Lighthouse 浏览、WebMCP、llms.txt）、外链、本地 SEO、电商、国际化 SEO、Google API 及 PDF/Excel 报表。另提供 9 个可选扩展，支持实时 SEO 数据获取。",
       "script_zh": "这个项目是给 Claude Code 量身打造的全能 SEO 插件。\n你只要在终端里给它一个指令，它就能帮你全盘诊断网站问题。\n\n从排查代码漏洞、优化内容权重，到直接生成报表，它全能搞定。\n最绝的是它不仅懂传统搜索引擎，连现在最火的 AI 搜索优化都配齐了。\n\n它里面塞了整整十九个专业智能体，相当于免费雇了个专业团队。\n想给产品搞自然流量的朋友，赶紧把它装上试试吧！",
       "tags": [
         "Agent",

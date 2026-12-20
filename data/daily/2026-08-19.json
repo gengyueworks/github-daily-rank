@@ -65,7 +65,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "为 AI 编码 CLI 提供长期记忆解决方案，并支持在不同智能体供应商之间进行任务交接。",
+      "description_zh": "为 AI 编程命令行工具提供长期记忆解决方案，并支持不同 AI 代理平台间的任务交接。",
       "script_zh": "写代码用不同的 AI 助手，最烦它们记不住上下文。\n这个项目就是专门给 AI 编程工具装上长期记忆的外挂。\n\n它能让你在切换不同 AI 工具时，无缝同步开发进度。\n不管你换到哪个平台的 AI，它都能秒懂你之前的代码逻辑。\n\n最棒的是，它不仅省下了重复解释的 Token 费，还让 AI 拥有了项目大局观。\n想让你的 AI 助手像老同事一样默契，闭眼冲它就对了！",
       "tags": [
         "Agent",
@@ -88,7 +88,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "面向 AI Agent 的自演进上下文数据库，统一管理 Agent 记忆、知识库 RAG 与技能。",
+      "description_zh": "面向 AI Agent 的自进化上下文数据库，统一管理 Agent 记忆、知识库 RAG 与技能。",
       "script_zh": "这个项目是一个能帮 AI Agent 实现自我进化的上下文数据库。\n\n它把 Agent 的记忆、知识库检索还有技能调用，全部装进了一个盒子里。\n有了它，你的 AI 助手就不会聊着聊着就断片，更不会找不到需要的工具。\n\n最厉害的是它不仅能统一管理，还能像人类一样在交互中自我进化，越用越聪明。\n三万多星的超高人气，绝对是今年开发智能体必须要关注的神器！",
       "tags": [
         "Agent",
@@ -112,7 +112,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "面向 AI 智能体的 817 项结构化网络安全技能。映射至 MITRE ATT&CK、NIST CSF 2.0、MITRE ATLAS、D3FEND、NIST AI RMF 及 MITRE F3 六大框架，符合 agentskills.io 标准。兼容 Claude Code、GitHub Copilot、Cursor、Gemini CLI 等 20 余个平台，涵盖 29 个安全领域。采用 Apache 2.0 协议。",
+      "description_zh": "面向 AI 智能体的 817 项结构化网络安全技能。映射至 MITRE ATT&CK、NIST CSF 2.0、MITRE ATLAS、D3FEND、NIST AI RMF 及 MITRE F3 六大框架，符合 agentskills.io 标准。兼容 Claude Code、GitHub Copilot、Cursor 等 20 余个平台，涵盖 29 个安全领域。采用 Apache 2.0 协议。",
       "script_zh": "这个项目是一个专门给 AI 准备的网络安全技能库。\n\n它把八百多个专业的安全技能打包整理好，能直接喂给你的 AI 助手。\n\n像 Cursor、Copilot 还有 Claude 导入它后，就能立马变身安全专家。\n\n最厉害的是，它完美对接了 MITRE 和 NIST 等六大权威安全框架。\n\n不仅好用而且完全开源，直接帮你省掉了手动训练 AI 的大把时间！",
       "tags": [
         "Agent",
@@ -243,7 +243,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：包含全书正文、PDF 编译版及配套代码。",
+      "description_zh": "《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：包含全书正文、PDF 编译版及各章配套代码。",
       "script_zh": "这个项目是目前在 GitHub 上超火的 AI Agent 开源神书。\n\n它直接把整本书的 PDF 还有配套的实战代码全都免费公开了。\n你跟着它不仅能搞懂智能体是怎么思考的，还能手把手写出能干活的 AI 助手。\n\n最牛的是它完全不讲虚的，全是互联网大厂级别的工程落地实践。\n将近四万星的超高人气摆在这里，想搞懂 AI Agent 闭眼冲它就对了！",
       "tags": [
         "Agent",
