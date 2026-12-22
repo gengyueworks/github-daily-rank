@@ -469,5 +469,10 @@
   "Ray-lea/Argus": "基于 Rust 和 GPUI 构建的现代 Windows 任务管理器。",
   "1jehuang/jcode": "基于 Rust 构建的高性能编程智能体框架，专为复杂的多智能体开发工作流设计。",
   "openhackai/OpenHack": "首选开源渗透测试框架",
-  "ZigZagBoi1/V14.00-v14.23-Research": "PS5 14.00-14.23 内核读写越狱研究开源项目。内核读写功能已实现，欢迎克隆并构建你自己的版本。"
+  "ZigZagBoi1/V14.00-v14.23-Research": "PS5 14.00-14.23 内核读写越狱研究开源项目。内核读写功能已实现，欢迎克隆并构建你自己的版本。",
+  "NVIDIA/garak": "大语言模型漏洞扫描器",
+  "scenario-labs/skills": "让任何 AI Agent 都能生成生产级图像、视频、音频和 3D 内容：通过 Scenario MCP 实现模型自动匹配、成本预估及角色与品牌一致性控制，并由专家团队提供 Blender、Maya、ZBrush、Unreal 和 Unity 的深度支持。",
+  "HuskerMinion/techo5": "Echo Show 5（第一、二代）开源固件：将 Android 替换为 Alpine Linux，移除 Alexa。支持本地 Home Assistant 语音助手、触控屏交互、设备端唤醒词、SSH 以及 A/B 系统在线升级。",
+  "deepseek-ai/3FS": "专为 AI 训练与推理负载挑战而设计的高性能分布式文件系统。",
+  "MengTo/Skills": "面向设计师与开发者的 AI 智能体技能库，涵盖 Codex、Claude、Cursor 等工具。DesignCode 致力于教授如何利用 AI 构建应用与游戏。"
 }

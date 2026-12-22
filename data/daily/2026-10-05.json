@@ -357,7 +357,7 @@
       "period_label": "今日",
       "topics": [],
       "category": "AI / 大模型",
-      "description_zh": "支持 Metal、CUDA 和 ROCm 的 DeepSeek 4 Flash 及 PRO 本地推理引擎",
+      "description_zh": "面向 Metal、CUDA 与 ROCm 的 DeepSeek 4 Flash / PRO 本地推理引擎。",
       "script_zh": "这个项目是 Redis 作者打造的 DeepSeek 本地极速推理引擎。\n它能让你在自己电脑上，直接流畅运行最新的大模型。\n\n不管是苹果 Metal、英伟达 CUDA 还是 AMD 显卡，它全都能兼容。\n彻底摆脱了复杂的依赖环境，轻松解决本地部署难题。\n\n它最大的亮点就是代码极其精简，把硬件性能拉到了顶峰。\n相比重型框架，它启动更快、显存占用也更低。",
       "tags": [
         "大模型",
