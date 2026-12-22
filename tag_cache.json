@@ -2394,5 +2394,21 @@
   "ZigZagBoi1/V14.00-v14.23-Research": [
     "安全",
     "系统工具"
+  ],
+  "NVIDIA/garak": [
+    "大模型",
+    "安全"
+  ],
+  "HuskerMinion/techo5": [
+    "系统工具"
+  ],
+  "deepseek-ai/3FS": [
+    "系统工具",
+    "数据"
+  ],
+  "MengTo/Skills": [
+    "Agent",
+    "AI工具",
+    "教育"
   ]
 }
