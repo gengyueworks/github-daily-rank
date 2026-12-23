@@ -474,5 +474,12 @@
   "scenario-labs/skills": "让任何 AI Agent 都能生成生产级图像、视频、音频和 3D 内容：通过 Scenario MCP 实现模型自动匹配、成本预估及角色与品牌一致性控制，并由专家团队提供 Blender、Maya、ZBrush、Unreal 和 Unity 的深度支持。",
   "HuskerMinion/techo5": "Echo Show 5（第一、二代）开源固件：将 Android 替换为 Alpine Linux，移除 Alexa。支持本地 Home Assistant 语音助手、触控屏交互、设备端唤醒词、SSH 以及 A/B 系统在线升级。",
   "deepseek-ai/3FS": "专为 AI 训练与推理负载挑战而设计的高性能分布式文件系统。",
-  "MengTo/Skills": "面向设计师与开发者的 AI 智能体技能库，涵盖 Codex、Claude、Cursor 等工具。DesignCode 致力于教授如何利用 AI 构建应用与游戏。"
+  "MengTo/Skills": "面向设计师与开发者的 AI 智能体技能库，涵盖 Codex、Claude、Cursor 等工具。DesignCode 致力于教授如何利用 AI 构建应用与游戏。",
+  "NVIDIA/NOCA": "NVIDIA Open Computer Agent (NOCA)：一款用于在隔离目标机器上执行桌面、浏览器及终端工作流的计算机使用智能体与命令行工具。",
+  "kalil0321/reverse-api-engineer": "将任意网站逆向工程为类型化的 API 客户端。支持 Claude Code、Codex、Cursor 和 OpenCode。",
+  "twbs/bootstrap": "全球最受欢迎的 HTML、CSS 和 JavaScript 框架，用于开发响应式、移动优先的 Web 项目。",
+  "nextlevelbuilder/ui-ux-pro-max-skill": "一个为多平台专业 UI/UX 设计提供智能支持的 AI 技能。",
+  "Jakubantalik/transitions.dev": "UI 动效代理，包含 43+ 种精心设计的转场效果，助力你的工作流。",
+  "vitejs/vite": "下一代前端开发与构建工具。极速！",
+  "hacksider/Deep-Live-Cam": "单图实时人脸替换与一键视频换脸工具"
 }
