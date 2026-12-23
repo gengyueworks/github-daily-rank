@@ -2410,5 +2410,34 @@
     "Agent",
     "AI工具",
     "教育"
+  ],
+  "NVIDIA/NOCA": [
+    "Agent",
+    "开发工具"
+  ],
+  "kalil0321/reverse-api-engineer": [
+    "开发工具",
+    "AI工具"
+  ],
+  "twbs/bootstrap": [
+    "前端"
+  ],
+  "nextlevelbuilder/ui-ux-pro-max-skill": [
+    "Agent",
+    "AI工具",
+    "设计"
+  ],
+  "Jakubantalik/transitions.dev": [
+    "前端",
+    "设计",
+    "Agent"
+  ],
+  "vitejs/vite": [
+    "前端",
+    "开发工具"
+  ],
+  "hacksider/Deep-Live-Cam": [
+    "视频",
+    "AI工具"
   ]
 }
