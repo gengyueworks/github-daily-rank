@@ -1,0 +1,386 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GitHub 日榜｜2026-12-22</title><style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Sans+SC:wght@300;400;500;700&family=JetBrains+Mono:wght@400;500&display=swap');
+:root {
+    --klein: #002FA7;
+    --klein-bright: #0044FF;
+    --white: #FFFFFF;
+    --bg-light: #F8F9FB;
+    --text-dark: #1A1A1A;
+    --text-mid: #6B6B6B;
+    --text-light: #9CA3AF;
+    --border: #E5E7EB;
+    --accent: #C41E3A;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: 'Noto Sans SC', 'Inter', -apple-system, sans-serif;
+    background: var(--white); color: var(--text-dark);
+    line-height: 1.75; -webkit-font-smoothing: antialiased;
+}
+.container { max-width: 720px; margin: 0 auto; padding: 56px 28px 80px; }
+.doc-title { font-size: 38px; font-weight: 700; color: var(--text-dark); letter-spacing: -0.5px; margin-bottom: 8px; text-wrap: balance; }
+.doc-title span { color: var(--klein); }
+.doc-date { font-family: 'Inter', sans-serif; font-size: 15px; color: var(--text-light); }
+.divider { height: 1px; background: var(--border); margin: 36px 0; }
+.section-header { font-size: 24px; font-weight: 600; color: var(--klein); margin-bottom: 24px; padding-bottom: 8px; border-bottom: 2px solid var(--klein); display: inline-block; text-wrap: balance; }
+.section-header .en { font-family: 'Inter'; font-size: 13px; color: var(--text-light); font-weight: 400; margin-left: 10px; }
+.section-block { margin-bottom: 48px; }
+.news-item { margin-bottom: 52px; }
+.news-item:last-child { margin-bottom: 0; }
+.news-title { font-size: 21px; font-weight: 600; color: var(--text-dark); line-height: 1.5; margin-bottom: 14px; text-wrap: balance; }
+.news-body { font-size: 16px; color: var(--text-dark); line-height: 1.9; margin-bottom: 16px; }
+.news-label { font-size: 14px; color: var(--text-mid); line-height: 1.7; margin-bottom: 14px; }
+.highlight { color: var(--klein); font-weight: 600; }
+.accent { color: var(--accent); font-weight: 600; }
+.turn { color: var(--klein); font-weight: 700; }
+.intro-text { font-size: 16px; color: var(--text-dark); line-height: 1.9; margin-bottom: 14px; }
+.source-line { font-size: 13px; color: var(--text-light); margin-top: 8px; }
+.source-line a { color: var(--klein); text-decoration: none; }
+.footer-block { font-size: 14px; color: var(--text-mid); line-height: 1.7; margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--border); }
+.card-tag { font-size: 12px; color: var(--text-mid); opacity: 0.55; margin-top: 8px; line-height: 1.6; }
+
+/* ---- 全站标签筛选（daily/weekly/index/tags 共用，classics 页有自己的 scoped 版本） ---- */
+.tagbar-label { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--text-light); margin: 20px 0 10px; }
+.tagbar-label a { color: var(--klein); text-decoration: none; }
+.tagbar-label a:hover { text-decoration: underline; }
+.tagbar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 26px; }
+.tagchip { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--text-dark); background: var(--white); border: 1px solid var(--border); border-radius: 999px; padding: 4px 13px; cursor: pointer; text-decoration: none; display: inline-block; }
+.tagchip:hover { color: var(--klein); border-color: var(--klein); }
+.tagchip.active { background: var(--klein); color: #fff; border-color: var(--klein); }
+.tagchip .cnt { color: var(--text-light); margin-left: 3px; }
+.tagchip.active .cnt { color: rgba(255,255,255,0.75); }
+.mini-tag { font-family: 'JetBrains Mono', monospace; font-size: 10.5px; color: var(--klein); background: var(--white); border: 1px solid var(--border); border-radius: 999px; padding: 1px 9px; cursor: pointer; margin-right: 3px; }
+.mini-tag:hover { background: var(--klein); color: #fff; border-color: var(--klein); }
+
+.site-nav-lite { display: flex; align-items: center; justify-content: space-between; margin-bottom: 28px; padding-bottom: 16px; border-bottom: 1px solid var(--border); }
+.nav-back { font-size: 14px; color: var(--klein); text-decoration: none; font-weight: 500; }
+.nav-back:hover { text-decoration: underline; }
+.nav-date { font-size: 13px; color: var(--text-light); font-family: 'JetBrains Mono', monospace; }
+
+/* ---- GitHub 榜专属（仍沿用 ainews 用词体系） ---- */
+.rank { font-family: 'JetBrains Mono', monospace; color: var(--klein); font-weight: 700; margin-right: 8px; }
+.repo-link { color: var(--text-dark); text-decoration: none; }
+.repo-link:hover { color: var(--klein); }
+.zh { color: var(--text-mid); }
+.tr { font-size: 11px; color: #fff; background: var(--klein); border-radius: 4px; padding: 2px 6px; margin-right: 6px; font-family: 'Inter'; vertical-align: middle; }
+.repo-meta { font-size: 14px; color: var(--text-mid); margin-top: 12px; line-height: 1.8; }
+.repo-meta .lang-dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin: 0 4px 0 2px; }
+.repo-meta .cat { color: var(--klein); font-weight: 600; }
+.riser-note { font-size: 13px; color: var(--text-light); margin-top: 8px; }
+.script-block { font-size: 15.5px; color: var(--ink-soft, var(--text-mid)); line-height: 1.8; margin: 0 0 14px; }
+.script-tag { font-size: 11px; color: #fff; background: var(--klein); border-radius: 4px; padding: 1px 7px; margin-right: 8px; font-family: 'Inter'; vertical-align: middle; white-space: nowrap; }
+.archive { columns: 2; column-gap: 24px; }
+.archive a { display: block; color: var(--klein); text-decoration: none; padding: 3px 0; font-size: 15px; }
+.archive a:hover { text-decoration: underline; }
+
+/* classics 高分精选页专属：阅读型页面加宽容器，提升行宽舒适度 */
+body.classics .container { max-width: 860px; }
+
+/* ---- classics 高分精选页：严格对齐 ainews 排版体系 ----
+   红蓝配比：蓝为主（标题/■ 标签/强调/链接/footer 3px 蓝顶线），
+   红仅限数字点缀（.num，JetBrains Mono 红色数字），蓝:红 ≈ 10:1。
+   全部限定 body.classics，不影响 daily/weekly。 */
+body.classics {
+  --paper: #FFFFFF; --ink: #0E0E10; --ink-soft: #3A3A3E;
+  --gray: #6B6B70; --gray-light: #9CA3AF; --line: #E8E8EC;
+}
+body.classics .masthead { margin-bottom: 36px; }
+body.classics .mast-eyebrow { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: var(--klein); font-weight: 600; margin-bottom: 14px; }
+body.classics .mast-title { font-size: 44px; font-weight: 900; letter-spacing: -1.5px; line-height: 1.05; color: var(--klein); margin-bottom: 16px; text-wrap: balance; }
+body.classics .mast-rule { height: 3px; background: var(--klein); width: 100%; margin: 0 0 10px; }
+body.classics .mast-meta { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--gray); display: flex; gap: 14px; flex-wrap: wrap; }
+body.classics .mast-meta .issue { color: var(--klein); font-weight: 600; }
+body.classics .mast-lede { font-size: 16px; line-height: 1.7; color: var(--ink-soft); margin-top: 22px; padding-left: 16px; border-left: 3px solid var(--klein); }
+body.classics .sec-eyebrow { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--gray-light); margin-bottom: 6px; }
+body.classics .sec-title { font-size: 15px; font-weight: 700; color: var(--klein); letter-spacing: 1px; margin-bottom: 24px; display: inline-block; }
+body.classics .sec-title::before { content: "AE"; color: var(--klein); margin-right: 8px; font-size: 13px; }
+body.classics .item { margin-bottom: 52px; }
+body.classics .item:last-child { margin-bottom: 0; }
+body.classics .dateline { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--gray); letter-spacing: 0.5px; margin-bottom: 10px; }
+body.classics .dateline .src { color: var(--klein); font-weight: 600; }
+body.classics .item-title { font-size: 21px; font-weight: 700; line-height: 1.4; margin-bottom: 12px; text-wrap: balance; }
+body.classics .item-title a { color: var(--klein); text-decoration: none; }
+body.classics .item-title a:hover { text-decoration: underline; }
+body.classics .body { font-size: 15.5px; color: var(--ink-soft); line-height: 1.8; }
+body.classics .body p { margin-bottom: 14px; }
+body.classics .body p:last-child { margin-bottom: 0; }
+body.classics .body .num { font-family: 'JetBrains Mono', monospace; color: var(--accent); font-weight: 600; }
+body.classics .body .tag { display: inline-block; font-size: 11px; font-family: 'JetBrains Mono', monospace; color: var(--gray); background: var(--line); padding: 1px 8px; border-radius: 3px; margin-right: 4px; }
+body.classics .src-line { font-size: 13px; color: var(--gray); margin-top: 10px; font-family: 'JetBrains Mono', monospace; line-height: 1.7; }
+body.classics .src-line a { color: var(--klein); text-decoration: none; }
+body.classics .src-line a:hover { text-decoration: underline; }
+body.classics .src-line .cat { color: var(--klein); font-weight: 600; }
+body.classics .link-area { margin-top: 12px; background: var(--paper); border: 1px solid var(--line); border-radius: 6px; padding: 8px 12px; display: flex; flex-direction: column; gap: 6px; }
+body.classics .link-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+body.classics .link-url { font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--klein); text-decoration: none; overflow-wrap: anywhere; }
+body.classics .link-url:hover { text-decoration: underline; }
+body.classics .copy-btn { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--gray); background: var(--paper); border: 1px solid var(--line); border-radius: 4px; padding: 2px 8px; cursor: pointer; flex-shrink: 0; }
+body.classics .copy-btn:hover { color: var(--klein); border-color: var(--klein); }
+body.classics .copy-btn.copied { color: #fff; background: var(--klein); border-color: var(--klein); }
+body.classics .footer { margin-top: 48px; padding-top: 20px; border-top: 3px solid var(--klein); font-family: 'JetBrains Mono', monospace; font-size: 11.5px; color: var(--gray); line-height: 1.8; }
+body.classics .footer .big { color: var(--ink); font-weight: 600; }
+body.classics .footer a { color: var(--klein); text-decoration: none; }
+body.classics .footer a:hover { text-decoration: underline; }
+/* ---- 标签筛选 tagbar（2026-11-02 新增，全站标签色仅 klein 蓝） ---- */
+body.classics .tagbar-label { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--gray-light); margin: 28px 0 10px; }
+body.classics .tagbar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 6px; }
+body.classics .tagchip { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--ink-soft); background: var(--paper); border: 1px solid var(--line); border-radius: 999px; padding: 4px 13px; cursor: pointer; }
+body.classics .tagchip:hover { color: var(--klein); border-color: var(--klein); }
+body.classics .tagchip.active { background: var(--klein); color: #fff; border-color: var(--klein); }
+body.classics .tagchip .cnt { color: var(--gray-light); margin-left: 3px; }
+body.classics .tagchip.active .cnt { color: rgba(255,255,255,0.75); }
+body.classics .mini-tag { font-family: 'JetBrains Mono', monospace; font-size: 10.5px; color: var(--klein); background: var(--paper); border: 1px solid var(--line); border-radius: 999px; padding: 1px 9px; cursor: pointer; margin-right: 3px; }
+body.classics .mini-tag:hover { background: var(--klein); color: #fff; border-color: var(--klein); }
+</style></head>
+<body><div class="container">
+<nav class="site-nav-lite"><a href="../index.html" class="nav-back">← 首页 / Index</a><span class="nav-date">2026年12月22日</span></nav>
+<h1 class="doc-title">GitHub 日榜｜<span>2026-12-22</span></h1>
+<p class="doc-date">2026年12月22日 · 星期二 · Daily GitHub Trending</p>
+<div class="divider"></div>
+<div class="section-block">
+  <h2 class="section-header">今日榜单 <span class="en">Today's Board</span></h2>
+  <p class="intro-text">今日 <span class="accent">15</span> 个仓库登上 GitHub Trending，最热分类 <span class="highlight">AI / 大模型</span>，单日最高 <span class="accent">+1926★</span>（<span class="highlight">Leonxlnx/cinetic</span>）。</p><p class="intro-text">Today <span class="accent">15</span> repos trended on GitHub. Hottest category <span class="highlight">AI / LLM</span>; top daily gain <span class="accent">+1926★</span> by <span class="highlight">Leonxlnx/cinetic</span>.</p>
+  <div class="tagbar-label">按标签筛选 · Filter by tag · <a href="../tags/index.html">全站标签总览 →</a></div><div class="tagbar"><button class="tagchip active" data-tag="">全部 <span class="cnt">15</span></button><button class="tagchip" data-tag="Agent">Agent <span class="cnt">7</span></button><button class="tagchip" data-tag="AI工具">AI工具 <span class="cnt">7</span></button><button class="tagchip" data-tag="开发工具">开发工具 <span class="cnt">4</span></button><button class="tagchip" data-tag="大模型">大模型 <span class="cnt">3</span></button><button class="tagchip" data-tag="视频">视频 <span class="cnt">2</span></button><button class="tagchip" data-tag="安全">安全 <span class="cnt">2</span></button><button class="tagchip" data-tag="音视频">音视频 <span class="cnt">2</span></button><button class="tagchip" data-tag="系统工具">系统工具 <span class="cnt">2</span></button><button class="tagchip" data-tag="数据">数据 <span class="cnt">2</span></button><button class="tagchip" data-tag="设计">设计 <span class="cnt">1</span></button><button class="tagchip" data-tag="笔记">笔记 <span class="cnt">1</span></button><button class="tagchip" data-tag="图片">图片 <span class="cnt">1</span></button><button class="tagchip" data-tag="信息源">信息源 <span class="cnt">1</span></button><button class="tagchip" data-tag="教育">教育 <span class="cnt">1</span></button></div>
+  
+    <div class="news-item" data-tags="Agent,视频,设计">
+        <h3 class="news-title"><span class="rank">#1</span><a class="repo-link" href="https://github.com/Leonxlnx/cinetic" target="_blank">Leonxlnx/cinetic</a></h3>
+        <p class="news-body">Cinematic launch films and motion design from code, directed by your coding agent.</p>
+        <p class="news-body zh"><span class="tr">译</span>由你的编程智能体驱动，通过代码实现电影级启动动画与动态设计。</p>
+        <p class="script-block"><span class="script-tag">一分钟讲解 1-min</span>这个项目能让你通过代码，直接生成电影级的动画短片。</p>
+<p class="script-block">它其实是一个强大的运动设计引擎，只要交给你的 AI 编程助手，就能自动编排复杂的视觉特效。</p>
+<p class="script-block">以前做这种酷炫的开场动画，得用复杂的专业建模软件。</p>
+<p class="script-block">现在有了它，你只需要描述需求，代码就能帮你搞定所有运镜和光影。</p>
+<p class="script-block">它的亮点就在于让枯燥的代码变成了艺术品，省去了繁琐的渲染流程。</p>
+<p class="script-block">想让你的项目演示瞬间高级起来吗？去 GitHub 搜一下这个项目试试看！</p>
+        <p class="repo-meta">★ 8,851 <span class="accent">(+1926 今日 today)</span> · ⑂ 574 forks · <span class="lang-dot" style="background:#3178c6"></span>TypeScript · <span class="cat">AI / 大模型 · AI / LLM</span> · <button class="mini-tag" data-tag="Agent">Agent</button> <button class="mini-tag" data-tag="视频">视频</button> <button class="mini-tag" data-tag="设计">设计</button></p>
+        
+        <p class="card-tag">topics 标签 · category 分类：AI / 大模型 · AI / LLM</p>
+    </div>
+
+    <div class="news-item" data-tags="AI工具">
+        <h3 class="news-title"><span class="rank">#2</span><a class="repo-link" href="https://github.com/google/GNM" target="_blank">google/GNM</a></h3>
+        <p class="news-body">An open ecosystem of parametric human models and perception stacks, starting with GNM Head.</p>
+        <p class="news-body zh"><span class="tr">译</span>一个参数化人体模型与感知算法的开源生态系统，首发项目为 GNM Head。</p>
+        <p class="script-block"><span class="script-tag">一分钟讲解 1-min</span>这个项目是 Google 推出的开源人体模型生态系统，首发作品叫 GNM Head。</p>
+<p class="script-block">它专门用来构建高精度的参数化人体模型，顺便把感知技术栈也给搭好了。</p>
+<p class="script-block">以前做数字人建模又慢又贵，现在用它，直接就能生成逼真的头部模型，省去大量繁琐的建模工序。</p>
+<p class="script-block">它最厉害的地方在于完全开源，而且架构极其灵活。</p>
+<p class="script-block">无论是做虚拟现实还是搞计算机视觉研究，它都是目前最顶级的方案之一。</p>
+<p class="script-block">如果你在做数字人相关开发，这个项目绝对值得你现在就去 Star 关注一下。</p>
+        <p class="repo-meta">★ 6,660 <span class="accent">(+1839 今日 today)</span> · ⑂ 589 forks · <span class="lang-dot" style="background:#3572A5"></span>Python · <span class="cat">其他 · Misc</span> · <button class="mini-tag" data-tag="AI工具">AI工具</button></p>
+        
+        <p class="card-tag">topics 标签 · category 分类：其他 · Misc</p>
+    </div>
+
+    <div class="news-item" data-tags="安全,开发工具">
+        <h3 class="news-title"><span class="rank">#3</span><a class="repo-link" href="https://github.com/openhackai/OpenHack" target="_blank">openhackai/OpenHack</a></h3>
+        <p class="news-body">The #1 Open Source Pentest Harness</p>
+        <p class="news-body zh"><span class="tr">译</span>首选开源渗透测试框架</p>
+        <p class="script-block"><span class="script-tag">一分钟讲解 1-min</span>OpenHack 是一个专为 AI 模型打造的开源渗透测试平台。</p>
+<p class="script-block">它能模拟各种针对大模型的攻击手段，帮你快速找出 AI 应用里的安全漏洞。</p>
+<p class="script-block">不管是提示词注入还是数据泄露，它都能一键自动化测试，省去了手动排查的麻烦。</p>
+<p class="script-block">最厉害的是它把复杂的攻击逻辑都封装好了，哪怕你是新手也能轻松上手。</p>
+<p class="script-block">如果你也在做 AI 开发，赶紧把这个项目存下来，别等系统被黑了才后悔！</p>
+        <p class="repo-meta">★ 4,091 <span class="accent">(+1134 今日 today)</span> · ⑂ 668 forks · <span class="lang-dot" style="background:#3178c6"></span>TypeScript · <span class="cat">安全 · Security</span> · <button class="mini-tag" data-tag="安全">安全</button> <button class="mini-tag" data-tag="开发工具">开发工具</button></p>
+        
+        <p class="card-tag">topics 标签 · category 分类：安全 · Security</p>
+    </div>
+
+    <div class="news-item" data-tags="音视频,AI工具,视频">
+        <h3 class="news-title"><span class="rank">#4</span><a class="repo-link" href="https://github.com/debpalash/VoiceStudio" target="_blank">debpalash/VoiceStudio</a></h3>
+        <p class="news-body">VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages.</p>
+        <p class="news-body zh"><span class="tr">译</span>VoiceStudio 是 ElevenLabs 的开源本地替代方案，支持 646 种语言的语音克隆、语音设计、视频配音、听写、转录及有声书制作。</p>
+        <p class="script-block"><span class="script-tag">一分钟讲解 1-min</span>这个项目是一个完全开源且支持本地运行的 AI 声音工作站，堪称免费版的 ElevenLabs。</p>
+<p class="script-block">无论你是想克隆自己的声音、做多语言视频配音，还是把文字改成有声书，它都能轻松搞定。<br>它甚至还支持语音转文字和听写，覆盖了整整 646 种语言！</p>
+<p class="script-block">最棒的是它完全在本地运行，既保护隐私，又帮你省下了昂贵的订阅费用。<br>这种全能型的声音神级工具，绝对值得你立刻去点个 Star 收藏起来！</p>
+        <p class="repo-meta">★ 133,163 <span class="accent">(+1640 今日 today)</span> · ⑂ 14,969 forks · <span class="lang-dot" style="background:#3572A5"></span>Python · <span class="cat">其他 · Misc</span> · <button class="mini-tag" data-tag="音视频">音视频</button> <button class="mini-tag" data-tag="AI工具">AI工具</button> <button class="mini-tag" data-tag="视频">视频</button></p>
+        
+        <p class="card-tag">topics 标签 · category 分类：其他 · Misc</p>
+    </div>
+
+    <div class="news-item" data-tags="AI工具,笔记">
+        <h3 class="news-title"><span class="rank">#5</span><a class="repo-link" href="https://github.com/fastrepl/anarlog" target="_blank">fastrepl/anarlog</a></h3>
+        <p class="news-body">Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.</p>
+        <p class="news-body zh"><span class="tr">译</span>开源、本地优先的 AI 会议笔记应用。无需机器人，基于本地 SQLite，支持自带 API Key，是 Granola 的 Rust/GPUI 原生替代方案。</p>
+        <p class="script-block"><span class="script-tag">一分钟讲解 1-min</span>这个项目是一个主打隐私的本地 AI 记事本，专为会议场景打造。</p>
+<p class="script-block">它完全不需要机器人加入会议，所有数据都存在你本地的 SQLite 数据库里。</p>
+<p class="script-block">你只需要把自己的 API Key 填进去，它就能在后台默默记录并整理你的会议内容。</p>
+<p class="script-block">比起那些把数据传到云端的工具，它最大的亮点就是极致的隐私保护。</p>
+<p class="script-block">它用 Rust 和 GPUI 框架写出来的，运行起来速度极快，体验极其丝滑。</p>
+<p class="script-block">如果你受够了会议工具的隐私焦虑，这个开源方案绝对值得你现在就去试一试。</p>
+        <p class="repo-meta">★ 12,543 <span class="accent">(+793 今日 today)</span> · ⑂ 969 forks · <span class="lang-dot" style="background:#dea584"></span>Rust · <span class="cat">AI / 大模型 · AI / LLM</span> · <button class="mini-tag" data-tag="AI工具">AI工具</button> <button class="mini-tag" data-tag="笔记">笔记</button></p>
+        
+        <p class="card-tag">topics 标签 · category 分类：AI / 大模型 · AI / LLM</p>
+    </div>
+
+    <div class="news-item" data-tags="Agent">
+        <h3 class="news-title"><span class="rank">#6</span><a class="repo-link" href="https://github.com/HKUDS/Vibe-Trading" target="_blank">HKUDS/Vibe-Trading</a></h3>
+        <p class="news-body">&quot;Vibe-Trading: Your Personal Trading Agent&quot;</p>
+        <p class="news-body zh"><span class="tr">译</span>Vibe-Trading：你的个人交易智能体</p>
+        <p class="script-block"><span class="script-tag">一分钟讲解 1-min</span>这个项目是一个基于大模型的自动化交易智能体。</p>
+<p class="script-block">它能帮你实时监控市场动向，甚至根据你的个人偏好自动执行交易策略。</p>
+<p class="script-block">以前炒股总怕错过行情或者操作不冷静，现在它就像你的私人分析师，帮你处理那些复杂的盯盘和决策。</p>
+<p class="script-block">它最大的亮点是把原本枯燥的量化分析变得像聊天一样简单。</p>
+<p class="script-block">只要你输入简单的指令，它就能结合行情自动生成并执行方案。</p>
+<p class="script-block">对于想尝试算法交易又不想写几千行代码的人来说，它绝对是目前最值得关注的开源神器。</p>
+        <p class="repo-meta">★ 41,705 <span class="accent">(+311 今日 today)</span> · ⑂ 6,699 forks · <span class="lang-dot" style="background:#3572A5"></span>Python · <span class="cat">AI / 大模型 · AI / LLM</span> · <button class="mini-tag" data-tag="Agent">Agent</button></p>
+        
+        <p class="card-tag">topics 标签 · category 分类：AI / 大模型 · AI / LLM</p>
+    </div>
+
+    <div class="news-item" data-tags="大模型,安全">
+        <h3 class="news-title"><span class="rank">#7</span><a class="repo-link" href="https://github.com/NVIDIA/garak" target="_blank">NVIDIA/garak</a></h3>
+        <p class="news-body">the LLM vulnerability scanner</p>
+        <p class="news-body zh"><span class="tr">译</span>大语言模型漏洞扫描器</p>
+        <p class="script-block"><span class="script-tag">一分钟讲解 1-min</span>这个项目是专门给大模型做体检的漏洞扫描器。</p>
+<p class="script-block">它能像黑客一样全方位攻击你的 AI，帮你揪出隐藏的提示词注入、敏感信息泄露或者偏见输出。</p>
+<p class="script-block">只要简单运行几行代码，它就会自动向模型发送各种恶意测试用例，实时反馈哪里有安全隐患。</p>
+<p class="script-block">最厉害的是它覆盖了目前主流的 AI 安全框架，不管是闭源还是开源模型都能测。</p>
+<p class="script-block">在这个 AI 乱跑的时代，想让你的大模型用得放心，这个工具绝对是必备的防线。</p>
+        <p class="repo-meta">★ 11,894 <span class="accent">(+678 今日 today)</span> · ⑂ 1,823 forks · <span class="lang-dot" style="background:#3572A5"></span>Python · <span class="cat">AI / 大模型 · AI / LLM</span> · <button class="mini-tag" data-tag="大模型">大模型</button> <button class="mini-tag" data-tag="安全">安全</button></p>
+        
+        <p class="card-tag">topics 标签 · category 分类：AI / 大模型 · AI / LLM</p>
+    </div>
+
+    <div class="news-item" data-tags="Agent,AI工具,音视频,图片">
+        <h3 class="news-title"><span class="rank">#8</span><a class="repo-link" href="https://github.com/scenario-labs/skills" target="_blank">scenario-labs/skills</a></h3>
+        <p class="news-body">Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.</p>
+        <p class="news-body zh"><span class="tr">译</span>让任何 AI Agent 都能生成生产级图像、视频、音频和 3D 内容：通过 Scenario MCP 实现模型自动匹配、成本预估及角色与品牌一致性控制，并由专家团队提供 Blender、Maya、ZBrush、Unreal 和 Unity 的深度支持。</p>
+        <p class="script-block"><span class="script-tag">一分钟讲解 1-min</span>这个项目能让你的 AI Agent 一秒变成全能的数字美术团队。<br>无论是 3D 模型、视频还是音频，它都能统统搞定。</p>
+<p class="script-block">它最聪明的是能自动挑模型，生成前还会帮你把成本算得明明白白。<br>做游戏做动画最怕画风跑偏，它能死死锁住人物特征和品牌风格。</p>
+<p class="script-block">它甚至能直接指挥 Blender 和虚幻引擎来干专业级重活。<br>想让你的 Agent 产出真正能商用的工业级资产，看它就够了！</p>
+        <p class="repo-meta">★ 5,685 <span class="accent">(+115 今日 today)</span> · ⑂ 542 forks · <span class="lang-dot" style="background:#3572A5"></span>Python · <span class="cat">AI / 大模型 · AI / LLM</span> · <button class="mini-tag" data-tag="Agent">Agent</button> <button class="mini-tag" data-tag="AI工具">AI工具</button> <button class="mini-tag" data-tag="音视频">音视频</button> <button class="mini-tag" data-tag="图片">图片</button></p>
+        
+        <p class="card-tag">topics 标签 · category 分类：AI / 大模型 · AI / LLM</p>
+    </div>
+
+    <div class="news-item" data-tags="Agent,AI工具,开发工具,大模型">
+        <h3 class="news-title"><span class="rank">#9</span><a class="repo-link" href="https://github.com/affaan-m/ECC" target="_blank">affaan-m/ECC</a></h3>
+        <p class="news-body">The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.</p>
+        <p class="news-body zh"><span class="tr">译</span>智能体性能优化系统。为 Claude Code、Codex、Opencode、Cursor 等提供技能、直觉、记忆、安全及研究导向的开发支持。</p>
+        <p class="script-block"><span class="script-tag">一分钟讲解 1-min</span>写代码用 Cursor 或者 Claude Code 的朋友，一定要看看这个项目。</p>
+<p class="script-block">它是一个专门给 AI 智能体做性能超强优化的系统。</p>
+<p class="script-block">简单来说，它能给你的 AI 助手装上更强的记忆、直觉和安全防线。</p>
+<p class="script-block">不管是写代码还是做研究，它都能让 AI 反应更快、更聪明。</p>
+<p class="script-block">最厉害的是，它在 GitHub 上已经拿到了超过二十四万颗星！</p>
+<p class="script-block">想让你的 AI 工具好用十倍，闭眼冲它就对了！</p>
+        <p class="repo-meta">★ 326,318 <span class="accent">(+616 今日 today)</span> · ⑂ 47,660 forks · <span class="lang-dot" style="background:#f1e05a"></span>JavaScript · <span class="cat">AI / 大模型 · AI / LLM</span> · <button class="mini-tag" data-tag="Agent">Agent</button> <button class="mini-tag" data-tag="AI工具">AI工具</button> <button class="mini-tag" data-tag="开发工具">开发工具</button> <button class="mini-tag" data-tag="大模型">大模型</button></p>
+        
+        <p class="card-tag">topics 标签 · category 分类：AI / 大模型 · AI / LLM</p>
+    </div>
+
+    <div class="news-item" data-tags="Agent,开发工具">
+        <h3 class="news-title"><span class="rank">#10</span><a class="repo-link" href="https://github.com/1jehuang/jcode" target="_blank">1jehuang/jcode</a></h3>
+        <p class="news-body">High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows</p>
+        <p class="news-body zh"><span class="tr">译</span>基于 Rust 构建的高性能编程智能体框架，专为复杂的多智能体开发工作流设计。</p>
+        <p class="script-block"><span class="script-tag">一分钟讲解 1-min</span>这个项目是一个用 Rust 编写的高性能编码智能体框架。<br>它专门为那些超大规模的多智能体协作开发场景而生。</p>
+<p class="script-block">平时写代码如果遇到复杂任务，单个 AI 往往会力不从心。<br>用它就能轻松编排多个智能体同时干活，让开发效率直接起飞。</p>
+<p class="script-block">它最大的亮点就是速度极快，毕竟 Rust 的性能摆在那里。<br>而且在处理超长代码库和复杂工程任务时，它的表现非常稳。<br>如果你想体验下一代 AI 编程的极致丝滑，这个项目真的值得关注。</p>
+        <p class="repo-meta">★ 23,440 <span class="accent">(+442 今日 today)</span> · ⑂ 2,759 forks · <span class="lang-dot" style="background:#dea584"></span>Rust · <span class="cat">AI / 大模型 · AI / LLM</span> · <button class="mini-tag" data-tag="Agent">Agent</button> <button class="mini-tag" data-tag="开发工具">开发工具</button></p>
+        
+        <p class="card-tag">topics 标签 · category 分类：AI / 大模型 · AI / LLM</p>
+    </div>
+
+    <div class="news-item" data-tags="系统工具">
+        <h3 class="news-title"><span class="rank">#11</span><a class="repo-link" href="https://github.com/HuskerMinion/techo5" target="_blank">HuskerMinion/techo5</a></h3>
+        <p class="news-body">Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.</p>
+        <p class="news-body zh"><span class="tr">译</span>Echo Show 5（第一、二代）开源固件：将 Android 替换为 Alpine Linux，移除 Alexa。支持本地 Home Assistant 语音助手、触控屏交互、设备端唤醒词、SSH 以及 A/B 系统在线升级。</p>
+        <p class="script-block"><span class="script-tag">一分钟讲解 1-min</span>这个项目能把闲置的 Echo Show 5 变成一台极客感拉满的 Linux 触控终端。</p>
+<p class="script-block">它能彻底剔除掉原厂臃肿的安卓和 Alexa 系统，直接刷入 Alpine Linux。</p>
+<p class="script-block">你装上它，就能把它变成一个完全本地化的 Home Assistant 语音卫星设备。</p>
+<p class="script-block">它最大的亮点是支持设备端唤醒词识别和 SSH 远程管理。</p>
+<p class="script-block">甚至还自带了 A/B 分区无损升级功能，再也不怕刷机变砖。</p>
+<p class="script-block">想让家里吃灰的智能音箱焕发第二春吗？这个项目绝对是你的不二之选。</p>
+        <p class="repo-meta">★ 1,722 <span class="accent">(+159 今日 today)</span> · ⑂ 226 forks · <span class="lang-dot" style="background:#00ADD8"></span>Go · <span class="cat">移动端 · Mobile</span> · <button class="mini-tag" data-tag="系统工具">系统工具</button></p>
+        
+        <p class="card-tag">topics 标签 · category 分类：移动端 · Mobile</p>
+    </div>
+
+    <div class="news-item" data-tags="Agent,开发工具">
+        <h3 class="news-title"><span class="rank">#12</span><a class="repo-link" href="https://github.com/HiveForensics-AI/knolo-core" target="_blank">HiveForensics-AI/knolo-core</a></h3>
+        <p class="news-body">The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.</p>
+        <p class="news-body zh"><span class="tr">译</span>AI 智能体共享知识的开源框架。将知识打包为可移植、可验证的“知识镜像”，通过摘要锁定，利用 MCP 在本地挂载，并提供知识溯源。本地优先、确定性，无需向量数据库。</p>
+        <p class="script-block"><span class="script-tag">一分钟讲解 1-min</span>这是个让 AI Agent 之间能像传文件一样分享知识的开源框架。</p>
+<p class="script-block">以前 AI 记东西得靠笨重的向量数据库，现在它能把知识打包成一个轻量的知识镜像。</p>
+<p class="script-block">你可以把它直接挂载到 MCP 服务里，就像给 AI 装了个外接硬盘，随时随地调用。</p>
+<p class="script-block">最厉害的是它完全本地化，不需要联网，也不用担心数据泄露。</p>
+<p class="script-block">而且所有知识都有唯一的数字指纹，确保 AI 用的东西真实可靠。</p>
+<p class="script-block">如果你在玩 Agent 开发，这个项目绝对能帮你省下大把折腾数据库的时间。</p>
+        <p class="repo-meta">★ 1,199 <span class="accent">(+471 今日 today)</span> · ⑂ 364 forks · <span class="lang-dot" style="background:#f1e05a"></span>JavaScript · <span class="cat">AI / 大模型 · AI / LLM</span> · <button class="mini-tag" data-tag="Agent">Agent</button> <button class="mini-tag" data-tag="开发工具">开发工具</button></p>
+        
+        <p class="card-tag">topics 标签 · category 分类：AI / 大模型 · AI / LLM</p>
+    </div>
+
+    <div class="news-item" data-tags="系统工具,数据">
+        <h3 class="news-title"><span class="rank">#13</span><a class="repo-link" href="https://github.com/deepseek-ai/3FS" target="_blank">deepseek-ai/3FS</a></h3>
+        <p class="news-body">A high-performance distributed file system designed to address the challenges of AI training and inference workloads.</p>
+        <p class="news-body zh"><span class="tr">译</span>专为 AI 训练与推理负载挑战而设计的高性能分布式文件系统。</p>
+        <p class="script-block"><span class="script-tag">一分钟讲解 1-min</span>这是一个专为 AI 大模型训练和推理打造的高性能分布式文件系统。</p>
+<p class="script-block">面对海量的数据吞吐，普通的存储方案往往会成为训练速度的瓶颈。<br>它通过极致的架构优化，能让 GPU 跑得更满，彻底解决大规模集群下的数据读取延迟问题。</p>
+<p class="script-block">为什么它值得关注？<br>因为它不仅吞吐量惊人，而且针对 AI 负载做了深度定制。<br>在这个大模型竞赛的时代，如果你想让算力发挥到极致，这个项目绝对是目前业界最顶尖的底层利器。</p>
+        <p class="repo-meta">★ 11,603 <span class="accent">(+396 今日 today)</span> · ⑂ 1,265 forks · <span class="lang-dot" style="background:#f34b7d"></span>C++ · <span class="cat">AI / 大模型 · AI / LLM</span> · <button class="mini-tag" data-tag="系统工具">系统工具</button> <button class="mini-tag" data-tag="数据">数据</button></p>
+        
+        <p class="card-tag">topics 标签 · category 分类：AI / 大模型 · AI / LLM</p>
+    </div>
+
+    <div class="news-item" data-tags="大模型,AI工具,数据,信息源">
+        <h3 class="news-title"><span class="rank">#14</span><a class="repo-link" href="https://github.com/ZhuLinsen/daily_stock_analysis" target="_blank">ZhuLinsen/daily_stock_analysis</a></h3>
+        <p class="news-body">LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.</p>
+        <p class="news-body zh"><span class="tr">译</span>LLM 驱动的多市场股票智能分析系统：集成多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。</p>
+        <p class="script-block"><span class="script-tag">一分钟讲解 1-min</span>这个项目是一个用大模型帮你盯盘选股的开源助手。<br>它每天会自动抓取多市场的行情与最新资讯。</p>
+<p class="script-block">AI 会帮你提炼关键逻辑，把决策看板准时推送到你的手机。<br>你再也不用花大把时间翻研报、四处扒消息了。</p>
+<p class="script-block">最香的是它支持零成本定时运行，连服务器费用都省了。<br>奔着七万星去的硬核神器，想省心看盘的朋友快去试试吧！</p>
+        <p class="repo-meta">★ 78,145 <span class="accent">(+137 今日 today)</span> · ⑂ 60,260 forks · <span class="lang-dot" style="background:#3572A5"></span>Python · <span class="cat">AI / 大模型 · AI / LLM</span> · <button class="mini-tag" data-tag="大模型">大模型</button> <button class="mini-tag" data-tag="AI工具">AI工具</button> <button class="mini-tag" data-tag="数据">数据</button> <button class="mini-tag" data-tag="信息源">信息源</button></p>
+        
+        <p class="card-tag">topics 标签 · category 分类：AI / 大模型 · AI / LLM</p>
+    </div>
+
+    <div class="news-item" data-tags="Agent,AI工具,教育">
+        <h3 class="news-title"><span class="rank">#15</span><a class="repo-link" href="https://github.com/MengTo/Skills" target="_blank">MengTo/Skills</a></h3>
+        <p class="news-body">Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.</p>
+        <p class="news-body zh"><span class="tr">译</span>面向设计师与开发者的 AI 智能体技能库，涵盖 Codex、Claude、Cursor 等工具。DesignCode 致力于教授如何利用 AI 构建应用与游戏。</p>
+        <p class="script-block"><span class="script-tag">一分钟讲解 1-min</span>这是一个专门为设计师和开发者准备的 AI 智能体指令库。</p>
+<p class="script-block">不管你在用 Cursor 还是 Claude，只要想写代码却不知道怎么写提示词，直接去这里抄作业就行。</p>
+<p class="script-block">它把复杂的编程逻辑拆解成了几十个实用的 AI 指令模板。</p>
+<p class="script-block">你只需要把这些指令复制给 AI，就能让它帮你快速生成 App 界面或者游戏逻辑。</p>
+<p class="script-block">最厉害的是它不仅给代码，还教你怎么把设计思维融入到 AI 开发流程里。</p>
+<p class="script-block">对于想用 AI 搞创作但又不懂深度编程的人来说，这简直就是效率神器。</p>
+<p class="script-block">赶紧去 GitHub 把它收藏下来，哪怕只是为了以后偷懒，它也绝对值得你关注。</p>
+        <p class="repo-meta">★ 12,454 <span class="accent">(+505 今日 today)</span> · ⑂ 1,356 forks · <span class="lang-dot" style="background:#e34c26"></span>HTML · <span class="cat">AI / 大模型 · AI / LLM</span> · <button class="mini-tag" data-tag="Agent">Agent</button> <button class="mini-tag" data-tag="AI工具">AI工具</button> <button class="mini-tag" data-tag="教育">教育</button></p>
+        
+        <p class="card-tag">topics 标签 · category 分类：AI / 大模型 · AI / LLM</p>
+    </div>
+</div>
+<div class="footer-block">
+  <p>GitHub 日榜 · 每日自动收录自 GitHub Trending · Daily auto-collected from GitHub Trending</p>
+  <p>数据来源 Source：<a href="https://github.com/trending?since=daily" target="_blank">github.com/trending?since=daily</a> · 抓取时间 Fetched：2026-12-22T09:00:08</p>
+</div>
+</div>
+<script>
+
+  function applyTag(tag){
+    document.querySelectorAll('.tagchip[data-tag]').forEach(function(c){
+      c.classList.toggle('active', (c.getAttribute('data-tag') || '') === tag);
+    });
+    document.querySelectorAll('.news-item, .item').forEach(function(it){
+      var ts = (it.getAttribute('data-tags') || '').split(',');
+      it.style.display = (!tag || ts.indexOf(tag) >= 0) ? '' : 'none';
+    });
+    try { history.replaceState(null, '', tag ? ('#tag=' + encodeURIComponent(tag)) : location.pathname); } catch(e) {}
+  }
+  document.querySelectorAll('.tagchip[data-tag]').forEach(function(c){
+    c.addEventListener('click', function(){ applyTag(c.getAttribute('data-tag') || ''); });
+  });
+  document.querySelectorAll('.mini-tag').forEach(function(c){
+    c.addEventListener('click', function(){
+      applyTag(c.getAttribute('data-tag') || '');
+      window.scrollTo(0, 0);
+    });
+  });
+  var _m = location.hash.match(/#tag=([^&]+)/);
+  if (_m) { try { applyTag(decodeURIComponent(_m[1])); } catch(e) {} }
+
+</script>
+</body></html>

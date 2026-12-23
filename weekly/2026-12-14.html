@@ -1,0 +1,455 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GitHub 周报｜12月14日 — 12月20日</title><style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Sans+SC:wght@300;400;500;700&family=JetBrains+Mono:wght@400;500&display=swap');
+:root {
+    --klein: #002FA7;
+    --klein-bright: #0044FF;
+    --white: #FFFFFF;
+    --bg-light: #F8F9FB;
+    --text-dark: #1A1A1A;
+    --text-mid: #6B6B6B;
+    --text-light: #9CA3AF;
+    --border: #E5E7EB;
+    --accent: #C41E3A;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: 'Noto Sans SC', 'Inter', -apple-system, sans-serif;
+    background: var(--white); color: var(--text-dark);
+    line-height: 1.75; -webkit-font-smoothing: antialiased;
+}
+.container { max-width: 720px; margin: 0 auto; padding: 56px 28px 80px; }
+.doc-title { font-size: 38px; font-weight: 700; color: var(--text-dark); letter-spacing: -0.5px; margin-bottom: 8px; text-wrap: balance; }
+.doc-title span { color: var(--klein); }
+.doc-date { font-family: 'Inter', sans-serif; font-size: 15px; color: var(--text-light); }
+.divider { height: 1px; background: var(--border); margin: 36px 0; }
+.section-header { font-size: 24px; font-weight: 600; color: var(--klein); margin-bottom: 24px; padding-bottom: 8px; border-bottom: 2px solid var(--klein); display: inline-block; text-wrap: balance; }
+.section-header .en { font-family: 'Inter'; font-size: 13px; color: var(--text-light); font-weight: 400; margin-left: 10px; }
+.section-block { margin-bottom: 48px; }
+.news-item { margin-bottom: 52px; }
+.news-item:last-child { margin-bottom: 0; }
+.news-title { font-size: 21px; font-weight: 600; color: var(--text-dark); line-height: 1.5; margin-bottom: 14px; text-wrap: balance; }
+.news-body { font-size: 16px; color: var(--text-dark); line-height: 1.9; margin-bottom: 16px; }
+.news-label { font-size: 14px; color: var(--text-mid); line-height: 1.7; margin-bottom: 14px; }
+.highlight { color: var(--klein); font-weight: 600; }
+.accent { color: var(--accent); font-weight: 600; }
+.turn { color: var(--klein); font-weight: 700; }
+.intro-text { font-size: 16px; color: var(--text-dark); line-height: 1.9; margin-bottom: 14px; }
+.source-line { font-size: 13px; color: var(--text-light); margin-top: 8px; }
+.source-line a { color: var(--klein); text-decoration: none; }
+.footer-block { font-size: 14px; color: var(--text-mid); line-height: 1.7; margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--border); }
+.card-tag { font-size: 12px; color: var(--text-mid); opacity: 0.55; margin-top: 8px; line-height: 1.6; }
+
+/* ---- 全站标签筛选（daily/weekly/index/tags 共用，classics 页有自己的 scoped 版本） ---- */
+.tagbar-label { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--text-light); margin: 20px 0 10px; }
+.tagbar-label a { color: var(--klein); text-decoration: none; }
+.tagbar-label a:hover { text-decoration: underline; }
+.tagbar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 26px; }
+.tagchip { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--text-dark); background: var(--white); border: 1px solid var(--border); border-radius: 999px; padding: 4px 13px; cursor: pointer; text-decoration: none; display: inline-block; }
+.tagchip:hover { color: var(--klein); border-color: var(--klein); }
+.tagchip.active { background: var(--klein); color: #fff; border-color: var(--klein); }
+.tagchip .cnt { color: var(--text-light); margin-left: 3px; }
+.tagchip.active .cnt { color: rgba(255,255,255,0.75); }
+.mini-tag { font-family: 'JetBrains Mono', monospace; font-size: 10.5px; color: var(--klein); background: var(--white); border: 1px solid var(--border); border-radius: 999px; padding: 1px 9px; cursor: pointer; margin-right: 3px; }
+.mini-tag:hover { background: var(--klein); color: #fff; border-color: var(--klein); }
+
+.site-nav-lite { display: flex; align-items: center; justify-content: space-between; margin-bottom: 28px; padding-bottom: 16px; border-bottom: 1px solid var(--border); }
+.nav-back { font-size: 14px; color: var(--klein); text-decoration: none; font-weight: 500; }
+.nav-back:hover { text-decoration: underline; }
+.nav-date { font-size: 13px; color: var(--text-light); font-family: 'JetBrains Mono', monospace; }
+
+/* ---- GitHub 榜专属（仍沿用 ainews 用词体系） ---- */
+.rank { font-family: 'JetBrains Mono', monospace; color: var(--klein); font-weight: 700; margin-right: 8px; }
+.repo-link { color: var(--text-dark); text-decoration: none; }
+.repo-link:hover { color: var(--klein); }
+.zh { color: var(--text-mid); }
+.tr { font-size: 11px; color: #fff; background: var(--klein); border-radius: 4px; padding: 2px 6px; margin-right: 6px; font-family: 'Inter'; vertical-align: middle; }
+.repo-meta { font-size: 14px; color: var(--text-mid); margin-top: 12px; line-height: 1.8; }
+.repo-meta .lang-dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin: 0 4px 0 2px; }
+.repo-meta .cat { color: var(--klein); font-weight: 600; }
+.riser-note { font-size: 13px; color: var(--text-light); margin-top: 8px; }
+.script-block { font-size: 15.5px; color: var(--ink-soft, var(--text-mid)); line-height: 1.8; margin: 0 0 14px; }
+.script-tag { font-size: 11px; color: #fff; background: var(--klein); border-radius: 4px; padding: 1px 7px; margin-right: 8px; font-family: 'Inter'; vertical-align: middle; white-space: nowrap; }
+.archive { columns: 2; column-gap: 24px; }
+.archive a { display: block; color: var(--klein); text-decoration: none; padding: 3px 0; font-size: 15px; }
+.archive a:hover { text-decoration: underline; }
+
+/* classics 高分精选页专属：阅读型页面加宽容器，提升行宽舒适度 */
+body.classics .container { max-width: 860px; }
+
+/* ---- classics 高分精选页：严格对齐 ainews 排版体系 ----
+   红蓝配比：蓝为主（标题/■ 标签/强调/链接/footer 3px 蓝顶线），
+   红仅限数字点缀（.num，JetBrains Mono 红色数字），蓝:红 ≈ 10:1。
+   全部限定 body.classics，不影响 daily/weekly。 */
+body.classics {
+  --paper: #FFFFFF; --ink: #0E0E10; --ink-soft: #3A3A3E;
+  --gray: #6B6B70; --gray-light: #9CA3AF; --line: #E8E8EC;
+}
+body.classics .masthead { margin-bottom: 36px; }
+body.classics .mast-eyebrow { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: var(--klein); font-weight: 600; margin-bottom: 14px; }
+body.classics .mast-title { font-size: 44px; font-weight: 900; letter-spacing: -1.5px; line-height: 1.05; color: var(--klein); margin-bottom: 16px; text-wrap: balance; }
+body.classics .mast-rule { height: 3px; background: var(--klein); width: 100%; margin: 0 0 10px; }
+body.classics .mast-meta { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--gray); display: flex; gap: 14px; flex-wrap: wrap; }
+body.classics .mast-meta .issue { color: var(--klein); font-weight: 600; }
+body.classics .mast-lede { font-size: 16px; line-height: 1.7; color: var(--ink-soft); margin-top: 22px; padding-left: 16px; border-left: 3px solid var(--klein); }
+body.classics .sec-eyebrow { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--gray-light); margin-bottom: 6px; }
+body.classics .sec-title { font-size: 15px; font-weight: 700; color: var(--klein); letter-spacing: 1px; margin-bottom: 24px; display: inline-block; }
+body.classics .sec-title::before { content: "AE"; color: var(--klein); margin-right: 8px; font-size: 13px; }
+body.classics .item { margin-bottom: 52px; }
+body.classics .item:last-child { margin-bottom: 0; }
+body.classics .dateline { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--gray); letter-spacing: 0.5px; margin-bottom: 10px; }
+body.classics .dateline .src { color: var(--klein); font-weight: 600; }
+body.classics .item-title { font-size: 21px; font-weight: 700; line-height: 1.4; margin-bottom: 12px; text-wrap: balance; }
+body.classics .item-title a { color: var(--klein); text-decoration: none; }
+body.classics .item-title a:hover { text-decoration: underline; }
+body.classics .body { font-size: 15.5px; color: var(--ink-soft); line-height: 1.8; }
+body.classics .body p { margin-bottom: 14px; }
+body.classics .body p:last-child { margin-bottom: 0; }
+body.classics .body .num { font-family: 'JetBrains Mono', monospace; color: var(--accent); font-weight: 600; }
+body.classics .body .tag { display: inline-block; font-size: 11px; font-family: 'JetBrains Mono', monospace; color: var(--gray); background: var(--line); padding: 1px 8px; border-radius: 3px; margin-right: 4px; }
+body.classics .src-line { font-size: 13px; color: var(--gray); margin-top: 10px; font-family: 'JetBrains Mono', monospace; line-height: 1.7; }
+body.classics .src-line a { color: var(--klein); text-decoration: none; }
+body.classics .src-line a:hover { text-decoration: underline; }
+body.classics .src-line .cat { color: var(--klein); font-weight: 600; }
+body.classics .link-area { margin-top: 12px; background: var(--paper); border: 1px solid var(--line); border-radius: 6px; padding: 8px 12px; display: flex; flex-direction: column; gap: 6px; }
+body.classics .link-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+body.classics .link-url { font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--klein); text-decoration: none; overflow-wrap: anywhere; }
+body.classics .link-url:hover { text-decoration: underline; }
+body.classics .copy-btn { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--gray); background: var(--paper); border: 1px solid var(--line); border-radius: 4px; padding: 2px 8px; cursor: pointer; flex-shrink: 0; }
+body.classics .copy-btn:hover { color: var(--klein); border-color: var(--klein); }
+body.classics .copy-btn.copied { color: #fff; background: var(--klein); border-color: var(--klein); }
+body.classics .footer { margin-top: 48px; padding-top: 20px; border-top: 3px solid var(--klein); font-family: 'JetBrains Mono', monospace; font-size: 11.5px; color: var(--gray); line-height: 1.8; }
+body.classics .footer .big { color: var(--ink); font-weight: 600; }
+body.classics .footer a { color: var(--klein); text-decoration: none; }
+body.classics .footer a:hover { text-decoration: underline; }
+/* ---- 标签筛选 tagbar（2026-11-02 新增，全站标签色仅 klein 蓝） ---- */
+body.classics .tagbar-label { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--gray-light); margin: 28px 0 10px; }
+body.classics .tagbar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 6px; }
+body.classics .tagchip { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--ink-soft); background: var(--paper); border: 1px solid var(--line); border-radius: 999px; padding: 4px 13px; cursor: pointer; }
+body.classics .tagchip:hover { color: var(--klein); border-color: var(--klein); }
+body.classics .tagchip.active { background: var(--klein); color: #fff; border-color: var(--klein); }
+body.classics .tagchip .cnt { color: var(--gray-light); margin-left: 3px; }
+body.classics .tagchip.active .cnt { color: rgba(255,255,255,0.75); }
+body.classics .mini-tag { font-family: 'JetBrains Mono', monospace; font-size: 10.5px; color: var(--klein); background: var(--paper); border: 1px solid var(--line); border-radius: 999px; padding: 1px 9px; cursor: pointer; margin-right: 3px; }
+body.classics .mini-tag:hover { background: var(--klein); color: #fff; border-color: var(--klein); }
+</style></head>
+<body><div class="container">
+<nav class="site-nav-lite"><a href="../index.html" class="nav-back">← 首页 / Index</a><span class="nav-date">2026-12-14</span></nav>
+<h1 class="doc-title">GitHub 周报｜<span>12月14日 — 12月20日</span></h1>
+<p class="doc-date">2026年12月14日 — 12月20日 · Weekly GitHub Trending</p>
+<div class="divider"></div>
+<div class="section-block">
+  <h2 class="section-header">本周概览 <span class="en">Weekly Overview</span></h2>
+  <p class="intro-text">本周已收录 <span class="accent">6</span> 天日榜，共 <span class="accent">45</span> 个不同仓库上榜。</p><p class="intro-text">Collected <span class="accent">6</span> daily boards this week, <span class="accent">45</span> distinct repos in total.</p>
+  <p class="intro-text">分类热度 Category heat：AI / 大模型 <b>35</b> · 其他 <b>29</b> · 开发工具 <b>4</b> · 游戏 <b>3</b> · 运维 / 云 <b>2</b> · 移动端 <b>1</b> · 前端 / Web <b>1</b></p>
+  <p class="intro-text">语言热度 Language heat：Python <b>24</b> · TypeScript <b>12</b> · JavaScript <b>9</b> · Rust <b>9</b> · Shell <b>6</b> · Go <b>5</b></p>
+</div>
+<div class="divider"></div>
+<div class="section-block">
+  <h2 class="section-header">本周精选 <span class="en">Weekly Picks</span></h2>
+  <div class="tagbar-label">按标签筛选 · Filter by tag · <a href="../tags/index.html">全站标签总览 →</a></div><div class="tagbar"><button class="tagchip active" data-tag="">全部 <span class="cnt">12</span></button><button class="tagchip" data-tag="Agent">Agent <span class="cnt">9</span></button><button class="tagchip" data-tag="AI工具">AI工具 <span class="cnt">6</span></button><button class="tagchip" data-tag="大模型">大模型 <span class="cnt">5</span></button><button class="tagchip" data-tag="开发工具">开发工具 <span class="cnt">3</span></button><button class="tagchip" data-tag="视频">视频 <span class="cnt">1</span></button><button class="tagchip" data-tag="阅读">阅读 <span class="cnt">1</span></button><button class="tagchip" data-tag="游戏">游戏 <span class="cnt">1</span></button><button class="tagchip" data-tag="安全">安全 <span class="cnt">1</span></button><button class="tagchip" data-tag="数据">数据 <span class="cnt">1</span></button><button class="tagchip" data-tag="系统工具">系统工具 <span class="cnt">1</span></button></div>
+  
+    <div class="news-item" data-tags="视频,阅读,游戏">
+        <h3 class="news-title"><span class="rank">#2</span><a class="repo-link" href="https://github.com/twobirdsfly/Hentai-Park" target="_blank">twobirdsfly/Hentai-Park</a></h3>
+        <p class="news-body">跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls</p>
+        <p class="news-body zh"><span class="tr">译</span>跨平台成人内容聚合客户端：涵盖图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、在线阅读播放、订阅追更、离线下载及隐私保护。</p>
+        <p class="script-block"><span class="script-tag">一分钟讲解 1-min</span>这个项目是一个功能极其强大的跨平台成人内容聚合神器。</p>
+<p class="script-block">它把市面上各种图集、视频、音声、小说和游戏资源全给整合到了一起。<br>不管你想找什么，只要搜一下就能直接看，省去了在不同网站间反复跳转的麻烦。</p>
+<p class="script-block">它最厉害的地方在于支持订阅追更和离线下载。<br>你喜欢的系列一旦更新，它会第一时间提醒你，而且还能把资源存到本地慢慢看。</p>
+<p class="script-block">更贴心的是它内置了完善的隐私保护机制。<br>完全不用担心浏览记录泄露，界面简洁流畅，用起来比刷短视频还顺手。</p>
+<p class="script-block">如果你想把碎片化的资源管理起来，这个项目绝对是你的不二之选。</p>
+        <p class="repo-meta">★ 20,432 <span class="accent">(+11441 今日 today)</span> · ⑂ 2,071 forks · <span class="lang-dot" style="background:#3178c6"></span>TypeScript · <span class="cat">游戏 · Game</span> · <button class="mini-tag" data-tag="视频">视频</button> <button class="mini-tag" data-tag="阅读">阅读</button> <button class="mini-tag" data-tag="游戏">游戏</button></p>
+        <p class="riser-note">本周累计上榜 <b>3</b> 天 · appeared 3 days this week</p>
+        <p class="card-tag">topics 标签 · category 分类：游戏 · Game</p>
+    </div>
+
+    <div class="news-item" data-tags="Agent,开发工具,AI工具,大模型">
+        <h3 class="news-title"><span class="rank">#4</span><a class="repo-link" href="https://github.com/mksglu/context-mode" target="_blank">mksglu/context-mode</a></h3>
+        <p class="news-body">Free, local plugin that keeps tool output out of your coding agent&#x27;s context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.</p>
+        <p class="news-body zh"><span class="tr">译</span>AI 编程代理的上下文窗口优化工具。通过沙盒化工具输出（减少 98% 占用）、持久化会话记忆，并利用 MCP 和钩子实现跨 17 个平台的路由控制。</p>
+        <p class="script-block"><span class="script-tag">一分钟讲解 1-min</span>用 AI 写代码最怕上下文被垃圾日志塞爆。<br>这个项目就是专门给 AI 编程助手做上下文瘦身的利器。</p>
+<p class="script-block">它把工具运行的中间输出隔离在沙盒里，直接帮上下文省下 98% 的空间！<br>还能帮你记住会话记忆，自动跨 17 个平台调度能力。</p>
+<p class="script-block">这意味着 Token 不会再白白浪费，AI 也不会动不动就失忆。<br>斩获两万多星绝对有硬实力，用 AI 写的同学赶紧试试！</p>
+        <p class="repo-meta">★ 42,911 <span class="accent">(+5515 今日 today)</span> · ⑂ 2,826 forks · <span class="lang-dot" style="background:#f1e05a"></span>JavaScript · <span class="cat">AI / 大模型 · AI / LLM</span> · <button class="mini-tag" data-tag="Agent">Agent</button> <button class="mini-tag" data-tag="开发工具">开发工具</button> <button class="mini-tag" data-tag="AI工具">AI工具</button> <button class="mini-tag" data-tag="大模型">大模型</button></p>
+        <p class="riser-note">本周累计上榜 <b>3</b> 天 · appeared 3 days this week</p>
+        <p class="card-tag">topics 标签 · category 分类：AI / 大模型 · AI / LLM</p>
+    </div>
+
+    <div class="news-item" data-tags="Agent,AI工具">
+        <h3 class="news-title"><span class="rank">#9</span><a class="repo-link" href="https://github.com/NousResearch/hermes-agent" target="_blank">NousResearch/hermes-agent</a></h3>
+        <p class="news-body">The agent that grows with you</p>
+        <p class="news-body zh"><span class="tr">译</span>与你共同成长的智能体</p>
+        <p class="script-block"><span class="script-tag">一分钟讲解 1-min</span>这个项目是一个能陪你一起成长的 AI 智能体。<br>平时用 AI 最烦它转头就忘，但它完全不一样。</p>
+<p class="script-block">它能记住你的操作习惯，在帮你写代码、做规划时，越用越懂你。<br>随着你们的互动，它会自己调整策略，变得越来越聪明。</p>
+<p class="script-block">最牛的是它完全开源，而且拥有极强的自我迭代能力。<br>这相当于让你拥有了一个专属的数字分身，真的越用越顺手！</p>
+        <p class="repo-meta">★ 274,593 <span class="accent">(+3944 今日 today)</span> · ⑂ 62,732 forks · <span class="lang-dot" style="background:#3572A5"></span>Python · <span class="cat">AI / 大模型 · AI / LLM</span> · <button class="mini-tag" data-tag="Agent">Agent</button> <button class="mini-tag" data-tag="AI工具">AI工具</button></p>
+        <p class="riser-note">本周累计上榜 <b>3</b> 天 · appeared 3 days this week</p>
+        <p class="card-tag">topics 标签 · category 分类：AI / 大模型 · AI / LLM</p>
+    </div>
+
+    <div class="news-item" data-tags="Agent,AI工具,大模型">
+        <h3 class="news-title"><span class="rank">#3</span><a class="repo-link" href="https://github.com/openai/plugins" target="_blank">openai/plugins</a></h3>
+        <p class="news-body">OpenAI Plugins</p>
+        <p class="news-body zh"><span class="tr">译</span>OpenAI 插件</p>
+        <p class="script-block"><span class="script-tag">一分钟讲解 1-min</span>想让 ChatGPT 帮你在真实世界干活吗？<br>这个项目就是 OpenAI 官方开源的插件开发指南和模板库。</p>
+<p class="script-block">它能帮你把大模型连接到各种外部 API 和数据库。<br>无论是查实时天气、检索私有文档，还是自动订机票，它都能轻松搞定。</p>
+<p class="script-block">为什么这个项目值得你看？<br>因为它是最权威的官方规范，还附带现成的示例代码，拿来就能用。<br>有了它，你的 AI 就不再只是陪聊天，而是直接进化成能办实事的超级助手！</p>
+        <p class="repo-meta">★ 12,276 <span class="accent">(+3634 今日 today)</span> · ⑂ 1,441 forks · <span class="lang-dot" style="background:#f1e05a"></span>JavaScript · <span class="cat">AI / 大模型 · AI / LLM</span> · <button class="mini-tag" data-tag="Agent">Agent</button> <button class="mini-tag" data-tag="AI工具">AI工具</button> <button class="mini-tag" data-tag="大模型">大模型</button></p>
+        <p class="riser-note">本周累计上榜 <b>3</b> 天 · appeared 3 days this week</p>
+        <p class="card-tag">topics 标签 · category 分类：AI / 大模型 · AI / LLM</p>
+    </div>
+
+    <div class="news-item" data-tags="Agent,安全">
+        <h3 class="news-title"><span class="rank">#1</span><a class="repo-link" href="https://github.com/BitterSecurity/Decepticon" target="_blank">BitterSecurity/Decepticon</a></h3>
+        <p class="news-body">Autonomous Hacking Agent for Red Team</p>
+        <p class="news-body zh"><span class="tr">译</span>面向红队的自动化黑客智能体</p>
+        <p class="script-block"><span class="script-tag">一分钟讲解 1-min</span>这是一个能自动进行红队渗透测试的黑客智能体。</p>
+<p class="script-block">它通过模拟真实攻击者的行为，帮你自动扫描系统漏洞并生成攻击路径。</p>
+<p class="script-block">当你需要评估网络安全时，它就像个 24 小时在线的渗透测试员，能极大减轻繁琐的手动测试压力。</p>
+<p class="script-block">最厉害的是它具备自主决策能力，能根据目标反馈实时调整攻击策略，不再是死板的脚本运行。</p>
+<p class="script-block">这种自动化程度极高的红队工具，绝对是安全从业者提升效率的必备神器，快去 GitHub 上试试吧！</p>
+        <p class="repo-meta">★ 20,580 <span class="accent">(+9188 今日 today)</span> · ⑂ 3,448 forks · <span class="lang-dot" style="background:#3572A5"></span>Python · <span class="cat">AI / 大模型 · AI / LLM</span> · <button class="mini-tag" data-tag="Agent">Agent</button> <button class="mini-tag" data-tag="安全">安全</button></p>
+        <p class="riser-note">本周累计上榜 <b>2</b> 天 · appeared 2 days this week</p>
+        <p class="card-tag">topics 标签 · category 分类：AI / 大模型 · AI / LLM</p>
+    </div>
+
+    <div class="news-item" data-tags="Agent,大模型">
+        <h3 class="news-title"><span class="rank">#5</span><a class="repo-link" href="https://github.com/shanraisshan/claude-code-best-practice" target="_blank">shanraisshan/claude-code-best-practice</a></h3>
+        <p class="news-body">from vibe coding to agentic engineering - practice makes claude perfect</p>
+        <p class="news-body zh"><span class="tr">译</span>从灵感编码到智能体工程——实践造就完美 Claude</p>
+        <p class="script-block"><span class="script-tag">一分钟讲解 1-min</span>这个项目是 Claude 代码开发的最佳实践指南。</p>
+<p class="script-block">它教你如何从简单的 AI 辅助编码，进阶到完全由智能体驱动的工程化开发。</p>
+<p class="script-block">无论你是想提高写代码的效率，还是想探索 AI 编程的极限，它都能给你提供具体的落地路径。</p>
+<p class="script-block">它最厉害的地方在于，把那些虚无缥缈的 AI 编程概念，拆解成了可以直接照搬的实操流程。</p>
+<p class="script-block">哪怕你只是个 AI 编程新手，跟着它练几次，也能明显感觉到编程思维的升级。</p>
+<p class="script-block">现在的 AI 编程工具这么多，但怎么用好才是关键，这个项目绝对值得你现在就收藏起来。</p>
+        <p class="repo-meta">★ 74,099 <span class="accent">(+4166 今日 today)</span> · ⑂ 7,175 forks · <span class="lang-dot" style="background:#e34c26"></span>HTML · <span class="cat">其他 · Misc</span> · <button class="mini-tag" data-tag="Agent">Agent</button> <button class="mini-tag" data-tag="大模型">大模型</button></p>
+        <p class="riser-note">本周累计上榜 <b>2</b> 天 · appeared 2 days this week</p>
+        <p class="card-tag">topics 标签 · category 分类：其他 · Misc</p>
+    </div>
+
+    <div class="news-item" data-tags="Agent,大模型">
+        <h3 class="news-title"><span class="rank">#11</span><a class="repo-link" href="https://github.com/google-gemini/gemini-skills" target="_blank">google-gemini/gemini-skills</a></h3>
+        <p class="news-body">Skills for the Gemini API, SDK and model/agent interactions</p>
+        <p class="news-body zh"><span class="tr">译</span>Gemini API、SDK 及模型/智能体交互的实用技能库</p>
+        <p class="script-block"><span class="script-tag">一分钟讲解 1-min</span>想玩转 Google Gemini 的开发者看过来。</p>
+<p class="script-block">这个项目是 Gemini 官方推出的技能库。</p>
+<p class="script-block">它把复杂的 API 调用和 Agent 开发变成了各种现成的模块。</p>
+<p class="script-block">你不用再从零写代码去对接模型了。</p>
+<p class="script-block">直接把这些技能拿来用，就能快速给你的应用加上搜索、数据处理或者复杂任务规划的能力。</p>
+<p class="script-block">它最大的亮点就是官方背书且极其规范。</p>
+<p class="script-block">所有的代码逻辑都经过了最佳实践的验证，能帮你省下大把调试时间。</p>
+<p class="script-block">想让你的 AI 应用更聪明，直接去 GitHub 把这些技能打包带走吧。</p>
+        <p class="repo-meta">★ 7,096 <span class="accent">(+1508 今日 today)</span> · ⑂ 716 forks · <span class="lang-dot" style="background:#3572A5"></span>Python · <span class="cat">AI / 大模型 · AI / LLM</span> · <button class="mini-tag" data-tag="Agent">Agent</button> <button class="mini-tag" data-tag="大模型">大模型</button></p>
+        <p class="riser-note">本周累计上榜 <b>2</b> 天 · appeared 2 days this week</p>
+        <p class="card-tag">topics 标签 · category 分类：AI / 大模型 · AI / LLM</p>
+    </div>
+
+    <div class="news-item" data-tags="大模型,AI工具">
+        <h3 class="news-title"><span class="rank">#10</span><a class="repo-link" href="https://github.com/shiyu-coder/Kronos" target="_blank">shiyu-coder/Kronos</a></h3>
+        <p class="news-body">Kronos: A Foundation Model for the Language of Financial Markets</p>
+        <p class="news-body zh"><span class="tr">译</span>Kronos：读懂金融市场「语言」的基础模型。</p>
+        <p class="script-block"><span class="script-tag">一分钟讲解 1-min</span>这个项目是一个专门用来读懂金融市场的基座大模型。</p>
+<p class="script-block">以前做量化全靠人工死磕复杂的数学公式。<br>现在它把K线走势直接当成人类语言来理解。</p>
+<p class="script-block">你只要把历史行情喂进去，它就能预判接下来的涨跌。<br>它最厉害的是像GPT读文章一样，看穿了资金博弈的深层规律。</p>
+<p class="script-block">开源直接狂揽四万多星，做量化投研可千万别错过它！</p>
+        <p class="repo-meta">★ 50,308 <span class="accent">(+1443 今日 today)</span> · ⑂ 8,259 forks · <span class="lang-dot" style="background:#3572A5"></span>Python · <span class="cat">其他 · Misc</span> · <button class="mini-tag" data-tag="大模型">大模型</button> <button class="mini-tag" data-tag="AI工具">AI工具</button></p>
+        <p class="riser-note">本周累计上榜 <b>2</b> 天 · appeared 2 days this week</p>
+        <p class="card-tag">topics 标签 · category 分类：其他 · Misc</p>
+    </div>
+
+    <div class="news-item" data-tags="Agent,AI工具,开发工具">
+        <h3 class="news-title"><span class="rank">#14</span><a class="repo-link" href="https://github.com/DietrichGebert/ponytail" target="_blank">DietrichGebert/ponytail</a></h3>
+        <p class="news-body">Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.</p>
+        <p class="news-body zh"><span class="tr">译</span>让你的 AI 代理像团队里最懒的资深开发一样思考。最好的代码就是你从未写过的代码。</p>
+        <p class="script-block"><span class="script-tag">一分钟讲解 1-min</span>这个项目能让你的 AI 助手瞬间变成办公室里最懒的资深开发。<br>它专门解决 AI 喜欢胡乱堆砌代码的毛病。<br>只要用上它，AI 就会想方设法用最少、最聪明的代码来搞定需求。</p>
+<p class="script-block">毕竟最牛的代码就是你根本不用写的代码。<br>它能帮你省掉以后重构和维护的无尽痛苦，难怪在 GitHub 上直接狂斩十一万颗星！<br>想让你的 AI 别再瞎写垃圾代码了，赶紧去试试它吧！</p>
+        <p class="repo-meta">★ 216,653 <span class="accent">(+6668 今日 today)</span> · ⑂ 12,747 forks · <span class="lang-dot" style="background:#f1e05a"></span>JavaScript · <span class="cat">AI / 大模型 · AI / LLM</span> · <button class="mini-tag" data-tag="Agent">Agent</button> <button class="mini-tag" data-tag="AI工具">AI工具</button> <button class="mini-tag" data-tag="开发工具">开发工具</button></p>
+        
+        <p class="card-tag">topics 标签 · category 分类：AI / 大模型 · AI / LLM</p>
+    </div>
+
+    <div class="news-item" data-tags="Agent,数据">
+        <h3 class="news-title"><span class="rank">#16</span><a class="repo-link" href="https://github.com/koala73/worldmonitor" target="_blank">koala73/worldmonitor</a></h3>
+        <p class="news-body">Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.</p>
+        <p class="news-body zh"><span class="tr">译</span>开源实时全球情报仪表盘、REST API 及 MCP 服务器，涵盖地缘政治、冲突、航运要道、市场动态及国家风险。</p>
+        <p class="script-block"><span class="script-tag">一分钟讲解 1-min</span>这个项目是一个开源的全球实时情报仪表盘。</p>
+<p class="script-block">它能让你在地图上直接看到世界各地的地缘政治冲突、航运要道状态和金融市场波动。</p>
+<p class="script-block">以前想查这些宏观动态，得在好几个新闻网和数据库之间反复横跳。</p>
+<p class="script-block">现在它把这些数据全部聚合在一起，不管是做投资分析还是关注国际局势，打开网页就能一目了然。</p>
+<p class="script-block">最厉害的是它还自带 REST API 和 MCP 服务，你可以直接把这些实时情报接入到自己的 AI 代理或系统里。</p>
+<p class="script-block">不管是想看局势走向还是做量化分析，这东西简直就是上帝视角神器。</p>
+<p class="script-block">如果你对全球动态感兴趣，一定要去 GitHub 上给它点个星。</p>
+        <p class="repo-meta">★ 95,747 <span class="accent">(+2563 今日 today)</span> · ⑂ 14,649 forks · <span class="lang-dot" style="background:#3178c6"></span>TypeScript · <span class="cat">其他 · Misc</span> · <button class="mini-tag" data-tag="Agent">Agent</button> <button class="mini-tag" data-tag="数据">数据</button></p>
+        
+        <p class="card-tag">topics 标签 · category 分类：其他 · Misc</p>
+    </div>
+
+    <div class="news-item" data-tags="Agent,AI工具,开发工具">
+        <h3 class="news-title"><span class="rank">#13</span><a class="repo-link" href="https://github.com/stablyai/orca" target="_blank">stablyai/orca</a></h3>
+        <p class="news-body">Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.</p>
+        <p class="news-body zh"><span class="tr">译</span>Orca 让你用自己的订阅（如 Claude Code、Grok、Agy、Codex）运行一整队机器人，桌面端、移动端与远程运行时均可用。</p>
+        <p class="script-block"><span class="script-tag">一分钟讲解 1-min</span>这个项目是个能让你同时指挥一大群 AI Agent 的开发神器。</p>
+<p class="script-block">平时让单个 AI 写代码觉得不够快？<br>它能帮你挂载多个编程 Agent 并行干活。<br>用你现有的订阅账号就能跑，桌面、手机和远程环境全搞定！</p>
+<p class="script-block">最赞的是它把所有 AI 协作管理得井井有条。<br>多任务并发处理，写代码的效率直接翻倍。<br>让你随时随地调遣 AI 军队，绝对值得赶紧收藏体验！</p>
+        <p class="repo-meta">★ 196,727 <span class="accent">(+19157 今日 today)</span> · ⑂ 12,734 forks · <span class="lang-dot" style="background:#3178c6"></span>TypeScript · <span class="cat">移动端 · Mobile</span> · <button class="mini-tag" data-tag="Agent">Agent</button> <button class="mini-tag" data-tag="AI工具">AI工具</button> <button class="mini-tag" data-tag="开发工具">开发工具</button></p>
+        
+        <p class="card-tag">topics 标签 · category 分类：移动端 · Mobile</p>
+    </div>
+
+    <div class="news-item" data-tags="系统工具">
+        <h3 class="news-title"><span class="rank">#6</span><a class="repo-link" href="https://github.com/Ray-lea/Argus" target="_blank">Ray-lea/Argus</a></h3>
+        <p class="news-body">现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.</p>
+        <p class="news-body zh"><span class="tr">译</span>基于 Rust 和 GPUI 构建的现代 Windows 任务管理器。</p>
+        <p class="script-block"><span class="script-tag">一分钟讲解 1-min</span>想给你的电脑换个全新的任务管理器吗？</p>
+<p class="script-block">这个项目叫 Argus，它是一个用 Rust 语言重写的现代化 Windows 任务管理器。</p>
+<p class="script-block">它界面极其清爽，运行速度快到飞起，让你一眼就能看清 CPU 和内存的实时占用情况。</p>
+<p class="script-block">最棒的是它基于 GPUI 框架开发，交互体验非常流畅，完全摆脱了系统自带任务管理器的卡顿感。</p>
+<p class="script-block">如果你受够了老旧的 UI 和繁琐的操作，这个项目绝对能让你的电脑管理变得优雅又高效。</p>
+<p class="script-block">赶紧去 GitHub 看看吧，体验一下什么叫极客范儿的系统工具！</p>
+        <p class="repo-meta">★ 27,661 <span class="accent">(+11610 今日 today)</span> · ⑂ 927 forks · <span class="lang-dot" style="background:#dea584"></span>Rust · <span class="cat">其他 · Misc</span> · <button class="mini-tag" data-tag="系统工具">系统工具</button></p>
+        
+        <p class="card-tag">topics 标签 · category 分类：其他 · Misc</p>
+    </div>
+</div>
+<div class="section-block"><h2 class="section-header">蝉联榜 <span class="en">Consistent Risers</span></h2>
+    <div class="news-item" data-tags="视频,阅读,游戏">
+        <h3 class="news-title"><span class="rank">#2</span><a class="repo-link" href="https://github.com/twobirdsfly/Hentai-Park" target="_blank">twobirdsfly/Hentai-Park</a></h3>
+        <p class="news-body">跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls</p>
+        <p class="news-body zh"><span class="tr">译</span>跨平台成人内容聚合客户端：涵盖图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、在线阅读播放、订阅追更、离线下载及隐私保护。</p>
+        <p class="script-block"><span class="script-tag">一分钟讲解 1-min</span>这个项目是一个功能极其强大的跨平台成人内容聚合神器。</p>
+<p class="script-block">它把市面上各种图集、视频、音声、小说和游戏资源全给整合到了一起。<br>不管你想找什么，只要搜一下就能直接看，省去了在不同网站间反复跳转的麻烦。</p>
+<p class="script-block">它最厉害的地方在于支持订阅追更和离线下载。<br>你喜欢的系列一旦更新，它会第一时间提醒你，而且还能把资源存到本地慢慢看。</p>
+<p class="script-block">更贴心的是它内置了完善的隐私保护机制。<br>完全不用担心浏览记录泄露，界面简洁流畅，用起来比刷短视频还顺手。</p>
+<p class="script-block">如果你想把碎片化的资源管理起来，这个项目绝对是你的不二之选。</p>
+        <p class="repo-meta">★ 20,432 <span class="accent">(+11441 今日 today)</span> · ⑂ 2,071 forks · <span class="lang-dot" style="background:#3178c6"></span>TypeScript · <span class="cat">游戏 · Game</span> · <button class="mini-tag" data-tag="视频">视频</button> <button class="mini-tag" data-tag="阅读">阅读</button> <button class="mini-tag" data-tag="游戏">游戏</button></p>
+        <p class="riser-note">本周累计上榜 <b>3</b> 天 · appeared 3 days this week</p>
+        <p class="card-tag">topics 标签 · category 分类：游戏 · Game</p>
+    </div>
+
+    <div class="news-item" data-tags="Agent,开发工具,AI工具,大模型">
+        <h3 class="news-title"><span class="rank">#4</span><a class="repo-link" href="https://github.com/mksglu/context-mode" target="_blank">mksglu/context-mode</a></h3>
+        <p class="news-body">Free, local plugin that keeps tool output out of your coding agent&#x27;s context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.</p>
+        <p class="news-body zh"><span class="tr">译</span>AI 编程代理的上下文窗口优化工具。通过沙盒化工具输出（减少 98% 占用）、持久化会话记忆，并利用 MCP 和钩子实现跨 17 个平台的路由控制。</p>
+        <p class="script-block"><span class="script-tag">一分钟讲解 1-min</span>用 AI 写代码最怕上下文被垃圾日志塞爆。<br>这个项目就是专门给 AI 编程助手做上下文瘦身的利器。</p>
+<p class="script-block">它把工具运行的中间输出隔离在沙盒里，直接帮上下文省下 98% 的空间！<br>还能帮你记住会话记忆，自动跨 17 个平台调度能力。</p>
+<p class="script-block">这意味着 Token 不会再白白浪费，AI 也不会动不动就失忆。<br>斩获两万多星绝对有硬实力，用 AI 写的同学赶紧试试！</p>
+        <p class="repo-meta">★ 42,911 <span class="accent">(+5515 今日 today)</span> · ⑂ 2,826 forks · <span class="lang-dot" style="background:#f1e05a"></span>JavaScript · <span class="cat">AI / 大模型 · AI / LLM</span> · <button class="mini-tag" data-tag="Agent">Agent</button> <button class="mini-tag" data-tag="开发工具">开发工具</button> <button class="mini-tag" data-tag="AI工具">AI工具</button> <button class="mini-tag" data-tag="大模型">大模型</button></p>
+        <p class="riser-note">本周累计上榜 <b>3</b> 天 · appeared 3 days this week</p>
+        <p class="card-tag">topics 标签 · category 分类：AI / 大模型 · AI / LLM</p>
+    </div>
+
+    <div class="news-item" data-tags="Agent,AI工具">
+        <h3 class="news-title"><span class="rank">#9</span><a class="repo-link" href="https://github.com/NousResearch/hermes-agent" target="_blank">NousResearch/hermes-agent</a></h3>
+        <p class="news-body">The agent that grows with you</p>
+        <p class="news-body zh"><span class="tr">译</span>与你共同成长的智能体</p>
+        <p class="script-block"><span class="script-tag">一分钟讲解 1-min</span>这个项目是一个能陪你一起成长的 AI 智能体。<br>平时用 AI 最烦它转头就忘，但它完全不一样。</p>
+<p class="script-block">它能记住你的操作习惯，在帮你写代码、做规划时，越用越懂你。<br>随着你们的互动，它会自己调整策略，变得越来越聪明。</p>
+<p class="script-block">最牛的是它完全开源，而且拥有极强的自我迭代能力。<br>这相当于让你拥有了一个专属的数字分身，真的越用越顺手！</p>
+        <p class="repo-meta">★ 274,593 <span class="accent">(+3944 今日 today)</span> · ⑂ 62,732 forks · <span class="lang-dot" style="background:#3572A5"></span>Python · <span class="cat">AI / 大模型 · AI / LLM</span> · <button class="mini-tag" data-tag="Agent">Agent</button> <button class="mini-tag" data-tag="AI工具">AI工具</button></p>
+        <p class="riser-note">本周累计上榜 <b>3</b> 天 · appeared 3 days this week</p>
+        <p class="card-tag">topics 标签 · category 分类：AI / 大模型 · AI / LLM</p>
+    </div>
+
+    <div class="news-item" data-tags="Agent,AI工具,大模型">
+        <h3 class="news-title"><span class="rank">#3</span><a class="repo-link" href="https://github.com/openai/plugins" target="_blank">openai/plugins</a></h3>
+        <p class="news-body">OpenAI Plugins</p>
+        <p class="news-body zh"><span class="tr">译</span>OpenAI 插件</p>
+        <p class="script-block"><span class="script-tag">一分钟讲解 1-min</span>想让 ChatGPT 帮你在真实世界干活吗？<br>这个项目就是 OpenAI 官方开源的插件开发指南和模板库。</p>
+<p class="script-block">它能帮你把大模型连接到各种外部 API 和数据库。<br>无论是查实时天气、检索私有文档，还是自动订机票，它都能轻松搞定。</p>
+<p class="script-block">为什么这个项目值得你看？<br>因为它是最权威的官方规范，还附带现成的示例代码，拿来就能用。<br>有了它，你的 AI 就不再只是陪聊天，而是直接进化成能办实事的超级助手！</p>
+        <p class="repo-meta">★ 12,276 <span class="accent">(+3634 今日 today)</span> · ⑂ 1,441 forks · <span class="lang-dot" style="background:#f1e05a"></span>JavaScript · <span class="cat">AI / 大模型 · AI / LLM</span> · <button class="mini-tag" data-tag="Agent">Agent</button> <button class="mini-tag" data-tag="AI工具">AI工具</button> <button class="mini-tag" data-tag="大模型">大模型</button></p>
+        <p class="riser-note">本周累计上榜 <b>3</b> 天 · appeared 3 days this week</p>
+        <p class="card-tag">topics 标签 · category 分类：AI / 大模型 · AI / LLM</p>
+    </div>
+
+    <div class="news-item" data-tags="Agent,安全">
+        <h3 class="news-title"><span class="rank">#1</span><a class="repo-link" href="https://github.com/BitterSecurity/Decepticon" target="_blank">BitterSecurity/Decepticon</a></h3>
+        <p class="news-body">Autonomous Hacking Agent for Red Team</p>
+        <p class="news-body zh"><span class="tr">译</span>面向红队的自动化黑客智能体</p>
+        <p class="script-block"><span class="script-tag">一分钟讲解 1-min</span>这是一个能自动进行红队渗透测试的黑客智能体。</p>
+<p class="script-block">它通过模拟真实攻击者的行为，帮你自动扫描系统漏洞并生成攻击路径。</p>
+<p class="script-block">当你需要评估网络安全时，它就像个 24 小时在线的渗透测试员，能极大减轻繁琐的手动测试压力。</p>
+<p class="script-block">最厉害的是它具备自主决策能力，能根据目标反馈实时调整攻击策略，不再是死板的脚本运行。</p>
+<p class="script-block">这种自动化程度极高的红队工具，绝对是安全从业者提升效率的必备神器，快去 GitHub 上试试吧！</p>
+        <p class="repo-meta">★ 20,580 <span class="accent">(+9188 今日 today)</span> · ⑂ 3,448 forks · <span class="lang-dot" style="background:#3572A5"></span>Python · <span class="cat">AI / 大模型 · AI / LLM</span> · <button class="mini-tag" data-tag="Agent">Agent</button> <button class="mini-tag" data-tag="安全">安全</button></p>
+        <p class="riser-note">本周累计上榜 <b>2</b> 天 · appeared 2 days this week</p>
+        <p class="card-tag">topics 标签 · category 分类：AI / 大模型 · AI / LLM</p>
+    </div>
+
+    <div class="news-item" data-tags="Agent,大模型">
+        <h3 class="news-title"><span class="rank">#5</span><a class="repo-link" href="https://github.com/shanraisshan/claude-code-best-practice" target="_blank">shanraisshan/claude-code-best-practice</a></h3>
+        <p class="news-body">from vibe coding to agentic engineering - practice makes claude perfect</p>
+        <p class="news-body zh"><span class="tr">译</span>从灵感编码到智能体工程——实践造就完美 Claude</p>
+        <p class="script-block"><span class="script-tag">一分钟讲解 1-min</span>这个项目是 Claude 代码开发的最佳实践指南。</p>
+<p class="script-block">它教你如何从简单的 AI 辅助编码，进阶到完全由智能体驱动的工程化开发。</p>
+<p class="script-block">无论你是想提高写代码的效率，还是想探索 AI 编程的极限，它都能给你提供具体的落地路径。</p>
+<p class="script-block">它最厉害的地方在于，把那些虚无缥缈的 AI 编程概念，拆解成了可以直接照搬的实操流程。</p>
+<p class="script-block">哪怕你只是个 AI 编程新手，跟着它练几次，也能明显感觉到编程思维的升级。</p>
+<p class="script-block">现在的 AI 编程工具这么多，但怎么用好才是关键，这个项目绝对值得你现在就收藏起来。</p>
+        <p class="repo-meta">★ 74,099 <span class="accent">(+4166 今日 today)</span> · ⑂ 7,175 forks · <span class="lang-dot" style="background:#e34c26"></span>HTML · <span class="cat">其他 · Misc</span> · <button class="mini-tag" data-tag="Agent">Agent</button> <button class="mini-tag" data-tag="大模型">大模型</button></p>
+        <p class="riser-note">本周累计上榜 <b>2</b> 天 · appeared 2 days this week</p>
+        <p class="card-tag">topics 标签 · category 分类：其他 · Misc</p>
+    </div>
+
+    <div class="news-item" data-tags="Agent,大模型">
+        <h3 class="news-title"><span class="rank">#11</span><a class="repo-link" href="https://github.com/google-gemini/gemini-skills" target="_blank">google-gemini/gemini-skills</a></h3>
+        <p class="news-body">Skills for the Gemini API, SDK and model/agent interactions</p>
+        <p class="news-body zh"><span class="tr">译</span>Gemini API、SDK 及模型/智能体交互的实用技能库</p>
+        <p class="script-block"><span class="script-tag">一分钟讲解 1-min</span>想玩转 Google Gemini 的开发者看过来。</p>
+<p class="script-block">这个项目是 Gemini 官方推出的技能库。</p>
+<p class="script-block">它把复杂的 API 调用和 Agent 开发变成了各种现成的模块。</p>
+<p class="script-block">你不用再从零写代码去对接模型了。</p>
+<p class="script-block">直接把这些技能拿来用，就能快速给你的应用加上搜索、数据处理或者复杂任务规划的能力。</p>
+<p class="script-block">它最大的亮点就是官方背书且极其规范。</p>
+<p class="script-block">所有的代码逻辑都经过了最佳实践的验证，能帮你省下大把调试时间。</p>
+<p class="script-block">想让你的 AI 应用更聪明，直接去 GitHub 把这些技能打包带走吧。</p>
+        <p class="repo-meta">★ 7,096 <span class="accent">(+1508 今日 today)</span> · ⑂ 716 forks · <span class="lang-dot" style="background:#3572A5"></span>Python · <span class="cat">AI / 大模型 · AI / LLM</span> · <button class="mini-tag" data-tag="Agent">Agent</button> <button class="mini-tag" data-tag="大模型">大模型</button></p>
+        <p class="riser-note">本周累计上榜 <b>2</b> 天 · appeared 2 days this week</p>
+        <p class="card-tag">topics 标签 · category 分类：AI / 大模型 · AI / LLM</p>
+    </div>
+
+    <div class="news-item" data-tags="大模型,AI工具">
+        <h3 class="news-title"><span class="rank">#10</span><a class="repo-link" href="https://github.com/shiyu-coder/Kronos" target="_blank">shiyu-coder/Kronos</a></h3>
+        <p class="news-body">Kronos: A Foundation Model for the Language of Financial Markets</p>
+        <p class="news-body zh"><span class="tr">译</span>Kronos：读懂金融市场「语言」的基础模型。</p>
+        <p class="script-block"><span class="script-tag">一分钟讲解 1-min</span>这个项目是一个专门用来读懂金融市场的基座大模型。</p>
+<p class="script-block">以前做量化全靠人工死磕复杂的数学公式。<br>现在它把K线走势直接当成人类语言来理解。</p>
+<p class="script-block">你只要把历史行情喂进去，它就能预判接下来的涨跌。<br>它最厉害的是像GPT读文章一样，看穿了资金博弈的深层规律。</p>
+<p class="script-block">开源直接狂揽四万多星，做量化投研可千万别错过它！</p>
+        <p class="repo-meta">★ 50,308 <span class="accent">(+1443 今日 today)</span> · ⑂ 8,259 forks · <span class="lang-dot" style="background:#3572A5"></span>Python · <span class="cat">其他 · Misc</span> · <button class="mini-tag" data-tag="大模型">大模型</button> <button class="mini-tag" data-tag="AI工具">AI工具</button></p>
+        <p class="riser-note">本周累计上榜 <b>2</b> 天 · appeared 2 days this week</p>
+        <p class="card-tag">topics 标签 · category 分类：其他 · Misc</p>
+    </div></div><div class="divider"></div>
+<div class="footer-block">
+  <p>GitHub 周报 · 由本周每日快照聚合生成 · Aggregated from this week's daily snapshots</p>
+  <p>数据来源 Source：<a href="https://github.com/trending?since=weekly" target="_blank">github.com/trending?since=weekly</a></p>
+</div>
+</div>
+<script>
+
+  function applyTag(tag){
+    document.querySelectorAll('.tagchip[data-tag]').forEach(function(c){
+      c.classList.toggle('active', (c.getAttribute('data-tag') || '') === tag);
+    });
+    document.querySelectorAll('.news-item, .item').forEach(function(it){
+      var ts = (it.getAttribute('data-tags') || '').split(',');
+      it.style.display = (!tag || ts.indexOf(tag) >= 0) ? '' : 'none';
+    });
+    try { history.replaceState(null, '', tag ? ('#tag=' + encodeURIComponent(tag)) : location.pathname); } catch(e) {}
+  }
+  document.querySelectorAll('.tagchip[data-tag]').forEach(function(c){
+    c.addEventListener('click', function(){ applyTag(c.getAttribute('data-tag') || ''); });
+  });
+  document.querySelectorAll('.mini-tag').forEach(function(c){
+    c.addEventListener('click', function(){
+      applyTag(c.getAttribute('data-tag') || '');
+      window.scrollTo(0, 0);
+    });
+  });
+  var _m = location.hash.match(/#tag=([^&]+)/);
+  if (_m) { try { applyTag(decodeURIComponent(_m[1])); } catch(e) {} }
+
+</script>
+</body></html>
