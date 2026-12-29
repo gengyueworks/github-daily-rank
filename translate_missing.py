@@ -480,6 +480,27 @@ MY_ZH = {
     "xtool-org/xtool": "跨平台的 Xcode 替代品。借助 SwiftPM 在 Linux、Windows、macOS 上构建并部署 iOS 应用。",
     "ethanplusai/sellbird": "Sellbird（原 Harvey）：跑在你自己的 Claude 或 ChatGPT 套餐上的开源客户拓展平台。自动寻找目标公司与决策者、验证邮箱、撰写个性化开发信、发送并跟进回复。",
     "dmtrKovalenko/fframes": "真正快速的程序化视频渲染框架。",
+    # 2026-12-29 日榜/周榜新增
+    "0x0funky/agent-sprite-forge": "一组智能体技能，能把一句需求变成 2D 游戏素材：角色、动作、地图，如今还能生成可在浏览器中直接游玩的完整游戏。",
+    "BitterSecurity/Decepticon": "面向红队的自主渗透攻击智能体。",
+    "Thysrael/Horizon": "📡 你的专属 AI 新闻雷达。少些噪音，多些信号。| 用 AI 构建你专属的新闻雷达",
+    "thisnick/agent-wechat": "开源微信客户端替代品，支持桌面端、命令行、API 与 AI 智能体（OpenClaw）· 开源微信客户端",
+    "shinyobjectz/raea": "「万物渲染引擎」：告诉 AI 你想做什么，它便以 React 与 TypeScript 生成视频、动态图形、3D 与游戏，并在你自己的 GPU 上渲染。基于 Rust + Bevy，支持 macOS、Linux 与 Windows。",
+    "HeyPuter/everything": "我们正从零开始重建并开源全世界的软件。",
+    "NVIDIA/NOCA": "NVIDIA 开放计算机智能体（NOCA）：面向隔离目标机器的计算机操作智能体与命令行工具，支持桌面、浏览器与终端工作流。",
+    "kalil0321/reverse-api-engineer": "将任意网站逆向工程为带类型的 API 客户端。兼容 Claude Code、Codex、Cursor 与 OpenCode。",
+    "hacksider/Deep-Live-Cam": "实时换脸，只需一张图片即可一键生成视频深度伪造。",
+    "Leonxlnx/cinetic": "用代码制作电影级发布影片与动态设计，由你的编程智能体执导。",
+    "google/GNM": "参数化人体模型与感知技术栈的开放生态，从 GNM Head 起步。",
+    "nextlevelbuilder/ui-ux-pro-max-skill": "一款 AI 技能，为跨平台构建专业 UI/UX 提供设计智能。",
+    "mlflow/mlflow": "面向智能体、大语言模型与机器学习模型的开源 AI 工程平台。MLflow 帮助各种规模的团队调试、评估、监控并优化生产级 AI 应用，同时控制成本、管理模型与数据访问。",
+    "fastrepl/anarlog": "开源、本地优先的私密会议 AI 记事本。无机器人入会、本地 SQLite、自带 API 密钥（BYOK），是 Granola 的原生 Rust/GPUI 替代品。",
+    "Gamer92000/echo-dot-assist": "把 Amazon Echo（Echo Dot 3、Echo Dot 2、Echo 2）改造成本地 Home Assistant 语音卫星。保留亚马逊的麦克风处理与唤醒词引擎，用一个小型 C 守护进程替换 Alexa，通过 ESPHome 或 Wyoming 通信。支持经 Music Assistant 实现多房间音乐、蓝牙音箱与代理，全程无需云端。",
+    "sergebulaev/linkedin-skills": "面向 LinkedIn 的 Claude 技能包。包含 12 个可用于 Claude Code 与 Codex 的技能，在终端里即可写出有人味的 LinkedIn 帖子、撰写能获关注的评论、分析你的信息流并建立发布节奏。由 Creative Content Crafts 出品，MIT 协议。",
+    "HKUDS/Vibe-Trading": "「Vibe-Trading：你的专属交易智能体」",
+    "anthropics/sandbox-runtime": "轻量级沙箱工具，无需容器即可在操作系统层面对任意进程强制施加文件系统与网络限制。",
+    "google/or-tools": "Google 的运筹学（Operations Research）优化工具集：",
+    "opendatalab/MinerU": "将 PDF、Office 文档等复杂文件转换为可供大语言模型直接使用的 Markdown/JSON，服务你的智能体工作流。",
 }
 
 
