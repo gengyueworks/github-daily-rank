@@ -501,6 +501,9 @@ MY_ZH = {
     "anthropics/sandbox-runtime": "轻量级沙箱工具，无需容器即可在操作系统层面对任意进程强制施加文件系统与网络限制。",
     "google/or-tools": "Google 的运筹学（Operations Research）优化工具集：",
     "opendatalab/MinerU": "将 PDF、Office 文档等复杂文件转换为可供大语言模型直接使用的 Markdown/JSON，服务你的智能体工作流。",
+    # 2026-12-30 上游简介更新、按当前英文重译
+    "infiniflow/ragflow": "RAGFlow 是一个面向智能体的原生数据库：由检索增强生成（RAG）引擎演化而来的上下文基础设施。",
+    "pbakaus/impeccable": "为你的编程智能体准备的设计语汇：用 polish 与 bolder 引导打磨与大胆表达，用 critique 与 audit 做评审与核查，在交付前拦住 AI 味的粗糙产出。",
 }
 
 
